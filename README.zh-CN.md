@@ -4,11 +4,18 @@
 
 [小应用中心](https://apphub.hagency.org/) · [签名目录](https://apphub.hagency.org/catalog-v2.json) · [GitHub Pages 镜像](https://hagency-org.github.io/hagency-app-hub/)
 
-Hagency 独立精选生产力与协作小应用。我们与 [OctoSense App Hub](https://github.com/OctoSense-org/OctoSense-App-Hub) 共用 `octosense-app-contract` 格式、发行包和 GitHub 发布者证明。两个生态分别审核、签发自己的目录。迁移会保留原发布者身份，应用访问账户及宿主服务仍需相应授权。
+Hagency 独立精选工作和日常生活小应用。我们与 [OctoSense App Hub](https://github.com/OctoSense-org/OctoSense-App-Hub) 共用 `octosense-app-contract` 格式、发行包和 GitHub 发布者证明。两个生态分别审核、签发自己的目录。迁移会保留原发布者身份，应用访问账户及宿主服务仍需相应授权。
 
 ## 在架应用
 
-首发精选 GitHub Notes 0.2.2、Google Calendar 0.2.1、Inbox Assistant 0.2.1 和 Repo Radar 0.1.2。在架状态以实时签名目录为准。功能取决于宿主服务、版本和用户授权。
+以下四款应用的发布者声明支持 macOS，均无需 Hub 智能体配置。
+
+- **SkyPulse 0.1.0** — 搜索城市，查看逐小时天气和未来七天预报。
+- **WanderAtlas 0.1.0** — 规划每日行程，核对行李清单并换算外币。
+- **AuraFlow 0.1.0** — 离线记录饮水和心情，跟随节奏练习呼吸。
+- **Paris Lumiere 0.1.0** — 探索巴黎街区和步行路线，查阅实用法语短句。
+
+GitHub Notes 0.2.2、Google Calendar 0.2.1、Inbox Assistant 0.2.1 和 Repo Radar 0.1.2 仍在架，需要支持 Hub 智能体配置的宿主。可安装范围取决于签名目录和宿主兼容性。
 
 ## 下载兼容宿主
 

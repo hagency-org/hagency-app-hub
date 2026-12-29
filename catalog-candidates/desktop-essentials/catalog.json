@@ -1,0 +1,2267 @@
+{
+  "schema": 1,
+  "sequence": 2,
+  "published": "2026-12-29",
+  "entries": [
+    {
+      "manifest": {
+        "schema": 1,
+        "id": "io.github.ymote.githubnotes",
+        "version": "0.2.2",
+        "name": "GitHub Notes",
+        "integrity": {
+          "bundle_blake3": "f0babb6539e4f8106e51fb40a8d7b63709908cc12029ddbf7982497ab91b2da4",
+          "signature": null,
+          "github": {
+            "repository": "ymote/octosense-github-notes",
+            "repository_id": "1408036635",
+            "owner_id": "151983",
+            "workflow": ".github/workflows/publish-app.yml",
+            "tag": "v0.2.2",
+            "commit": "e3f1e81105bf3d3e6c8acf731605b08b55720983",
+            "attestation": {
+              "dsseEnvelope": {
+                "payload": "eyJfdHlwZSI6Imh0dHBzOi8vaW4tdG90by5pby9TdGF0ZW1lbnQvdjEiLCJzdWJqZWN0IjpbeyJuYW1lIjoib2N0b3NlbnNlLWFwcC1tYW5pZmVzdC5qc29uIiwiZGlnZXN0Ijp7InNoYTI1NiI6ImYxOWJlOGYzN2NiZTg5ZTZhM2E5NGYxNjIyM2I4NzQwOTMzNTY4ODFjNjgzYTFkY2Q5NTAwZTZiODBiMmVlMjQifX1dLCJwcmVkaWNhdGVUeXBlIjoiaHR0cHM6Ly9zbHNhLmRldi9wcm92ZW5hbmNlL3YxIiwicHJlZGljYXRlIjp7ImJ1aWxkRGVmaW5pdGlvbiI6eyJidWlsZFR5cGUiOiJodHRwczovL2FjdGlvbnMuZ2l0aHViLmlvL2J1aWxkdHlwZXMvd29ya2Zsb3cvdjEiLCJleHRlcm5hbFBhcmFtZXRlcnMiOnsid29ya2Zsb3ciOnsicmVmIjoicmVmcy90YWdzL3YwLjIuMiIsInJlcG9zaXRvcnkiOiJodHRwczovL2dpdGh1Yi5jb20veW1vdGUvb2N0b3NlbnNlLWdpdGh1Yi1ub3RlcyIsInBhdGgiOiIuZ2l0aHViL3dvcmtmbG93cy9wdWJsaXNoLWFwcC55bWwifX0sImludGVybmFsUGFyYW1ldGVycyI6eyJnaXRodWIiOnsiZXZlbnRfbmFtZSI6InB1c2giLCJyZXBvc2l0b3J5X2lkIjoiMTQwODAzNjYzNSIsInJlcG9zaXRvcnlfb3duZXJfaWQiOiIxNTE5ODMiLCJydW5uZXJfZW52aXJvbm1lbnQiOiJnaXRodWItaG9zdGVkIn19LCJyZXNvbHZlZERlcGVuZGVuY2llcyI6W3sidXJpIjoiZ2l0K2h0dHBzOi8vZ2l0aHViLmNvbS95bW90ZS9vY3Rvc2Vuc2UtZ2l0aHViLW5vdGVzQHJlZnMvdGFncy92MC4yLjIiLCJkaWdlc3QiOnsiZ2l0Q29tbWl0IjoiZTNmMWU4MTEwNWJmM2QzZTZjOGFjZjczMTYwNWIwOGI1NTcyMDk4MyJ9fV19LCJydW5EZXRhaWxzIjp7ImJ1aWxkZXIiOnsiaWQiOiJodHRwczovL2dpdGh1Yi5jb20veW1vdGUvb2N0b3NlbnNlLWdpdGh1Yi1ub3Rlcy8uZ2l0aHViL3dvcmtmbG93cy9wdWJsaXNoLWFwcC55bWxAcmVmcy90YWdzL3YwLjIuMiJ9LCJtZXRhZGF0YSI6eyJpbnZvY2F0aW9uSWQiOiJodHRwczovL2dpdGh1Yi5jb20veW1vdGUvb2N0b3NlbnNlLWdpdGh1Yi1ub3Rlcy9hY3Rpb25zL3J1bnMvMzc5MDAwMTM2NDYvYXR0ZW1wdHMvMSJ9fX19",
+                "payloadType": "application/vnd.in-toto+json",
+                "signatures": [
+                  {
+                    "sig": "MEYCIQDD8Kh2QM5WACgiWEbTL7LZCfp4Q8TNisXGNJvlrgAhaQIhAN1fqy7B65yF4C24UKq9EzJ8GjyWcYuthsJuMjZ4swCp"
+                  }
+                ]
+              },
+              "mediaType": "application/vnd.dev.sigstore.bundle.v0.3+json",
+              "verificationMaterial": {
+                "certificate": {
+                  "rawBytes": "MIIHPDCCBsKgAwIBAgIUDHRQCSbzQrnzbEBN+/xtv5sR+RYwCgYIKoZIzj0EAwMwNzEVMBMGA1UEChMMc2lnc3RvcmUuZGV2MR4wHAYDVQQDExVzaWdzdG9yZS1pbnRlcm1lZGlhdGUwHhcNMjYxMDA5MDczOTM0WhcNMjYxMDA5MDc0OTM0WjAAMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEq3wlfK7ozouG1PClfPBgt8wcVQjd+uQFPr2/aEnDVvLphXr4yCcjNRFST9LLTEieaPHrSRwAVgOzUrDN6D3OXqOCBeEwggXdMA4GA1UdDwEB/wQEAwIHgDATBgNVHSUEDDAKBggrBgEFBQcDAzAfBgNVHSMEGDAWgBTf0+nPViQRlvmo2OkoVaLGLhhkPzBwBgNVHREBAf8EZjBkhmJodHRwczovL2dpdGh1Yi5jb20veW1vdGUvb2N0b3NlbnNlLWdpdGh1Yi1ub3Rlcy8uZ2l0aHViL3dvcmtmbG93cy9wdWJsaXNoLWFwcC55bWxAcmVmcy90YWdzL3YwLjIuMjA5BgorBgEEAYO/MAEBBCtodHRwczovL3Rva2VuLmFjdGlvbnMuZ2l0aHVidXNlcmNvbnRlbnQuY29tMBIGCisGAQQBg78wAQIEBHB1c2gwNgYKKwYBBAGDvzABAwQoZTNmMWU4MTEwNWJmM2QzZTZjOGFjZjczMTYwNWIwOGI1NTcyMDk4MzAjBgorBgEEAYO/MAEEBBVQdWJsaXNoIE9jdG9TZW5zZSBhcHAwKgYKKwYBBAGDvzABBQQceW1vdGUvb2N0b3NlbnNlLWdpdGh1Yi1ub3RlczAeBgorBgEEAYO/MAEGBBByZWZzL3RhZ3MvdjAuMi4yMDsGCisGAQQBg78wAQgELQwraHR0cHM6Ly90b2tlbi5hY3Rpb25zLmdpdGh1YnVzZXJjb250ZW50LmNvbTByBgorBgEEAYO/MAEJBGQMYmh0dHBzOi8vZ2l0aHViLmNvbS95bW90ZS9vY3Rvc2Vuc2UtZ2l0aHViLW5vdGVzLy5naXRodWIvd29ya2Zsb3dzL3B1Ymxpc2gtYXBwLnltbEByZWZzL3RhZ3MvdjAuMi4yMDgGCisGAQQBg78wAQoEKgwoZTNmMWU4MTEwNWJmM2QzZTZjOGFjZjczMTYwNWIwOGI1NTcyMDk4MzAdBgorBgEEAYO/MAELBA8MDWdpdGh1Yi1ob3N0ZWQwPwYKKwYBBAGDvzABDAQxDC9odHRwczovL2dpdGh1Yi5jb20veW1vdGUvb2N0b3NlbnNlLWdpdGh1Yi1ub3RlczA4BgorBgEEAYO/MAENBCoMKGUzZjFlODExMDViZjNkM2U2YzhhY2Y3MzE2MDViMDhiNTU3MjA5ODMwIAYKKwYBBAGDvzABDgQSDBByZWZzL3RhZ3MvdjAuMi4yMBoGCisGAQQBg78wAQ8EDAwKMTQwODAzNjYzNTAoBgorBgEEAYO/MAEQBBoMGGh0dHBzOi8vZ2l0aHViLmNvbS95bW90ZTAWBgorBgEEAYO/MAERBAgMBjE1MTk4MzByBgorBgEEAYO/MAESBGQMYmh0dHBzOi8vZ2l0aHViLmNvbS95bW90ZS9vY3Rvc2Vuc2UtZ2l0aHViLW5vdGVzLy5naXRodWIvd29ya2Zsb3dzL3B1Ymxpc2gtYXBwLnltbEByZWZzL3RhZ3MvdjAuMi4yMDgGCisGAQQBg78wARMEKgwoZTNmMWU4MTEwNWJmM2QzZTZjOGFjZjczMTYwNWIwOGI1NTcyMDk4MzAUBgorBgEEAYO/MAEUBAYMBHB1c2gwYwYKKwYBBAGDvzABFQRVDFNodHRwczovL2dpdGh1Yi5jb20veW1vdGUvb2N0b3NlbnNlLWdpdGh1Yi1ub3Rlcy9hY3Rpb25zL3J1bnMvMzc5MDAwMTM2NDYvYXR0ZW1wdHMvMTAWBgorBgEEAYO/MAEWBAgMBnB1YmxpYzBYBgorBgEEAYO/MAEYBEoMSHJlcG86eW1vdGVAMTUxOTgzL29jdG9zZW5zZS1naXRodWItbm90ZXNAMTQwODAzNjYzNTpyZWY6cmVmcy90YWdzL3YwLjIuMjCBigYKKwYBBAHWeQIEAgR8BHoAeAB2AN09MGrGxxEyYxkeHJlnNwKiSl643jyt/4eKcoAvKe6OAAABoR+aY3MAAAQDAEcwRQIgImkDY5DY73NWOtWkvbGv1Zk4yaDQLzZlhHdMa/lX/RwCIQDg/7oaLWuoY/AQ91erZWmaIhmiJGxMec0hxrgXlFMU2DAKBggqhkjOPQQDAwNoADBlAjEA/UrIO8hKdGivwJWddyKcOJ2OHMUBejZJN6xzcAhRpyMlJ4hMa92jLYQggy84QXTyAjBZg3KGKhjmX7Zddv0pSEqTXCzoi8HlhzpIxCTaQNYZP8Vm2WsObGsxxzE7zkxmBsk="
+                },
+                "timestampVerificationData": {},
+                "tlogEntries": [
+                  {
+                    "canonicalizedBody": "eyJhcGlWZXJzaW9uIjoiMC4wLjEiLCJraW5kIjoiZHNzZSIsInNwZWMiOnsiZW52ZWxvcGVIYXNoIjp7ImFsZ29yaXRobSI6InNoYTI1NiIsInZhbHVlIjoiNTE2ZTE4YzIzOTAwOWQ3N2Y3YzRjMTM4YWI2MmEzMmEzMmU2OTgzNTdkODJmODQzNGI0MTFlMjAxZDg3NWU3OSJ9LCJwYXlsb2FkSGFzaCI6eyJhbGdvcml0aG0iOiJzaGEyNTYiLCJ2YWx1ZSI6ImU4MDIzMjhmYmJmNmE2YjhmYWZiZmM0MTBjZjAzOTRlMjM3NjNiZThiNDQ2MDI3ZTRiNjNhNDlkZTNiMmZjOTEifSwic2lnbmF0dXJlcyI6W3sic2lnbmF0dXJlIjoiTUVZQ0lRREQ4S2gyUU01V0FDZ2lXRWJUTDdMWkNmcDRROFROaXNYR05KdmxyZ0FoYVFJaEFOMWZxeTdCNjV5RjRDMjRVS3E5RXpKOEdqeVdjWXV0aHNKdU1qWjRzd0NwIiwidmVyaWZpZXIiOiJMUzB0TFMxQ1JVZEpUaUJEUlZKVVNVWkpRMEZVUlMwdExTMHRDazFKU1VoUVJFTkRRbk5MWjBGM1NVSkJaMGxWUkVoU1VVTlRZbnBSY201NllrVkNUaXN2ZUhSMk5YTlNLMUpaZDBObldVbExiMXBKZW1vd1JVRjNUWGNLVG5wRlZrMUNUVWRCTVZWRlEyaE5UV015Ykc1ak0xSjJZMjFWZFZwSFZqSk5ValIzU0VGWlJGWlJVVVJGZUZaNllWZGtlbVJIT1hsYVV6RndZbTVTYkFwamJURnNXa2RzYUdSSFZYZElhR05PVFdwWmVFMUVRVFZOUkdONlQxUk5NRmRvWTA1TmFsbDRUVVJCTlUxRVl6QlBWRTB3VjJwQlFVMUdhM2RGZDFsSUNrdHZXa2w2YWpCRFFWRlpTVXR2V2tsNmFqQkVRVkZqUkZGblFVVnhNM2RzWmtzM2IzcHZkVWN4VUVOc1psQkNaM1E0ZDJOV1VXcGtLM1ZSUmxCeU1pOEtZVVZ1UkZaMlRIQm9XSEkwZVVOamFrNVNSbE5VT1V4TVZFVnBaV0ZRU0hKVFVuZEJWbWRQZWxWeVJFNDJSRE5QV0hGUFEwSmxSWGRuWjFoa1RVRTBSd3BCTVZWa1JIZEZRaTkzVVVWQmQwbElaMFJCVkVKblRsWklVMVZGUkVSQlMwSm5aM0pDWjBWR1FsRmpSRUY2UVdaQ1owNVdTRk5OUlVkRVFWZG5RbFJtQ2pBcmJsQldhVkZTYkhadGJ6SlBhMjlXWVV4SFRHaG9hMUI2UW5kQ1owNVdTRkpGUWtGbU9FVmFha0pyYUcxS2IyUklVbmRqZW05MlRESmtjR1JIYURFS1dXazFhbUl5TUhabFZ6RjJaRWRWZG1JeVRqQmlNMDVzWW01T2JFeFhaSEJrUjJneFdXa3hkV0l6VW14amVUaDFXakpzTUdGSVZtbE1NMlIyWTIxMGJRcGlSemt6WTNrNWQyUlhTbk5oV0U1dlRGZEdkMk5ETlRWaVYzaEJZMjFXYldONU9UQlpWMlI2VEROWmQweHFTWFZOYWtFMVFtZHZja0puUlVWQldVOHZDazFCUlVKQ1EzUnZaRWhTZDJONmIzWk1NMUoyWVRKV2RVeHRSbXBrUjJ4MlltNU5kVm95YkRCaFNGWnBaRmhPYkdOdFRuWmlibEpzWW01UmRWa3lPWFFLVFVKSlIwTnBjMGRCVVZGQ1p6YzRkMEZSU1VWQ1NFSXhZekpuZDA1bldVdExkMWxDUWtGSFJIWjZRVUpCZDFGdldsUk9iVTFYVlRSTlZFVjNUbGRLYlFwTk1sRjZXbFJhYWs5SFJtcGFhbU42VFZSWmQwNVhTWGRQUjBreFRsUmplVTFFYXpSTmVrRnFRbWR2Y2tKblJVVkJXVTh2VFVGRlJVSkNWbEZrVjBwekNtRllUbTlKUlRscVpFYzVWRnBYTlhwYVUwSm9ZMGhCZDB0bldVdExkMWxDUWtGSFJIWjZRVUpDVVZGalpWY3hkbVJIVlhaaU1rNHdZak5PYkdKdVRtd0tURmRrY0dSSGFERlphVEYxWWpOU2JHTjZRV1ZDWjI5eVFtZEZSVUZaVHk5TlFVVkhRa0pDZVZwWFducE1NMUpvV2pOTmRtUnFRWFZOYVRSNVRVUnpSd3BEYVhOSFFWRlJRbWMzT0hkQlVXZEZURkYzY21GSVVqQmpTRTAyVEhrNU1HSXlkR3hpYVRWb1dUTlNjR0l5TlhwTWJXUndaRWRvTVZsdVZucGFXRXBxQ21JeU5UQmFWelV3VEcxT2RtSlVRbmxDWjI5eVFtZEZSVUZaVHk5TlFVVktRa2RSVFZsdGFEQmtTRUo2VDJrNGRsb3liREJoU0ZacFRHMU9kbUpUT1RVS1lsYzVNRnBUT1haWk0xSjJZekpXZFdNeVZYUmFNbXd3WVVoV2FVeFhOWFprUjFaNlRIazFibUZZVW05a1YwbDJaREk1ZVdFeVduTmlNMlI2VEROQ01RcFpiWGh3WXpKbmRGbFlRbmRNYm14MFlrVkNlVnBYV25wTU0xSm9Xak5OZG1ScVFYVk5hVFI1VFVSblIwTnBjMGRCVVZGQ1p6YzRkMEZSYjBWTFozZHZDbHBVVG0xTlYxVTBUVlJGZDA1WFNtMU5NbEY2V2xSYWFrOUhSbXBhYW1ONlRWUlpkMDVYU1hkUFIwa3hUbFJqZVUxRWF6Uk5la0ZrUW1kdmNrSm5SVVVLUVZsUEwwMUJSVXhDUVRoTlJGZGtjR1JIYURGWmFURnZZak5PTUZwWFVYZFFkMWxMUzNkWlFrSkJSMFIyZWtGQ1JFRlJlRVJET1c5a1NGSjNZM3B2ZGdwTU1tUndaRWRvTVZscE5XcGlNakIyWlZjeGRtUkhWWFppTWs0d1lqTk9iR0p1VG14TVYyUndaRWRvTVZscE1YVmlNMUpzWTNwQk5FSm5iM0pDWjBWRkNrRlpUeTlOUVVWT1FrTnZUVXRIVlhwYWFrWnNUMFJGZUUxRVZtbGFhazVyVFRKVk1sbDZhR2haTWxrelRYcEZNazFFVm1sTlJHaHBUbFJWTTAxcVFUVUtUMFJOZDBsQldVdExkMWxDUWtGSFJIWjZRVUpFWjFGVFJFSkNlVnBYV25wTU0xSm9Xak5OZG1ScVFYVk5hVFI1VFVKdlIwTnBjMGRCVVZGQ1p6YzRkd3BCVVRoRlJFRjNTMDFVVVhkUFJFRjZUbXBaZWs1VVFXOUNaMjl5UW1kRlJVRlpUeTlOUVVWUlFrSnZUVWRIYURCa1NFSjZUMms0ZGxveWJEQmhTRlpwQ2t4dFRuWmlVemsxWWxjNU1GcFVRVmRDWjI5eVFtZEZSVUZaVHk5TlFVVlNRa0ZuVFVKcVJURk5WR3MwVFhwQ2VVSm5iM0pDWjBWRlFWbFBMMDFCUlZNS1FrZFJUVmx0YURCa1NFSjZUMms0ZGxveWJEQmhTRlpwVEcxT2RtSlRPVFZpVnprd1dsTTVkbGt6VW5aak1sWjFZekpWZEZveWJEQmhTRlpwVEZjMWRncGtSMVo2VEhrMWJtRllVbTlrVjBsMlpESTVlV0V5V25OaU0yUjZURE5DTVZsdGVIQmpNbWQwV1ZoQ2QweHViSFJpUlVKNVdsZGFla3d6VW1oYU0wMTJDbVJxUVhWTmFUUjVUVVJuUjBOcGMwZEJVVkZDWnpjNGQwRlNUVVZMWjNkdldsUk9iVTFYVlRSTlZFVjNUbGRLYlUweVVYcGFWRnBxVDBkR2FscHFZM29LVFZSWmQwNVhTWGRQUjBreFRsUmplVTFFYXpSTmVrRlZRbWR2Y2tKblJVVkJXVTh2VFVGRlZVSkJXVTFDU0VJeFl6Sm5kMWwzV1V0TGQxbENRa0ZIUkFwMmVrRkNSbEZTVmtSR1RtOWtTRkozWTNwdmRrd3laSEJrUjJneFdXazFhbUl5TUhabFZ6RjJaRWRWZG1JeVRqQmlNMDVzWW01T2JFeFhaSEJrUjJneENsbHBNWFZpTTFKc1kzazVhRmt6VW5CaU1qVjZURE5LTVdKdVRYWk5lbU0xVFVSQmQwMVVUVEpPUkZsMldWaFNNRnBYTVhka1NFMTJUVlJCVjBKbmIzSUtRbWRGUlVGWlR5OU5RVVZYUWtGblRVSnVRakZaYlhod1dYcENXVUpuYjNKQ1owVkZRVmxQTDAxQlJWbENSVzlOVTBoS2JHTkhPRFpsVnpGMlpFZFdRUXBOVkZWNFQxUm5la3d5T1dwa1J6bDZXbGMxZWxwVE1XNWhXRkp2WkZkSmRHSnRPVEJhV0U1QlRWUlJkMDlFUVhwT2FsbDZUbFJ3ZVZwWFdUWmpiVlp0Q21ONU9UQlpWMlI2VEROWmQweHFTWFZOYWtOQ2FXZFpTMHQzV1VKQ1FVaFhaVkZKUlVGblVqaENTRzlCWlVGQ01rRk9NRGxOUjNKSGVIaEZlVmw0YTJVS1NFcHNiazUzUzJsVGJEWTBNMnA1ZEM4MFpVdGpiMEYyUzJVMlQwRkJRVUp2VWl0aFdUTk5RVUZCVVVSQlJXTjNVbEZKWjBsdGEwUlpOVVJaTnpOT1Z3cFBkRmRyZG1KSGRqRmFhelI1WVVSUlRIcGFiR2hJWkUxaEwyeFlMMUozUTBsUlJHY3ZOMjloVEZkMWIxa3ZRVkU1TVdWeVdsZHRZVWxvYldsS1IzaE5DbVZqTUdoNGNtZFliRVpOVlRKRVFVdENaMmR4YUd0cVQxQlJVVVJCZDA1dlFVUkNiRUZxUlVFdlZYSkpUemhvUzJSSGFYWjNTbGRrWkhsTFkwOUtNazhLU0UxVlFtVnFXa3BPTm5oNlkwRm9VbkI1VFd4S05HaE5ZVGt5YWt4WlVXZG5lVGcwVVZoVWVVRnFRbHBuTTB0SFMyaHFiVmczV21Sa2RqQndVMFZ4VkFwWVEzcHZhVGhJYkdoNmNFbDRRMVJoVVU1WldsQTRWbTB5VjNOUFlrZHplSGg2UlRkNmEzaHRRbk5yUFFvdExTMHRMVVZPUkNCRFJWSlVTVVpKUTBGVVJTMHRMUzB0Q2c9PSJ9XX19",
+                    "inclusionPromise": {
+                      "signedEntryTimestamp": "MEYCIQDcQacPHmzjNqxwkI4B+7VAZ43ce6yH5sS+kdBtRhMOlQIhAP9w5T52l3nyEtJpvglXUCJ1hTsKwQ1du8vAHIUZuS8u"
+                    },
+                    "inclusionProof": {
+                      "checkpoint": {
+                        "envelope": "rekor.sigstore.dev - 1193050959916656506\n3038238210\nGOkAvgRVg5p+X/ZKSq7KvpgqtdqYdNq3+E6q7UzDEUA=\n\n— rekor.sigstore.dev wNI9ajBFAiEAxVm5/ygGFt/dIz5I46VjgHswgE0iTP2FWDU2u72hE4kCIFq3oDbnwndm+TgAkp5k8hSLm8HuxQsekRdEFuM/F4bp\n"
+                      },
+                      "hashes": [
+                        "qW9GFxRvw6pjwQ/rxy6xawxi2+7Ifz71nMnwNRrG6pA=",
+                        "mX1iZh16+EV7cGXCqMxB7wMDu3KZytzDQiMLYIi6TlY=",
+                        "Z4Ez+yhsW9xFDLUY9sYJYPixa6XmSidMwfTezxVdPdo=",
+                        "mM0qbB0UMNvS+4WL6xyZZQRDqdmc2/0Pfjx02l5z0RY=",
+                        "Ir6P7Ny7ApDuNKADUdl/mPSkQ3m+C7NrX0L+PCzfev0=",
+                        "aQcKLYj+yBDF12hr83qhckgn7ZA3JuyFfVVGRpw9Da8=",
+                        "NOUpeduhojux8UN7H1FP1GVIvsqRdxd13/9wO8dsP/s=",
+                        "Qi7yTvE1JZkahdEQ7FyqkMs/e7E1A0Iu9c+LMc6J3CQ=",
+                        "DyKrPWzGatbU9LLyecq1VTlwFuVSh+XmUkGSXZ3vyt8=",
+                        "SSBMF1B2CyOF1QFpXOqjangmXfOmmmn7vagcZJZSAsw=",
+                        "1b1ax5B8r6vitkti+V54hesgFvRisJOZH0cpifEtcDw=",
+                        "TpibBS8TJjpENJQEIkG4aaZ9HCPHEkVmckhp70zEcEA=",
+                        "rOM/aHGsUgE3jLDdokeVkspCwaj9HcVkcYD5F6PTh1o=",
+                        "AUhk+h8g94AQLdjS/odtRr/sV111I0h1Qn5Y55rA+Og=",
+                        "fV96ti6RtxHwNRZJafSC/ikboqxwpLAcJ/1YZ4aPR7o=",
+                        "ExcU8PzsWuPNqMM7vcdV7pcAXd6bD3l0wMZpGQQYOXc=",
+                        "zJ5g/PuiI5hEmrRi6QEqbp1jD2SLNkBhge422Q0MY8A=",
+                        "uo3LdWCeJB323mrIrbBOFOIei90puY1CVDl9a2dc62c=",
+                        "wSaHrpTQFjMB4RSxQVUhglqJvAGe2z1ilppo9GSYLkY=",
+                        "hafZfJdzUX/yyCr3Anv7Qq1DWVaWxotaclNRcl/O9SQ=",
+                        "NlOclldmKPA1tMKIskqHAwuQDYHp31YwpK+OOMrMccc=",
+                        "qxzHanAzz57SDdmJe0B7bJK72NTIBbwEMGBBKvDOROw=",
+                        "xH/DCseLHr9eKoYT8qsORZK7zVdEGYWHuVtsVrD95wY="
+                      ],
+                      "logIndex": "3038237864",
+                      "rootHash": "GOkAvgRVg5p+X/ZKSq7KvpgqtdqYdNq3+E6q7UzDEUA=",
+                      "treeSize": "3038238210"
+                    },
+                    "integratedTime": "1791531574",
+                    "kindVersion": {
+                      "kind": "dsse",
+                      "version": "0.0.1"
+                    },
+                    "logId": {
+                      "keyId": "wNI9atQGlz+VWfO6LRygH4QUfY/8W4RFwiT5i5WRgB0="
+                    },
+                    "logIndex": "3160142126"
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "capabilities": [
+          "storage",
+          "auth",
+          "github"
+        ],
+        "network": {
+          "hosts": []
+        },
+        "storage": {
+          "max_bytes": 4194304,
+          "accounts": true
+        },
+        "compute": {
+          "instruction_budget": null,
+          "memory_bytes": null
+        },
+        "agent": {
+          "profile": "read-only",
+          "tools": [],
+          "max_iterations": null,
+          "token_budget": null,
+          "model": {
+            "needs": [
+              "tool_calling"
+            ],
+            "tier": "standard",
+            "local_only": false
+          },
+          "instructions": "AGENT.md"
+        },
+        "requires": [
+          "publisher-github-v1"
+        ]
+      },
+      "listing": {
+        "schema": 1,
+        "subtitle": "Markdown drafts with reviewed GitHub saves",
+        "description": "Write Markdown with the Rinx article editor in a compatible OctoSense host. Recover local drafts after restart; connect GitHub through host OAuth, choose a repository and file, and review exact Markdown before saving. Requires a host with contract 1.8.0 / GitHub publisher support and the native Markdown editor; beta.2 cannot install this keyless release. Live GitHub OAuth and remote commits remain unverified. Optional Ask GitHub Notes requires separate agent consent and may send questions, context and permitted repository reads to your configured model. No agent write or approval tools are exposed; manual editing works without a model.",
+        "category": "productivity",
+        "keywords": [
+          "markdown",
+          "github",
+          "notes",
+          "sample"
+        ],
+        "screenshots": [
+          "screenshots/01-preview.png",
+          "screenshots/02-editor.png"
+        ],
+        "icon": "assets/icon.svg",
+        "platforms": [
+          "macos"
+        ],
+        "publisher": {
+          "name": "ymote",
+          "support": "https://github.com/ymote/octosense-github-notes/issues",
+          "privacy_policy_url": "https://github.com/ymote/octosense-github-notes/blob/main/PRIVACY.md"
+        },
+        "release_notes": "0.2.2: redesign GitHub sign-in on Repository & file: one Connect GitHub action with a plain-language choice between public and public-and-private access; an account card showing who is connected and with what access, with Use another account and a confirmed Disconnect; sign-in failures in plain words with Try again; repositories that load after connecting, where 0.2.1 still said No GitHub connection; and visible carets in the branch, path and commit fields. Editor, permissions, tools and draft format are unchanged. Live GitHub OAuth and remote commits remain unverified.",
+        "age_rating": "all",
+        "license": "Apache-2.0"
+      },
+      "tools": [
+        {
+          "name": "githubnotes.repositories",
+          "description": "List repositories available to the connected GitHub account.",
+          "input_schema": {
+            "additionalProperties": false,
+            "properties": {
+              "connection": {
+                "description": "The opaque GitHub connection bound to this app; never a provider token.",
+                "type": "string"
+              },
+              "page": {
+                "maximum": 1000,
+                "minimum": 1,
+                "type": "integer"
+              }
+            },
+            "required": [
+              "connection"
+            ],
+            "type": "object"
+          },
+          "output_schema": {
+            "items": {
+              "type": "object"
+            },
+            "type": "array"
+          },
+          "risk": "read",
+          "background": false,
+          "shareable": false,
+          "private_data": true,
+          "implemented_by": "host-service"
+        },
+        {
+          "name": "githubnotes.files",
+          "description": "List file and directory metadata in a selected repository branch.",
+          "input_schema": {
+            "additionalProperties": false,
+            "properties": {
+              "branch": {
+                "type": "string"
+              },
+              "connection": {
+                "description": "The opaque GitHub connection bound to this app; never a provider token.",
+                "type": "string"
+              },
+              "owner": {
+                "type": "string"
+              },
+              "path": {
+                "description": "Repository-relative directory; empty means the root.",
+                "type": "string"
+              },
+              "repo": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "connection",
+              "owner",
+              "repo",
+              "branch"
+            ],
+            "type": "object"
+          },
+          "output_schema": {
+            "additionalProperties": true,
+            "type": "object"
+          },
+          "risk": "read",
+          "background": false,
+          "shareable": false,
+          "private_data": true,
+          "implemented_by": "host-service"
+        },
+        {
+          "name": "githubnotes.read",
+          "description": "Read a UTF-8 note from the selected repository branch, including its current blob SHA.",
+          "input_schema": {
+            "additionalProperties": false,
+            "properties": {
+              "branch": {
+                "type": "string"
+              },
+              "connection": {
+                "description": "The opaque GitHub connection bound to this app; never a provider token.",
+                "type": "string"
+              },
+              "owner": {
+                "type": "string"
+              },
+              "path": {
+                "minLength": 1,
+                "type": "string"
+              },
+              "repo": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "connection",
+              "owner",
+              "repo",
+              "branch",
+              "path"
+            ],
+            "type": "object"
+          },
+          "output_schema": {
+            "additionalProperties": true,
+            "type": "object"
+          },
+          "risk": "read",
+          "background": false,
+          "shareable": false,
+          "private_data": true,
+          "implemented_by": "host-service"
+        }
+      ],
+      "artifact": "artifacts/io.github.ymote.githubnotes-0.2.2.bundle",
+      "publisher": "github:1408036635",
+      "publisher_key": "",
+      "source": {
+        "repository": "https://github.com/ymote/octosense-github-notes",
+        "commit": "e3f1e81105bf3d3e6c8acf731605b08b55720983"
+      },
+      "status": {
+        "state": "offered"
+      },
+      "admitted": "2026-10-09"
+    },
+    {
+      "manifest": {
+        "schema": 1,
+        "id": "io.github.ymote.googlecalendar",
+        "version": "0.2.1",
+        "name": "Google Calendar",
+        "integrity": {
+          "bundle_blake3": "515edb6edadc436630e7b333052b595c755230ad0a09710945020a22fcd074b4",
+          "signature": null,
+          "github": {
+            "repository": "ymote/octosense-google-calendar",
+            "repository_id": "1408036857",
+            "owner_id": "151983",
+            "workflow": ".github/workflows/publish-app.yml",
+            "tag": "v0.2.1",
+            "commit": "e4af7427680bdc331eb639f67dd6f53db5b85775",
+            "attestation": {
+              "dsseEnvelope": {
+                "payload": "eyJfdHlwZSI6Imh0dHBzOi8vaW4tdG90by5pby9TdGF0ZW1lbnQvdjEiLCJzdWJqZWN0IjpbeyJuYW1lIjoib2N0b3NlbnNlLWFwcC1tYW5pZmVzdC5qc29uIiwiZGlnZXN0Ijp7InNoYTI1NiI6ImJhMTdlODI5NWZmYThkZTJmZTJmYzZmOGRkMWYyMjAyNDZhMTg3NjQ0YTU4YzIwNWUxMTBhMGMzZmZiNDNjMzMifX1dLCJwcmVkaWNhdGVUeXBlIjoiaHR0cHM6Ly9zbHNhLmRldi9wcm92ZW5hbmNlL3YxIiwicHJlZGljYXRlIjp7ImJ1aWxkRGVmaW5pdGlvbiI6eyJidWlsZFR5cGUiOiJodHRwczovL2FjdGlvbnMuZ2l0aHViLmlvL2J1aWxkdHlwZXMvd29ya2Zsb3cvdjEiLCJleHRlcm5hbFBhcmFtZXRlcnMiOnsid29ya2Zsb3ciOnsicmVmIjoicmVmcy90YWdzL3YwLjIuMSIsInJlcG9zaXRvcnkiOiJodHRwczovL2dpdGh1Yi5jb20veW1vdGUvb2N0b3NlbnNlLWdvb2dsZS1jYWxlbmRhciIsInBhdGgiOiIuZ2l0aHViL3dvcmtmbG93cy9wdWJsaXNoLWFwcC55bWwifX0sImludGVybmFsUGFyYW1ldGVycyI6eyJnaXRodWIiOnsiZXZlbnRfbmFtZSI6InB1c2giLCJyZXBvc2l0b3J5X2lkIjoiMTQwODAzNjg1NyIsInJlcG9zaXRvcnlfb3duZXJfaWQiOiIxNTE5ODMiLCJydW5uZXJfZW52aXJvbm1lbnQiOiJnaXRodWItaG9zdGVkIn19LCJyZXNvbHZlZERlcGVuZGVuY2llcyI6W3sidXJpIjoiZ2l0K2h0dHBzOi8vZ2l0aHViLmNvbS95bW90ZS9vY3Rvc2Vuc2UtZ29vZ2xlLWNhbGVuZGFyQHJlZnMvdGFncy92MC4yLjEiLCJkaWdlc3QiOnsiZ2l0Q29tbWl0IjoiZTRhZjc0Mjc2ODBiZGMzMzFlYjYzOWY2N2RkNmY1M2RiNWI4NTc3NSJ9fV19LCJydW5EZXRhaWxzIjp7ImJ1aWxkZXIiOnsiaWQiOiJodHRwczovL2dpdGh1Yi5jb20veW1vdGUvb2N0b3NlbnNlLWdvb2dsZS1jYWxlbmRhci8uZ2l0aHViL3dvcmtmbG93cy9wdWJsaXNoLWFwcC55bWxAcmVmcy90YWdzL3YwLjIuMSJ9LCJtZXRhZGF0YSI6eyJpbnZvY2F0aW9uSWQiOiJodHRwczovL2dpdGh1Yi5jb20veW1vdGUvb2N0b3NlbnNlLWdvb2dsZS1jYWxlbmRhci9hY3Rpb25zL3J1bnMvMzc3NDk4ODg0ODMvYXR0ZW1wdHMvMSJ9fX19",
+                "payloadType": "application/vnd.in-toto+json",
+                "signatures": [
+                  {
+                    "sig": "MEUCICBwrI2tnCsznZ6gUrTiY/efEAxkV5tSFFIIrr7Ny4YkAiEA0hDzOKeIUI0lLSN/H1F1yI3XJEvVjJqMpnobLO/JFuY="
+                  }
+                ]
+              },
+              "mediaType": "application/vnd.dev.sigstore.bundle.v0.3+json",
+              "verificationMaterial": {
+                "certificate": {
+                  "rawBytes": "MIIHUDCCBtegAwIBAgIUXcI9OqlmotP/letLXZ0qGPlabxcwCgYIKoZIzj0EAwMwNzEVMBMGA1UEChMMc2lnc3RvcmUuZGV2MR4wHAYDVQQDExVzaWdzdG9yZS1pbnRlcm1lZGlhdGUwHhcNMjYxMDA4MDgyOTM1WhcNMjYxMDA4MDgzOTM1WjAAMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEDSfoU8rAcJ2ZOpscd8s5/jza4EEhQ6GdXGMtonJdIYGe1oA67B31btg69GUWAQFc48LsR8C8vgq3b0clTVLBa6OCBfYwggXyMA4GA1UdDwEB/wQEAwIHgDATBgNVHSUEDDAKBggrBgEFBQcDAzAfBgNVHSMEGDAWgBTf0+nPViQRlvmo2OkoVaLGLhhkPzBzBgNVHREBAf8EaTBnhmVodHRwczovL2dpdGh1Yi5jb20veW1vdGUvb2N0b3NlbnNlLWdvb2dsZS1jYWxlbmRhci8uZ2l0aHViL3dvcmtmbG93cy9wdWJsaXNoLWFwcC55bWxAcmVmcy90YWdzL3YwLjIuMTA5BgorBgEEAYO/MAEBBCtodHRwczovL3Rva2VuLmFjdGlvbnMuZ2l0aHVidXNlcmNvbnRlbnQuY29tMBIGCisGAQQBg78wAQIEBHB1c2gwNgYKKwYBBAGDvzABAwQoZTRhZjc0Mjc2ODBiZGMzMzFlYjYzOWY2N2RkNmY1M2RiNWI4NTc3NTAjBgorBgEEAYO/MAEEBBVQdWJsaXNoIE9jdG9TZW5zZSBhcHAwLQYKKwYBBAGDvzABBQQfeW1vdGUvb2N0b3NlbnNlLWdvb2dsZS1jYWxlbmRhcjAeBgorBgEEAYO/MAEGBBByZWZzL3RhZ3MvdjAuMi4xMDsGCisGAQQBg78wAQgELQwraHR0cHM6Ly90b2tlbi5hY3Rpb25zLmdpdGh1YnVzZXJjb250ZW50LmNvbTB1BgorBgEEAYO/MAEJBGcMZWh0dHBzOi8vZ2l0aHViLmNvbS95bW90ZS9vY3Rvc2Vuc2UtZ29vZ2xlLWNhbGVuZGFyLy5naXRodWIvd29ya2Zsb3dzL3B1Ymxpc2gtYXBwLnltbEByZWZzL3RhZ3MvdjAuMi4xMDgGCisGAQQBg78wAQoEKgwoZTRhZjc0Mjc2ODBiZGMzMzFlYjYzOWY2N2RkNmY1M2RiNWI4NTc3NTAdBgorBgEEAYO/MAELBA8MDWdpdGh1Yi1ob3N0ZWQwQgYKKwYBBAGDvzABDAQ0DDJodHRwczovL2dpdGh1Yi5jb20veW1vdGUvb2N0b3NlbnNlLWdvb2dsZS1jYWxlbmRhcjA4BgorBgEEAYO/MAENBCoMKGU0YWY3NDI3NjgwYmRjMzMxZWI2MzlmNjdkZDZmNTNkYjViODU3NzUwIAYKKwYBBAGDvzABDgQSDBByZWZzL3RhZ3MvdjAuMi4xMBoGCisGAQQBg78wAQ8EDAwKMTQwODAzNjg1NzAoBgorBgEEAYO/MAEQBBoMGGh0dHBzOi8vZ2l0aHViLmNvbS95bW90ZTAWBgorBgEEAYO/MAERBAgMBjE1MTk4MzB1BgorBgEEAYO/MAESBGcMZWh0dHBzOi8vZ2l0aHViLmNvbS95bW90ZS9vY3Rvc2Vuc2UtZ29vZ2xlLWNhbGVuZGFyLy5naXRodWIvd29ya2Zsb3dzL3B1Ymxpc2gtYXBwLnltbEByZWZzL3RhZ3MvdjAuMi4xMDgGCisGAQQBg78wARMEKgwoZTRhZjc0Mjc2ODBiZGMzMzFlYjYzOWY2N2RkNmY1M2RiNWI4NTc3NTAUBgorBgEEAYO/MAEUBAYMBHB1c2gwZgYKKwYBBAGDvzABFQRYDFZodHRwczovL2dpdGh1Yi5jb20veW1vdGUvb2N0b3NlbnNlLWdvb2dsZS1jYWxlbmRhci9hY3Rpb25zL3J1bnMvMzc3NDk4ODg0ODMvYXR0ZW1wdHMvMTAWBgorBgEEAYO/MAEWBAgMBnB1YmxpYzBbBgorBgEEAYO/MAEYBE0MS3JlcG86eW1vdGVAMTUxOTgzL29jdG9zZW5zZS1nb29nbGUtY2FsZW5kYXJAMTQwODAzNjg1NzpyZWY6cmVmcy90YWdzL3YwLjIuMTCBigYKKwYBBAHWeQIEAgR8BHoAeAB2AN09MGrGxxEyYxkeHJlnNwKiSl643jyt/4eKcoAvKe6OAAABoRqh0j8AAAQDAEcwRQIhAOIhaCS687U9HfXvqj+/IwBRenHVMZsf5LSgCsCNV0EIAiBTPyHs4LnU9paMi2jgLK1jXxwU7X4pA7UuAskcJYsywjAKBggqhkjOPQQDAwNnADBkAjBQBaB00yE2b1610RdkDRN+Vlqg+DrPRGYBcXngjMGgJxNozPRcHlHzucXDqDT9bXgCMATRXDvOFK7oWJgfQaRI58q7NqsHhNPDwQ4mBeK1pPDfC9CXlYTBm+OaH4aYtgSwmA=="
+                },
+                "timestampVerificationData": {},
+                "tlogEntries": [
+                  {
+                    "canonicalizedBody": "eyJhcGlWZXJzaW9uIjoiMC4wLjEiLCJraW5kIjoiZHNzZSIsInNwZWMiOnsiZW52ZWxvcGVIYXNoIjp7ImFsZ29yaXRobSI6InNoYTI1NiIsInZhbHVlIjoiMGFmMDUzNmVmOGVkZjhhZDFhYTI3ZWE2OGE4YjhhMTg3OGRkOGJhYTIxMmM1ZjA0YWMyNmE2OWY3ZTJjZjUwOCJ9LCJwYXlsb2FkSGFzaCI6eyJhbGdvcml0aG0iOiJzaGEyNTYiLCJ2YWx1ZSI6IjI1NzliYjBmOWZjMDE5ZmIyYzRiYjY3YjM5ODNlZjMxMDQ2YzFhY2UwM2Q0N2ExZDQ5MWFjYTVjMjAyMTE1ZDIifSwic2lnbmF0dXJlcyI6W3sic2lnbmF0dXJlIjoiTUVVQ0lDQndySTJ0bkNzem5aNmdVclRpWS9lZkVBeGtWNXRTRkZJSXJyN055NFlrQWlFQTBoRHpPS2VJVUkwbExTTi9IMUYxeUkzWEpFdlZqSnFNcG5vYkxPL0pGdVk9IiwidmVyaWZpZXIiOiJMUzB0TFMxQ1JVZEpUaUJEUlZKVVNVWkpRMEZVUlMwdExTMHRDazFKU1VoVlJFTkRRblJsWjBGM1NVSkJaMGxWV0dOSk9VOXhiRzF2ZEZBdmJHVjBURmhhTUhGSFVHeGhZbmhqZDBObldVbExiMXBKZW1vd1JVRjNUWGNLVG5wRlZrMUNUVWRCTVZWRlEyaE5UV015Ykc1ak0xSjJZMjFWZFZwSFZqSk5ValIzU0VGWlJGWlJVVVJGZUZaNllWZGtlbVJIT1hsYVV6RndZbTVTYkFwamJURnNXa2RzYUdSSFZYZElhR05PVFdwWmVFMUVRVFJOUkdkNVQxUk5NVmRvWTA1TmFsbDRUVVJCTkUxRVozcFBWRTB4VjJwQlFVMUdhM2RGZDFsSUNrdHZXa2w2YWpCRFFWRlpTVXR2V2tsNmFqQkVRVkZqUkZGblFVVkVVMlp2VlRoeVFXTktNbHBQY0hOalpEaHpOUzlxZW1FMFJVVm9VVFpIWkZoSFRYUUtiMjVLWkVsWlIyVXhiMEUyTjBJek1XSjBaelk1UjFWWFFWRkdZelE0VEhOU09FTTRkbWR4TTJJd1kyeFVWa3hDWVRaUFEwSm1XWGRuWjFoNVRVRTBSd3BCTVZWa1JIZEZRaTkzVVVWQmQwbElaMFJCVkVKblRsWklVMVZGUkVSQlMwSm5aM0pDWjBWR1FsRmpSRUY2UVdaQ1owNVdTRk5OUlVkRVFWZG5RbFJtQ2pBcmJsQldhVkZTYkhadGJ6SlBhMjlXWVV4SFRHaG9hMUI2UW5wQ1owNVdTRkpGUWtGbU9FVmhWRUp1YUcxV2IyUklVbmRqZW05MlRESmtjR1JIYURFS1dXazFhbUl5TUhabFZ6RjJaRWRWZG1JeVRqQmlNMDVzWW01T2JFeFhaSFppTW1SeldsTXhhbGxYZUd4aWJWSm9ZMms0ZFZveWJEQmhTRlpwVEROa2RncGpiWFJ0WWtjNU0yTjVPWGRrVjBwellWaE9iMHhYUm5kalF6VTFZbGQ0UVdOdFZtMWplVGt3V1Zka2Vrd3pXWGRNYWtsMVRWUkJOVUpuYjNKQ1owVkZDa0ZaVHk5TlFVVkNRa04wYjJSSVVuZGplbTkyVEROU2RtRXlWblZNYlVacVpFZHNkbUp1VFhWYU1td3dZVWhXYVdSWVRteGpiVTUyWW01U2JHSnVVWFVLV1RJNWRFMUNTVWREYVhOSFFWRlJRbWMzT0hkQlVVbEZRa2hDTVdNeVozZE9aMWxMUzNkWlFrSkJSMFIyZWtGQ1FYZFJiMXBVVW1oYWFtTXdUV3BqTWdwUFJFSnBXa2ROZWsxNlJteFphbGw2VDFkWk1rNHlVbXRPYlZreFRUSlNhVTVYU1RST1ZHTXpUbFJCYWtKbmIzSkNaMFZGUVZsUEwwMUJSVVZDUWxaUkNtUlhTbk5oV0U1dlNVVTVhbVJIT1ZSYVZ6VjZXbE5DYUdOSVFYZE1VVmxMUzNkWlFrSkJSMFIyZWtGQ1FsRlJabVZYTVhaa1IxVjJZakpPTUdJelRtd0tZbTVPYkV4WFpIWmlNbVJ6V2xNeGFsbFhlR3hpYlZKb1kycEJaVUpuYjNKQ1owVkZRVmxQTDAxQlJVZENRa0o1V2xkYWVrd3pVbWhhTTAxMlpHcEJkUXBOYVRSNFRVUnpSME5wYzBkQlVWRkNaemM0ZDBGUlowVk1VWGR5WVVoU01HTklUVFpNZVRrd1lqSjBiR0pwTldoWk0xSndZakkxZWt4dFpIQmtSMmd4Q2xsdVZucGFXRXBxWWpJMU1GcFhOVEJNYlU1MllsUkNNVUpuYjNKQ1owVkZRVmxQTDAxQlJVcENSMk5OV2xkb01HUklRbnBQYVRoMldqSnNNR0ZJVm1rS1RHMU9kbUpUT1RWaVZ6a3dXbE01ZGxrelVuWmpNbFoxWXpKVmRGb3lPWFphTW5oc1RGZE9hR0pIVm5WYVIwWjVUSGsxYm1GWVVtOWtWMGwyWkRJNWVRcGhNbHB6WWpOa2Vrd3pRakZaYlhod1l6Sm5kRmxZUW5kTWJteDBZa1ZDZVZwWFducE1NMUpvV2pOTmRtUnFRWFZOYVRSNFRVUm5SME5wYzBkQlVWRkNDbWMzT0hkQlVXOUZTMmQzYjFwVVVtaGFhbU13VFdwak1rOUVRbWxhUjAxNlRYcEdiRmxxV1hwUFYxa3lUakpTYTA1dFdURk5NbEpwVGxkSk5FNVVZek1LVGxSQlpFSm5iM0pDWjBWRlFWbFBMMDFCUlV4Q1FUaE5SRmRrY0dSSGFERlphVEZ2WWpOT01GcFhVWGRSWjFsTFMzZFpRa0pCUjBSMmVrRkNSRUZSTUFwRVJFcHZaRWhTZDJONmIzWk1NbVJ3WkVkb01WbHBOV3BpTWpCMlpWY3hkbVJIVlhaaU1rNHdZak5PYkdKdVRteE1WMlIyWWpKa2MxcFRNV3BaVjNoc0NtSnRVbWhqYWtFMFFtZHZja0puUlVWQldVOHZUVUZGVGtKRGIwMUxSMVV3V1ZkWk0wNUVTVE5PYW1kM1dXMVNhazE2VFhoYVYwa3lUWHBzYlU1cVpHc0tXa1JhYlU1VVRtdFphbFpwVDBSVk0wNTZWWGRKUVZsTFMzZFpRa0pCUjBSMmVrRkNSR2RSVTBSQ1FubGFWMXA2VEROU2FGb3pUWFprYWtGMVRXazBlQXBOUW05SFEybHpSMEZSVVVKbk56aDNRVkU0UlVSQmQwdE5WRkYzVDBSQmVrNXFaekZPZWtGdlFtZHZja0puUlVWQldVOHZUVUZGVVVKQ2IwMUhSMmd3Q21SSVFucFBhVGgyV2pKc01HRklWbWxNYlU1MllsTTVOV0pYT1RCYVZFRlhRbWR2Y2tKblJVVkJXVTh2VFVGRlVrSkJaMDFDYWtVeFRWUnJORTE2UWpFS1FtZHZja0puUlVWQldVOHZUVUZGVTBKSFkwMWFWMmd3WkVoQ2VrOXBPSFphTW13d1lVaFdhVXh0VG5aaVV6azFZbGM1TUZwVE9YWlpNMUoyWXpKV2RRcGpNbFYwV2pJNWRsb3llR3hNVjA1b1lrZFdkVnBIUm5sTWVUVnVZVmhTYjJSWFNYWmtNamw1WVRKYWMySXpaSHBNTTBJeFdXMTRjR015WjNSWldFSjNDa3h1YkhSaVJVSjVXbGRhZWt3elVtaGFNMDEyWkdwQmRVMXBOSGhOUkdkSFEybHpSMEZSVVVKbk56aDNRVkpOUlV0bmQyOWFWRkpvV21wak1FMXFZeklLVDBSQ2FWcEhUWHBOZWtac1dXcFplazlYV1RKT01sSnJUbTFaTVUweVVtbE9WMGswVGxSak0wNVVRVlZDWjI5eVFtZEZSVUZaVHk5TlFVVlZRa0ZaVFFwQ1NFSXhZekpuZDFwbldVdExkMWxDUWtGSFJIWjZRVUpHVVZKWlJFWmFiMlJJVW5kamVtOTJUREprY0dSSGFERlphVFZxWWpJd2RtVlhNWFprUjFWMkNtSXlUakJpTTA1c1ltNU9iRXhYWkhaaU1tUnpXbE14YWxsWGVHeGliVkpvWTJrNWFGa3pVbkJpTWpWNlRETktNV0p1VFhaTmVtTXpUa1JyTkU5RVp6QUtUMFJOZGxsWVVqQmFWekYzWkVoTmRrMVVRVmRDWjI5eVFtZEZSVUZaVHk5TlFVVlhRa0ZuVFVKdVFqRlpiWGh3V1hwQ1lrSm5iM0pDWjBWRlFWbFBMd3BOUVVWWlFrVXdUVk16U214alJ6ZzJaVmN4ZG1SSFZrRk5WRlY0VDFSbmVrd3lPV3BrUnpsNldsYzFlbHBUTVc1aU1qbHVZa2RWZEZreVJuTmFWelZyQ2xsWVNrRk5WRkYzVDBSQmVrNXFaekZPZW5CNVdsZFpObU50Vm0xamVUa3dXVmRrZWt3eldYZE1ha2wxVFZSRFFtbG5XVXRMZDFsQ1FrRklWMlZSU1VVS1FXZFNPRUpJYjBGbFFVSXlRVTR3T1UxSGNrZDRlRVY1V1hoclpVaEtiRzVPZDB0cFUydzJORE5xZVhRdk5HVkxZMjlCZGt0bE5rOUJRVUZDYjFKeGFBb3dhamhCUVVGUlJFRkZZM2RTVVVsb1FVOUphR0ZEVXpZNE4xVTVTR1pZZG5GcUt5OUpkMEpTWlc1SVZrMWFjMlkxVEZOblEzTkRUbFl3UlVsQmFVSlVDbEI1U0hNMFRHNVZPWEJoVFdreWFtZE1TekZxV0hoM1ZUZFlOSEJCTjFWMVFYTnJZMHBaYzNsM2FrRkxRbWRuY1docmFrOVFVVkZFUVhkT2JrRkVRbXNLUVdwQ1VVSmhRakF3ZVVVeVlqRTJNVEJTWkd0RVVrNHJWbXh4Wnl0RWNsQlNSMWxDWTFodVoycE5SMmRLZUU1dmVsQlNZMGhzU0hwMVkxaEVjVVJVT1FwaVdHZERUVUZVVWxoRWRrOUdTemR2VjBwblpsRmhVa2sxT0hFM1RuRnpTR2hPVUVSM1VUUnRRbVZMTVhCUVJHWkRPVU5ZYkZsVVFtMHJUMkZJTkdGWkNuUm5VM2R0UVQwOUNpMHRMUzB0UlU1RUlFTkZVbFJKUmtsRFFWUkZMUzB0TFMwSyJ9XX19",
+                    "inclusionPromise": {
+                      "signedEntryTimestamp": "MEQCIGEnouyicJclBhJgbeoSiEUUspgJW4Oya01+pkozc3YYAiAwhtfq+5/CwriO4YeLX4n5na/MCXwMJoqENBwzVql5hg=="
+                    },
+                    "inclusionProof": {
+                      "checkpoint": {
+                        "envelope": "rekor.sigstore.dev - 1193050959916656506\n3022597130\nR5Pe1s7tkYcg/RIiHgsMoephmsZRmQoM5kJ+p9PnQck=\n\n— rekor.sigstore.dev wNI9ajBEAiB53a3RRTBMe/VJeaOWDH8zbcw5McdZ4eTaNcX5fbKu3QIgdZrH6RH+gtWCoVFqvU7SHMh2RV2XtRAMiOtqIXOxk2I=\n"
+                      },
+                      "hashes": [
+                        "U3hFejVFxOJWzW8xbAj5Ijdas44mkOLsZ72NtQp3ObQ=",
+                        "dGi8Jaqhefs8rRUkmvgr7UbN9GmDiueD7Ct6Z/c8h0o=",
+                        "Qr1bnd4smJC87TljpgfMW+C3EqX8Blv4omR2Ig2+6sY=",
+                        "pEaDzgxtarVIp9rKinPIZOm+FLERlewwaaCaoGtVHwo=",
+                        "gPqsU/75adO9YGhNDgwJtTYxcF8XLzAegzJk/tWr1Ak=",
+                        "PdEwCaFiGGxcKJ+3sZafUg2VXReQpv0NHbOWGb5T+q0=",
+                        "zsmkPjLzvFF7FOBgPQiPfSNq9jPINNRz/8wilejc32E=",
+                        "+fV0ZkE6Jxl1LHLISVNigHxUrY1QRzID0AHUlv5Ageg=",
+                        "jeIgJMwv4mb5vit/2Ww85ocLga9IVMqK+KZMHUnlhhA=",
+                        "v0zQI2OZyW+3Ngqy0VI8H1j/qJ9U8uCL5dTxffNEx8E=",
+                        "Lt4NL15OO92esk4hxlyNt5kjMOJFyZp1b8OweMJkwuA=",
+                        "C6Oe3oRwpkdzfgweoIqcbuGS+BvcIYFiDXwU3MqunqI=",
+                        "MB3Jprd+viq+92zuvjw0Q/zaf0g4ikRxFbV+NpP4ISs=",
+                        "9EknQ1dYJ8F0Mj7pSFDdIeFbIavS54i5cX5338ZT2jQ=",
+                        "S0K3yoNmY86X8nFeSBgWlb3CDEqXg+5oVroXNvnM+mM=",
+                        "xGHbkjO/PXHGEwHvm5UqRjcsT7/iwSQXxidi4cIY51A=",
+                        "hafZfJdzUX/yyCr3Anv7Qq1DWVaWxotaclNRcl/O9SQ=",
+                        "NlOclldmKPA1tMKIskqHAwuQDYHp31YwpK+OOMrMccc=",
+                        "qxzHanAzz57SDdmJe0B7bJK72NTIBbwEMGBBKvDOROw=",
+                        "xH/DCseLHr9eKoYT8qsORZK7zVdEGYWHuVtsVrD95wY="
+                      ],
+                      "logIndex": "3022597103",
+                      "rootHash": "R5Pe1s7tkYcg/RIiHgsMoephmsZRmQoM5kJ+p9PnQck=",
+                      "treeSize": "3022597130"
+                    },
+                    "integratedTime": "1791448175",
+                    "kindVersion": {
+                      "kind": "dsse",
+                      "version": "0.0.1"
+                    },
+                    "logId": {
+                      "keyId": "wNI9atQGlz+VWfO6LRygH4QUfY/8W4RFwiT5i5WRgB0="
+                    },
+                    "logIndex": "3144501365"
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "capabilities": [
+          "storage",
+          "auth",
+          "gcalendar",
+          "glance",
+          "octos.session.open",
+          "octos.turn.start"
+        ],
+        "network": {
+          "hosts": []
+        },
+        "storage": {
+          "max_bytes": 1048576,
+          "accounts": true,
+          "agent_workspace": "none"
+        },
+        "compute": {
+          "instruction_budget": null,
+          "memory_bytes": null
+        },
+        "agent": {
+          "profile": "read-only",
+          "tools": [],
+          "max_iterations": null,
+          "token_budget": null,
+          "model": {
+            "needs": [
+              "tool_calling"
+            ],
+            "tier": "standard",
+            "local_only": false
+          },
+          "instructions": "AGENT.md"
+        },
+        "requires": [
+          "publisher-github-v1"
+        ]
+      },
+      "listing": {
+        "schema": 1,
+        "subtitle": "Calendar drafts, review and event advice",
+        "description": "MacOS developer preview: view a bounded Google agenda, keep event drafts, review changes in the host and discuss a selected event with a read-only assistant. Uses host-managed Google authorization and optional consented app-agent tools; credentials stay in the host. Fresh GitHub-published app identity with separate storage/account grants from the legacy sample. Requires contract 1.8.0 / publisher-github-v1 and compatible connected services. Includes fictional local UI states. Publishing and local UI tests do not validate live Google login, provider writes, model behavior or physical approval. Android Google authorization is unavailable; only macOS is advertised.",
+        "category": "productivity",
+        "keywords": [
+          "calendar",
+          "Google",
+          "OAuth",
+          "sample"
+        ],
+        "screenshots": [
+          "screenshots/01-local-draft.png",
+          "screenshots/02-notes.png",
+          "screenshots/03-host-required.png"
+        ],
+        "icon": "assets/icon.svg",
+        "platforms": [
+          "macos"
+        ],
+        "publisher": {
+          "name": "ymote",
+          "support": "https://github.com/ymote/octosense-google-calendar/issues",
+          "privacy_policy_url": "https://github.com/ymote/octosense-google-calendar/blob/main/PRIVACY.md"
+        },
+        "release_notes": "0.2.1: generated release receipts now distinguish release creation from App Hub admission, and direct publishers to open or update the existing submission issue. App UI, tool permissions and storage layout are unchanged from 0.2.0. This immutable update supports verified install/update and local-draft retention checks; live Google/model/provider writes remain outside the test scope.",
+        "age_rating": "all",
+        "license": "Apache-2.0"
+      },
+      "tools": [
+        {
+          "name": "googlecalendar.calendars",
+          "description": "List calendars for the connected Google account.",
+          "input_schema": {
+            "additionalProperties": false,
+            "properties": {
+              "connection": {
+                "description": "The opaque Google connection bound to this app; never a token.",
+                "type": "string"
+              },
+              "page_token": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "connection"
+            ],
+            "type": "object"
+          },
+          "output_schema": {
+            "additionalProperties": true,
+            "type": "object"
+          },
+          "risk": "read",
+          "background": false,
+          "shareable": false,
+          "private_data": true,
+          "implemented_by": "host-service"
+        },
+        {
+          "name": "googlecalendar.cached",
+          "description": "Read the last completely synchronized agenda for the selected calendar.",
+          "input_schema": {
+            "additionalProperties": false,
+            "properties": {
+              "calendar": {
+                "description": "The selected Google Calendar ID.",
+                "type": "string"
+              },
+              "connection": {
+                "description": "The opaque Google connection bound to this app; never a token.",
+                "type": "string"
+              }
+            },
+            "required": [
+              "connection",
+              "calendar"
+            ],
+            "type": "object"
+          },
+          "output_schema": {
+            "additionalProperties": true,
+            "type": "object"
+          },
+          "risk": "read",
+          "background": false,
+          "shareable": false,
+          "private_data": true,
+          "implemented_by": "host-service"
+        },
+        {
+          "name": "googlecalendar.refresh",
+          "description": "Synchronize Google Calendar and return a complete event snapshot; failed pages preserve the previous cache.",
+          "input_schema": {
+            "additionalProperties": false,
+            "properties": {
+              "calendar": {
+                "description": "The selected Google Calendar ID.",
+                "type": "string"
+              },
+              "connection": {
+                "description": "The opaque Google connection bound to this app; never a token.",
+                "type": "string"
+              }
+            },
+            "required": [
+              "connection",
+              "calendar"
+            ],
+            "type": "object"
+          },
+          "output_schema": {
+            "additionalProperties": true,
+            "type": "object"
+          },
+          "risk": "read",
+          "background": false,
+          "shareable": false,
+          "private_data": true,
+          "implemented_by": "host-service"
+        },
+        {
+          "name": "googlecalendar.event",
+          "description": "Read one Google event with its current ETag.",
+          "input_schema": {
+            "additionalProperties": false,
+            "properties": {
+              "calendar": {
+                "description": "The selected Google Calendar ID.",
+                "type": "string"
+              },
+              "connection": {
+                "description": "The opaque Google connection bound to this app; never a token.",
+                "type": "string"
+              },
+              "event_id": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "connection",
+              "calendar",
+              "event_id"
+            ],
+            "type": "object"
+          },
+          "output_schema": {
+            "additionalProperties": true,
+            "type": "object"
+          },
+          "risk": "read",
+          "background": false,
+          "shareable": false,
+          "private_data": true,
+          "implemented_by": "host-service"
+        }
+      ],
+      "artifact": "artifacts/io.github.ymote.googlecalendar-0.2.1.bundle",
+      "publisher": "github:1408036857",
+      "publisher_key": "",
+      "source": {
+        "repository": "https://github.com/ymote/octosense-google-calendar",
+        "commit": "e4af7427680bdc331eb639f67dd6f53db5b85775"
+      },
+      "status": {
+        "state": "offered"
+      },
+      "admitted": "2026-10-08"
+    },
+    {
+      "manifest": {
+        "schema": 1,
+        "id": "io.github.ymote.inboxassistant",
+        "version": "0.2.1",
+        "name": "Inbox Assistant",
+        "integrity": {
+          "bundle_blake3": "d07595f7a3815b0c4ca396e18ab458fd41965e3d0602a15ac080ea1958a5c86c",
+          "signature": null,
+          "github": {
+            "repository": "ymote/octosense-inbox-assistant",
+            "repository_id": "1408036757",
+            "owner_id": "151983",
+            "workflow": ".github/workflows/publish-app.yml",
+            "tag": "v0.2.1",
+            "commit": "f30f8a29fbe22507c68be15a5e737e7749abde83",
+            "attestation": {
+              "dsseEnvelope": {
+                "payload": "eyJfdHlwZSI6Imh0dHBzOi8vaW4tdG90by5pby9TdGF0ZW1lbnQvdjEiLCJzdWJqZWN0IjpbeyJuYW1lIjoib2N0b3NlbnNlLWFwcC1tYW5pZmVzdC5qc29uIiwiZGlnZXN0Ijp7InNoYTI1NiI6ImI2MzQyNmVhOGYyMGQxYzBjMjJjMDljOWRmOTUxYjg0NThhYjJiY2VjMDA4NTY5YzYxYjFhNDY2Y2YwNDdlOTMifX1dLCJwcmVkaWNhdGVUeXBlIjoiaHR0cHM6Ly9zbHNhLmRldi9wcm92ZW5hbmNlL3YxIiwicHJlZGljYXRlIjp7ImJ1aWxkRGVmaW5pdGlvbiI6eyJidWlsZFR5cGUiOiJodHRwczovL2FjdGlvbnMuZ2l0aHViLmlvL2J1aWxkdHlwZXMvd29ya2Zsb3cvdjEiLCJleHRlcm5hbFBhcmFtZXRlcnMiOnsid29ya2Zsb3ciOnsicmVmIjoicmVmcy90YWdzL3YwLjIuMSIsInJlcG9zaXRvcnkiOiJodHRwczovL2dpdGh1Yi5jb20veW1vdGUvb2N0b3NlbnNlLWluYm94LWFzc2lzdGFudCIsInBhdGgiOiIuZ2l0aHViL3dvcmtmbG93cy9wdWJsaXNoLWFwcC55bWwifX0sImludGVybmFsUGFyYW1ldGVycyI6eyJnaXRodWIiOnsiZXZlbnRfbmFtZSI6InB1c2giLCJyZXBvc2l0b3J5X2lkIjoiMTQwODAzNjc1NyIsInJlcG9zaXRvcnlfb3duZXJfaWQiOiIxNTE5ODMiLCJydW5uZXJfZW52aXJvbm1lbnQiOiJnaXRodWItaG9zdGVkIn19LCJyZXNvbHZlZERlcGVuZGVuY2llcyI6W3sidXJpIjoiZ2l0K2h0dHBzOi8vZ2l0aHViLmNvbS95bW90ZS9vY3Rvc2Vuc2UtaW5ib3gtYXNzaXN0YW50QHJlZnMvdGFncy92MC4yLjEiLCJkaWdlc3QiOnsiZ2l0Q29tbWl0IjoiZjMwZjhhMjlmYmUyMjUwN2M2OGJlMTVhNWU3MzdlNzc0OWFiZGU4MyJ9fV19LCJydW5EZXRhaWxzIjp7ImJ1aWxkZXIiOnsiaWQiOiJodHRwczovL2dpdGh1Yi5jb20veW1vdGUvb2N0b3NlbnNlLWluYm94LWFzc2lzdGFudC8uZ2l0aHViL3dvcmtmbG93cy9wdWJsaXNoLWFwcC55bWxAcmVmcy90YWdzL3YwLjIuMSJ9LCJtZXRhZGF0YSI6eyJpbnZvY2F0aW9uSWQiOiJodHRwczovL2dpdGh1Yi5jb20veW1vdGUvb2N0b3NlbnNlLWluYm94LWFzc2lzdGFudC9hY3Rpb25zL3J1bnMvMzc3NDk4ODEyNTkvYXR0ZW1wdHMvMSJ9fX19",
+                "payloadType": "application/vnd.in-toto+json",
+                "signatures": [
+                  {
+                    "sig": "MEUCIACpuCHOXcoJQph/hJFpGyEUsbs1q957iUBSqYI/Gc0QAiEA7/f41tmCpFIaeCl5n9+CNQLlP8dnf8MYAJ7FdzxNN5M="
+                  }
+                ]
+              },
+              "mediaType": "application/vnd.dev.sigstore.bundle.v0.3+json",
+              "verificationMaterial": {
+                "certificate": {
+                  "rawBytes": "MIIHUDCCBtagAwIBAgIUCpXIb4ojzEZ5So+JUdx7ScB2uH8wCgYIKoZIzj0EAwMwNzEVMBMGA1UEChMMc2lnc3RvcmUuZGV2MR4wHAYDVQQDExVzaWdzdG9yZS1pbnRlcm1lZGlhdGUwHhcNMjYxMDA4MDgyODUxWhcNMjYxMDA4MDgzODUxWjAAMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEhlWlM7B7E+4lT6Fr1AMgli1ZcLmHfr8cen0X1rOcIH8xiqRjsGc4Xa1jDV5XJNuVlDFzYOaRpv20h9y/VvsEj6OCBfUwggXxMA4GA1UdDwEB/wQEAwIHgDATBgNVHSUEDDAKBggrBgEFBQcDAzAfBgNVHSMEGDAWgBTf0+nPViQRlvmo2OkoVaLGLhhkPzBzBgNVHREBAf8EaTBnhmVodHRwczovL2dpdGh1Yi5jb20veW1vdGUvb2N0b3NlbnNlLWluYm94LWFzc2lzdGFudC8uZ2l0aHViL3dvcmtmbG93cy9wdWJsaXNoLWFwcC55bWxAcmVmcy90YWdzL3YwLjIuMTA5BgorBgEEAYO/MAEBBCtodHRwczovL3Rva2VuLmFjdGlvbnMuZ2l0aHVidXNlcmNvbnRlbnQuY29tMBIGCisGAQQBg78wAQIEBHB1c2gwNgYKKwYBBAGDvzABAwQoZjMwZjhhMjlmYmUyMjUwN2M2OGJlMTVhNWU3MzdlNzc0OWFiZGU4MzAjBgorBgEEAYO/MAEEBBVQdWJsaXNoIE9jdG9TZW5zZSBhcHAwLQYKKwYBBAGDvzABBQQfeW1vdGUvb2N0b3NlbnNlLWluYm94LWFzc2lzdGFudDAeBgorBgEEAYO/MAEGBBByZWZzL3RhZ3MvdjAuMi4xMDsGCisGAQQBg78wAQgELQwraHR0cHM6Ly90b2tlbi5hY3Rpb25zLmdpdGh1YnVzZXJjb250ZW50LmNvbTB1BgorBgEEAYO/MAEJBGcMZWh0dHBzOi8vZ2l0aHViLmNvbS95bW90ZS9vY3Rvc2Vuc2UtaW5ib3gtYXNzaXN0YW50Ly5naXRodWIvd29ya2Zsb3dzL3B1Ymxpc2gtYXBwLnltbEByZWZzL3RhZ3MvdjAuMi4xMDgGCisGAQQBg78wAQoEKgwoZjMwZjhhMjlmYmUyMjUwN2M2OGJlMTVhNWU3MzdlNzc0OWFiZGU4MzAdBgorBgEEAYO/MAELBA8MDWdpdGh1Yi1ob3N0ZWQwQgYKKwYBBAGDvzABDAQ0DDJodHRwczovL2dpdGh1Yi5jb20veW1vdGUvb2N0b3NlbnNlLWluYm94LWFzc2lzdGFudDA4BgorBgEEAYO/MAENBCoMKGYzMGY4YTI5ZmJlMjI1MDdjNjhiZTE1YTVlNzM3ZTc3NDlhYmRlODMwIAYKKwYBBAGDvzABDgQSDBByZWZzL3RhZ3MvdjAuMi4xMBoGCisGAQQBg78wAQ8EDAwKMTQwODAzNjc1NzAoBgorBgEEAYO/MAEQBBoMGGh0dHBzOi8vZ2l0aHViLmNvbS95bW90ZTAWBgorBgEEAYO/MAERBAgMBjE1MTk4MzB1BgorBgEEAYO/MAESBGcMZWh0dHBzOi8vZ2l0aHViLmNvbS95bW90ZS9vY3Rvc2Vuc2UtaW5ib3gtYXNzaXN0YW50Ly5naXRodWIvd29ya2Zsb3dzL3B1Ymxpc2gtYXBwLnltbEByZWZzL3RhZ3MvdjAuMi4xMDgGCisGAQQBg78wARMEKgwoZjMwZjhhMjlmYmUyMjUwN2M2OGJlMTVhNWU3MzdlNzc0OWFiZGU4MzAUBgorBgEEAYO/MAEUBAYMBHB1c2gwZgYKKwYBBAGDvzABFQRYDFZodHRwczovL2dpdGh1Yi5jb20veW1vdGUvb2N0b3NlbnNlLWluYm94LWFzc2lzdGFudC9hY3Rpb25zL3J1bnMvMzc3NDk4ODEyNTkvYXR0ZW1wdHMvMTAWBgorBgEEAYO/MAEWBAgMBnB1YmxpYzBbBgorBgEEAYO/MAEYBE0MS3JlcG86eW1vdGVAMTUxOTgzL29jdG9zZW5zZS1pbmJveC1hc3Npc3RhbnRAMTQwODAzNjc1NzpyZWY6cmVmcy90YWdzL3YwLjIuMTCBiQYKKwYBBAHWeQIEAgR7BHkAdwB1AN09MGrGxxEyYxkeHJlnNwKiSl643jyt/4eKcoAvKe6OAAABoRqhKTsAAAQDAEYwRAIgN6yHGsK5TxGoF6W7oJq8oUCr5kdvHUsgF+KwlzLYIWUCIGzRjKjoninQv4M7/Ydc4Gu6BnZci0WRH4lGGG+iO67GMAoGCCqGSM49BAMDA2gAMGUCMQClgoeLgfVagyMY/XHBXdigoeATTIJ3zDGqcJoipQn2jr5TEzE/F8FroTxc0B+MPB8CMAnoPFVLrhRsUTkBYii+Bzodm9B2jFiWsIZpdkHCjtqhLuzMOONMFmz0g0S76bgVWg=="
+                },
+                "timestampVerificationData": {},
+                "tlogEntries": [
+                  {
+                    "canonicalizedBody": "eyJhcGlWZXJzaW9uIjoiMC4wLjEiLCJraW5kIjoiZHNzZSIsInNwZWMiOnsiZW52ZWxvcGVIYXNoIjp7ImFsZ29yaXRobSI6InNoYTI1NiIsInZhbHVlIjoiM2IxNjM5MjYyMDhiZTIzMjQwZTEwNzYxMmI2NmVjMTU2ZmZiODY4MWI0NDM4N2Q1ZTRlMWVjODA2NDhiMzczNCJ9LCJwYXlsb2FkSGFzaCI6eyJhbGdvcml0aG0iOiJzaGEyNTYiLCJ2YWx1ZSI6IjRiMmI5MzIxNTAzNmY1ZWMzM2M4ZDFhOWExZTIzYzg4ODBmYmJlY2NjN2M0ODM0NjVlMGJhYjY5YmQ5MDBjZmEifSwic2lnbmF0dXJlcyI6W3sic2lnbmF0dXJlIjoiTUVVQ0lBQ3B1Q0hPWGNvSlFwaC9oSkZwR3lFVXNiczFxOTU3aVVCU3FZSS9HYzBRQWlFQTcvZjQxdG1DcEZJYWVDbDVuOStDTlFMbFA4ZG5mOE1ZQUo3RmR6eE5ONU09IiwidmVyaWZpZXIiOiJMUzB0TFMxQ1JVZEpUaUJEUlZKVVNVWkpRMEZVUlMwdExTMHRDazFKU1VoVlJFTkRRblJoWjBGM1NVSkJaMGxWUTNCWVNXSTBiMnA2UlZvMVUyOHJTbFZrZURkVFkwSXlkVWc0ZDBObldVbExiMXBKZW1vd1JVRjNUWGNLVG5wRlZrMUNUVWRCTVZWRlEyaE5UV015Ykc1ak0xSjJZMjFWZFZwSFZqSk5ValIzU0VGWlJGWlJVVVJGZUZaNllWZGtlbVJIT1hsYVV6RndZbTVTYkFwamJURnNXa2RzYUdSSFZYZElhR05PVFdwWmVFMUVRVFJOUkdkNVQwUlZlRmRvWTA1TmFsbDRUVVJCTkUxRVozcFBSRlY0VjJwQlFVMUdhM2RGZDFsSUNrdHZXa2w2YWpCRFFWRlpTVXR2V2tsNmFqQkVRVkZqUkZGblFVVm9iRmRzVFRkQ04wVXJOR3hVTmtaeU1VRk5aMnhwTVZwalRHMUlabkk0WTJWdU1GZ0tNWEpQWTBsSU9IaHBjVkpxYzBkak5GaGhNV3BFVmpWWVNrNTFWbXhFUm5wWlQyRlNjSFl5TUdnNWVTOVdkbk5GYWpaUFEwSm1WWGRuWjFoNFRVRTBSd3BCTVZWa1JIZEZRaTkzVVVWQmQwbElaMFJCVkVKblRsWklVMVZGUkVSQlMwSm5aM0pDWjBWR1FsRmpSRUY2UVdaQ1owNVdTRk5OUlVkRVFWZG5RbFJtQ2pBcmJsQldhVkZTYkhadGJ6SlBhMjlXWVV4SFRHaG9hMUI2UW5wQ1owNVdTRkpGUWtGbU9FVmhWRUp1YUcxV2IyUklVbmRqZW05MlRESmtjR1JIYURFS1dXazFhbUl5TUhabFZ6RjJaRWRWZG1JeVRqQmlNMDVzWW01T2JFeFhiSFZaYlRrMFRGZEdlbU15Ykhwa1IwWjFaRU00ZFZveWJEQmhTRlpwVEROa2RncGpiWFJ0WWtjNU0yTjVPWGRrVjBwellWaE9iMHhYUm5kalF6VTFZbGQ0UVdOdFZtMWplVGt3V1Zka2Vrd3pXWGRNYWtsMVRWUkJOVUpuYjNKQ1owVkZDa0ZaVHk5TlFVVkNRa04wYjJSSVVuZGplbTkyVEROU2RtRXlWblZNYlVacVpFZHNkbUp1VFhWYU1td3dZVWhXYVdSWVRteGpiVTUyWW01U2JHSnVVWFVLV1RJNWRFMUNTVWREYVhOSFFWRlJRbWMzT0hkQlVVbEZRa2hDTVdNeVozZE9aMWxMUzNkWlFrSkJSMFIyZWtGQ1FYZFJiMXBxVFhkYWFtaG9UV3BzYlFwWmJWVjVUV3BWZDA0eVRUSlBSMHBzVFZSV2FFNVhWVE5OZW1Sc1RucGpNRTlYUm1sYVIxVTBUWHBCYWtKbmIzSkNaMFZGUVZsUEwwMUJSVVZDUWxaUkNtUlhTbk5oV0U1dlNVVTVhbVJIT1ZSYVZ6VjZXbE5DYUdOSVFYZE1VVmxMUzNkWlFrSkJSMFIyZWtGQ1FsRlJabVZYTVhaa1IxVjJZakpPTUdJelRtd0tZbTVPYkV4WGJIVlpiVGswVEZkR2VtTXliSHBrUjBaMVpFUkJaVUpuYjNKQ1owVkZRVmxQTDAxQlJVZENRa0o1V2xkYWVrd3pVbWhhTTAxMlpHcEJkUXBOYVRSNFRVUnpSME5wYzBkQlVWRkNaemM0ZDBGUlowVk1VWGR5WVVoU01HTklUVFpNZVRrd1lqSjBiR0pwTldoWk0xSndZakkxZWt4dFpIQmtSMmd4Q2xsdVZucGFXRXBxWWpJMU1GcFhOVEJNYlU1MllsUkNNVUpuYjNKQ1owVkZRVmxQTDAxQlJVcENSMk5OV2xkb01HUklRbnBQYVRoMldqSnNNR0ZJVm1rS1RHMU9kbUpUT1RWaVZ6a3dXbE01ZGxrelVuWmpNbFoxWXpKVmRHRlhOV2xpTTJkMFdWaE9lbUZZVGpCWlZ6VXdUSGsxYm1GWVVtOWtWMGwyWkRJNWVRcGhNbHB6WWpOa2Vrd3pRakZaYlhod1l6Sm5kRmxZUW5kTWJteDBZa1ZDZVZwWFducE1NMUpvV2pOTmRtUnFRWFZOYVRSNFRVUm5SME5wYzBkQlVWRkNDbWMzT0hkQlVXOUZTMmQzYjFwcVRYZGFhbWhvVFdwc2JWbHRWWGxOYWxWM1RqSk5NazlIU214TlZGWm9UbGRWTTAxNlpHeE9lbU13VDFkR2FWcEhWVFFLVFhwQlpFSm5iM0pDWjBWRlFWbFBMMDFCUlV4Q1FUaE5SRmRrY0dSSGFERlphVEZ2WWpOT01GcFhVWGRSWjFsTFMzZFpRa0pCUjBSMmVrRkNSRUZSTUFwRVJFcHZaRWhTZDJONmIzWk1NbVJ3WkVkb01WbHBOV3BpTWpCMlpWY3hkbVJIVlhaaU1rNHdZak5PYkdKdVRteE1WMngxV1cwNU5FeFhSbnBqTW14NkNtUkhSblZrUkVFMFFtZHZja0puUlVWQldVOHZUVUZGVGtKRGIwMUxSMWw2VFVkWk5GbFVTVFZhYlVwc1RXcEpNVTFFWkdwT2FtaHBXbFJGTVZsVVZtd0tUbnBOTTFwVVl6Tk9SR3hvV1cxU2JFOUVUWGRKUVZsTFMzZFpRa0pCUjBSMmVrRkNSR2RSVTBSQ1FubGFWMXA2VEROU2FGb3pUWFprYWtGMVRXazBlQXBOUW05SFEybHpSMEZSVVVKbk56aDNRVkU0UlVSQmQwdE5WRkYzVDBSQmVrNXFZekZPZWtGdlFtZHZja0puUlVWQldVOHZUVUZGVVVKQ2IwMUhSMmd3Q21SSVFucFBhVGgyV2pKc01HRklWbWxNYlU1MllsTTVOV0pYT1RCYVZFRlhRbWR2Y2tKblJVVkJXVTh2VFVGRlVrSkJaMDFDYWtVeFRWUnJORTE2UWpFS1FtZHZja0puUlVWQldVOHZUVUZGVTBKSFkwMWFWMmd3WkVoQ2VrOXBPSFphTW13d1lVaFdhVXh0VG5aaVV6azFZbGM1TUZwVE9YWlpNMUoyWXpKV2RRcGpNbFYwWVZjMWFXSXpaM1JaV0U1NllWaE9NRmxYTlRCTWVUVnVZVmhTYjJSWFNYWmtNamw1WVRKYWMySXpaSHBNTTBJeFdXMTRjR015WjNSWldFSjNDa3h1YkhSaVJVSjVXbGRhZWt3elVtaGFNMDEyWkdwQmRVMXBOSGhOUkdkSFEybHpSMEZSVVVKbk56aDNRVkpOUlV0bmQyOWFhazEzV21wb2FFMXFiRzBLV1cxVmVVMXFWWGRPTWsweVQwZEtiRTFVVm1oT1YxVXpUWHBrYkU1Nll6QlBWMFpwV2tkVk5FMTZRVlZDWjI5eVFtZEZSVUZaVHk5TlFVVlZRa0ZaVFFwQ1NFSXhZekpuZDFwbldVdExkMWxDUWtGSFJIWjZRVUpHVVZKWlJFWmFiMlJJVW5kamVtOTJUREprY0dSSGFERlphVFZxWWpJd2RtVlhNWFprUjFWMkNtSXlUakJpTTA1c1ltNU9iRXhYYkhWWmJUazBURmRHZW1NeWJIcGtSMFoxWkVNNWFGa3pVbkJpTWpWNlRETktNV0p1VFhaTmVtTXpUa1JyTkU5RVJYa0tUbFJyZGxsWVVqQmFWekYzWkVoTmRrMVVRVmRDWjI5eVFtZEZSVUZaVHk5TlFVVlhRa0ZuVFVKdVFqRlpiWGh3V1hwQ1lrSm5iM0pDWjBWRlFWbFBMd3BOUVVWWlFrVXdUVk16U214alJ6ZzJaVmN4ZG1SSFZrRk5WRlY0VDFSbmVrd3lPV3BrUnpsNldsYzFlbHBUTVhCaWJVcDJaVU14YUdNelRuQmpNMUpvQ21KdVVrRk5WRkYzVDBSQmVrNXFZekZPZW5CNVdsZFpObU50Vm0xamVUa3dXVmRrZWt3eldYZE1ha2wxVFZSRFFtbFJXVXRMZDFsQ1FrRklWMlZSU1VVS1FXZFNOMEpJYTBGa2QwSXhRVTR3T1UxSGNrZDRlRVY1V1hoclpVaEtiRzVPZDB0cFUydzJORE5xZVhRdk5HVkxZMjlCZGt0bE5rOUJRVUZDYjFKeGFBcExWSE5CUVVGUlJFRkZXWGRTUVVsblRqWjVTRWR6U3pWVWVFZHZSalpYTjI5S2NUaHZWVU55Tld0a2RraFZjMmRHSzB0M2JIcE1XVWxYVlVOSlIzcFNDbXBMYW05dWFXNVJkalJOTnk5WlpHTTBSM1UyUW01YVkya3dWMUpJTkd4SFIwY3JhVTgyTjBkTlFXOUhRME54UjFOTk5EbENRVTFFUVRKblFVMUhWVU1LVFZGRGJHZHZaVXhuWmxaaFozbE5XUzlZU0VKWVpHbG5iMlZCVkZSSlNqTjZSRWR4WTBwdmFYQlJiakpxY2pWVVJYcEZMMFk0Um5KdlZIaGpNRUlyVFFwUVFqaERUVUZ1YjFCR1ZreHlhRkp6VlZSclFsbHBhU3RDZW05a2JUbENNbXBHYVZkelNWcHdaR3RJUTJwMGNXaE1kWHBOVDA5T1RVWnRlakJuTUZNM0NqWmlaMVpYWnowOUNpMHRMUzB0UlU1RUlFTkZVbFJKUmtsRFFWUkZMUzB0TFMwSyJ9XX19",
+                    "inclusionPromise": {
+                      "signedEntryTimestamp": "MEYCIQC89Vbw5lS9DJ197lJCif/15mYb3BKDtxFb75CpKwwoKAIhANKHrHWRLvUn/SVAgx779Uiveao2bttgXv5evRW+8z4b"
+                    },
+                    "inclusionProof": {
+                      "checkpoint": {
+                        "envelope": "rekor.sigstore.dev - 1193050959916656506\n3022583954\nRFYswbHm2jqKOun5Uak82E+aunkG+cDM5O4ubnfF38A=\n\n— rekor.sigstore.dev wNI9ajBFAiEAz1zCVO3zYuqDYmmw/cRpdj+HxNBcWzf+qZ5GZT6h6awCIByW01SvV5vBPZmPK3YslvRNdmEFrnmRcZdinZf4MnBy\n"
+                      },
+                      "hashes": [
+                        "U4mkY2EWzQ4xU5GnOZ/1HMkAEqu6RtCe/6CMRftmz1Q=",
+                        "/Zuv1/Vn7PVIKPhqY2cVu/rYERaHKPm/RsUsK4EJWKU=",
+                        "VQxZs+t8r/WcbspJusragFzzjvKIG3H7Ob39CVQEYmY=",
+                        "B9eLTs8H+EVQuz9GxDjNGGd/mDphN1nGxpytOlaRW+s=",
+                        "VvcXwJDnX9L94l/o8Bl0XFmIp4NNrhIw0KqovQVvKRs=",
+                        "2s7x9bQQNtQIV6mHEsdGVMwllS2G0TJd5iS7XUikujE=",
+                        "BDAiC9HZjaHjArfglRcNeb0O/MysousIiyq4ZdyzgHc=",
+                        "2rrl1jZBPt0pHDNXSdMv6rVX2KvlkZetWfqn1kiVozE=",
+                        "U2Lu+9MykWMnaNJ4ZDPA1Lf1IbEMoOgOI4mx81j62BY=",
+                        "snCDrbmGwm8KJrDnwJ706zG7fAbw20RhAA6260+EUGs=",
+                        "v3DabFytB0zFrppPFKhtr2w1DEWwEQJzZYSyqcUUEzQ=",
+                        "oaJjyG43GWWmiMKLiGxMS8KlWpXehmQWgXRHk/yTXx0=",
+                        "5NdDmroM7NPqCWvkK/2MgztQhPfASGD39l1oM3X/4Xw=",
+                        "S0K3yoNmY86X8nFeSBgWlb3CDEqXg+5oVroXNvnM+mM=",
+                        "xGHbkjO/PXHGEwHvm5UqRjcsT7/iwSQXxidi4cIY51A=",
+                        "hafZfJdzUX/yyCr3Anv7Qq1DWVaWxotaclNRcl/O9SQ=",
+                        "NlOclldmKPA1tMKIskqHAwuQDYHp31YwpK+OOMrMccc=",
+                        "qxzHanAzz57SDdmJe0B7bJK72NTIBbwEMGBBKvDOROw=",
+                        "xH/DCseLHr9eKoYT8qsORZK7zVdEGYWHuVtsVrD95wY="
+                      ],
+                      "logIndex": "3022583881",
+                      "rootHash": "RFYswbHm2jqKOun5Uak82E+aunkG+cDM5O4ubnfF38A=",
+                      "treeSize": "3022583954"
+                    },
+                    "integratedTime": "1791448132",
+                    "kindVersion": {
+                      "kind": "dsse",
+                      "version": "0.0.1"
+                    },
+                    "logId": {
+                      "keyId": "wNI9atQGlz+VWfO6LRygH4QUfY/8W4RFwiT5i5WRgB0="
+                    },
+                    "logIndex": "3144488143"
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "capabilities": [
+          "storage",
+          "auth",
+          "gmail",
+          "model",
+          "glance",
+          "octos.session.open",
+          "octos.turn.start"
+        ],
+        "network": {
+          "hosts": []
+        },
+        "storage": {
+          "max_bytes": null,
+          "accounts": true
+        },
+        "compute": {
+          "instruction_budget": null,
+          "memory_bytes": null
+        },
+        "agent": {
+          "profile": "read-only",
+          "tools": [
+            "ask_user_question"
+          ],
+          "max_iterations": null,
+          "token_budget": null,
+          "model": {
+            "needs": [
+              "tool_calling"
+            ],
+            "tier": "standard",
+            "local_only": false
+          },
+          "background": true,
+          "triggers": {
+            "events": [
+              "inboxassistant.new_message"
+            ]
+          },
+          "instructions": "AGENT.md",
+          "skills": [
+            "incoming-mail-triage"
+          ]
+        },
+        "requires": [
+          "publisher-github-v1"
+        ]
+      },
+      "listing": {
+        "schema": 1,
+        "subtitle": "Gmail reply and selective-notification preview",
+        "description": "MacOS developer preview: read Gmail, edit a shared reply through Email / Reply / Chat, and review the exact saved reply in the host before sending. Uses host-managed Google authorization and optional consented app-agent tools; credentials stay in the host. Fresh GitHub-published app identity with separate storage/account grants from the legacy sample. Requires contract 1.8.0 / publisher-github-v1 and compatible connected services. Includes fictional local UI states. Publishing and local UI tests do not validate live Google login, provider writes, model behavior or physical approval. Android Google authorization is unavailable; only macOS is advertised.",
+        "category": "productivity",
+        "keywords": [
+          "email",
+          "gmail",
+          "reply",
+          "sample"
+        ],
+        "screenshots": [
+          "screenshots/01-main.png",
+          "screenshots/03-reply.png",
+          "screenshots/02-chat.png"
+        ],
+        "icon": "assets/icon.svg",
+        "platforms": [
+          "macos"
+        ],
+        "publisher": {
+          "name": "ymote",
+          "support": "https://github.com/ymote/octosense-inbox-assistant/issues",
+          "privacy_policy_url": "https://github.com/ymote/octosense-inbox-assistant/blob/main/PRIVACY.md"
+        },
+        "release_notes": "0.2.1: generated release receipts now distinguish release creation from App Hub admission, and direct publishers to open or update the existing submission issue. App UI, tool permissions and storage layout are unchanged from 0.2.0. This immutable update supports verified install/update and local-draft retention checks; live Google/model/provider writes remain outside the test scope.",
+        "age_rating": "all",
+        "license": "Apache-2.0"
+      },
+      "tools": [
+        {
+          "name": "inboxassistant.messages",
+          "description": "List message IDs for this account and selected Gmail label. Use page_token when present.",
+          "input_schema": {
+            "additionalProperties": false,
+            "properties": {
+              "connection": {
+                "maxLength": 256,
+                "type": "string"
+              },
+              "label": {
+                "maxLength": 256,
+                "type": "string"
+              },
+              "page_token": {
+                "maxLength": 2048,
+                "type": "string"
+              }
+            },
+            "required": [
+              "connection"
+            ],
+            "type": "object"
+          },
+          "output_schema": {
+            "type": "object"
+          },
+          "risk": "read",
+          "background": true,
+          "shareable": false,
+          "private_data": true,
+          "implemented_by": "host-service"
+        },
+        {
+          "name": "inboxassistant.message",
+          "description": "Read the bound email as plain text, with an explicit notice for omitted attachments.",
+          "input_schema": {
+            "additionalProperties": false,
+            "properties": {
+              "connection": {
+                "maxLength": 256,
+                "type": "string"
+              },
+              "message_id": {
+                "maxLength": 256,
+                "type": "string"
+              }
+            },
+            "required": [
+              "connection",
+              "message_id"
+            ],
+            "type": "object"
+          },
+          "output_schema": {
+            "type": "object"
+          },
+          "risk": "read",
+          "background": true,
+          "shareable": false,
+          "private_data": true,
+          "implemented_by": "host-service"
+        },
+        {
+          "name": "inboxassistant.draft_open",
+          "description": "Open or restore the one authoritative local reply draft for this email. Does not send.",
+          "input_schema": {
+            "additionalProperties": false,
+            "properties": {
+              "connection": {
+                "maxLength": 256,
+                "type": "string"
+              },
+              "message_id": {
+                "maxLength": 256,
+                "type": "string"
+              }
+            },
+            "required": [
+              "connection",
+              "message_id"
+            ],
+            "type": "object"
+          },
+          "output_schema": {
+            "type": "object"
+          },
+          "risk": "act",
+          "background": true,
+          "shareable": false,
+          "private_data": true,
+          "implemented_by": "host-service"
+        },
+        {
+          "name": "inboxassistant.draft_get",
+          "description": "Read the exact saved draft body, revision and submission state.",
+          "input_schema": {
+            "additionalProperties": false,
+            "properties": {
+              "connection": {
+                "maxLength": 256,
+                "type": "string"
+              },
+              "draft": {
+                "maxLength": 256,
+                "type": "string"
+              }
+            },
+            "required": [
+              "connection",
+              "draft"
+            ],
+            "type": "object"
+          },
+          "output_schema": {
+            "type": "object"
+          },
+          "risk": "read",
+          "background": true,
+          "shareable": false,
+          "private_data": true,
+          "implemented_by": "host-service"
+        },
+        {
+          "name": "inboxassistant.draft_edit",
+          "description": "Save an explicitly requested draft change only against its current revision. Never authorizes sending.",
+          "input_schema": {
+            "additionalProperties": false,
+            "properties": {
+              "body": {
+                "maxLength": 12000,
+                "type": "string"
+              },
+              "connection": {
+                "maxLength": 256,
+                "type": "string"
+              },
+              "draft": {
+                "maxLength": 256,
+                "type": "string"
+              },
+              "provenance": {
+                "enum": [
+                  "model"
+                ],
+                "type": "string"
+              },
+              "revision": {
+                "minimum": 1,
+                "type": "integer"
+              },
+              "subject": {
+                "maxLength": 512,
+                "type": "string"
+              },
+              "to": {
+                "maxLength": 320,
+                "type": "string"
+              }
+            },
+            "required": [
+              "connection",
+              "draft",
+              "revision",
+              "to",
+              "subject",
+              "body",
+              "provenance"
+            ],
+            "type": "object"
+          },
+          "output_schema": {
+            "type": "object"
+          },
+          "risk": "act",
+          "background": true,
+          "shareable": false,
+          "private_data": true,
+          "implemented_by": "host-service"
+        },
+        {
+          "name": "inboxassistant.event_status",
+          "description": "Read the durable decision, if any, for this incoming Gmail event.",
+          "input_schema": {
+            "additionalProperties": false,
+            "properties": {
+              "connection": {
+                "maxLength": 256,
+                "type": "string"
+              },
+              "event_id": {
+                "maxLength": 256,
+                "type": "string"
+              }
+            },
+            "required": [
+              "connection",
+              "event_id"
+            ],
+            "type": "object"
+          },
+          "output_schema": {
+            "type": "object"
+          },
+          "risk": "read",
+          "background": true,
+          "shareable": false,
+          "private_data": true,
+          "implemented_by": "host-service"
+        },
+        {
+          "name": "inboxassistant.event_decide",
+          "description": "Record a quiet relevance decision, or acknowledge a successfully published card. Host verifies publication; prose cannot replace a receipt.",
+          "input_schema": {
+            "additionalProperties": false,
+            "properties": {
+              "connection": {
+                "maxLength": 256,
+                "type": "string"
+              },
+              "decision": {
+                "enum": [
+                  "quiet",
+                  "published"
+                ],
+                "type": "string"
+              },
+              "event_id": {
+                "maxLength": 256,
+                "type": "string"
+              },
+              "reason": {
+                "maxLength": 500,
+                "minLength": 1,
+                "type": "string"
+              }
+            },
+            "required": [
+              "connection",
+              "event_id",
+              "decision",
+              "reason"
+            ],
+            "type": "object"
+          },
+          "output_schema": {
+            "type": "object"
+          },
+          "risk": "act",
+          "background": true,
+          "shareable": false,
+          "private_data": true,
+          "implemented_by": "host-service"
+        },
+        {
+          "name": "inboxassistant.notify",
+          "description": "Publish one important-email workspace using only the admitted glance-workspace.splash template and initial.message. The host binds its connection. Use the exact message ID as card_id; notify only if relevant. Executable card source is not accepted.",
+          "input_schema": {
+            "additionalProperties": false,
+            "properties": {
+              "card_id": {
+                "maxLength": 64,
+                "type": "string"
+              },
+              "expires": {
+                "maximum": 604800,
+                "minimum": 60,
+                "type": "integer"
+              },
+              "initial": {
+                "additionalProperties": false,
+                "properties": {
+                  "message": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "body": {
+                        "maxLength": 100,
+                        "type": "string"
+                      },
+                      "from": {
+                        "maxLength": 320,
+                        "type": "string"
+                      },
+                      "id": {
+                        "maxLength": 64,
+                        "type": "string"
+                      },
+                      "subject": {
+                        "maxLength": 512,
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "from",
+                      "subject",
+                      "body"
+                    ],
+                    "type": "object"
+                  }
+                },
+                "required": [
+                  "message"
+                ],
+                "type": "object"
+              },
+              "notify": {
+                "type": "boolean"
+              },
+              "priority": {
+                "maximum": 100,
+                "minimum": 0,
+                "type": "integer"
+              },
+              "summary": {
+                "maxLength": 200,
+                "type": "string"
+              },
+              "template": {
+                "enum": [
+                  "glance-workspace.splash"
+                ],
+                "type": "string"
+              },
+              "title": {
+                "maxLength": 80,
+                "type": "string"
+              }
+            },
+            "required": [
+              "card_id",
+              "title",
+              "summary",
+              "template",
+              "initial",
+              "notify"
+            ],
+            "type": "object"
+          },
+          "output_schema": {
+            "type": "object"
+          },
+          "risk": "act",
+          "background": true,
+          "shareable": false,
+          "private_data": true,
+          "implemented_by": "host-service"
+        },
+        {
+          "name": "inboxassistant.withdraw",
+          "description": "Retire a processed message card after actual completion; does not delete its draft or mail.",
+          "input_schema": {
+            "additionalProperties": false,
+            "properties": {
+              "card_id": {
+                "maxLength": 64,
+                "type": "string"
+              }
+            },
+            "required": [
+              "card_id"
+            ],
+            "type": "object"
+          },
+          "output_schema": {
+            "type": "object"
+          },
+          "risk": "act",
+          "background": true,
+          "shareable": false,
+          "private_data": true,
+          "implemented_by": "host-service"
+        }
+      ],
+      "artifact": "artifacts/io.github.ymote.inboxassistant-0.2.1.bundle",
+      "publisher": "github:1408036757",
+      "publisher_key": "",
+      "source": {
+        "repository": "https://github.com/ymote/octosense-inbox-assistant",
+        "commit": "f30f8a29fbe22507c68be15a5e737e7749abde83"
+      },
+      "status": {
+        "state": "offered"
+      },
+      "admitted": "2026-10-08"
+    },
+    {
+      "manifest": {
+        "schema": 1,
+        "id": "org.ymote.reporadar",
+        "version": "0.1.2",
+        "name": "Repo Radar",
+        "integrity": {
+          "bundle_blake3": "da4272cead19e613638d8381c47662ef4cff3716838c7e719916d779f3c9edf9",
+          "signature": null,
+          "github": {
+            "repository": "ymote/octosense-repo-radar",
+            "repository_id": "1413670501",
+            "owner_id": "151983",
+            "workflow": ".github/workflows/publish-app.yml",
+            "tag": "v0.1.2",
+            "commit": "e18eb6a88b74398c5df2472d6fd5c0a3d6a1d50b",
+            "attestation": {
+              "dsseEnvelope": {
+                "payload": "eyJfdHlwZSI6Imh0dHBzOi8vaW4tdG90by5pby9TdGF0ZW1lbnQvdjEiLCJzdWJqZWN0IjpbeyJuYW1lIjoib2N0b3NlbnNlLWFwcC1tYW5pZmVzdC5qc29uIiwiZGlnZXN0Ijp7InNoYTI1NiI6IjViNjgzMjUxM2IxNDNkMGUyZGMzZGExYmNiOTNiZTk1NjdiYWNhMTJkNGFkZjIxNzk4YmEzMjQ0OTg2ZGU1YWQifX1dLCJwcmVkaWNhdGVUeXBlIjoiaHR0cHM6Ly9zbHNhLmRldi9wcm92ZW5hbmNlL3YxIiwicHJlZGljYXRlIjp7ImJ1aWxkRGVmaW5pdGlvbiI6eyJidWlsZFR5cGUiOiJodHRwczovL2FjdGlvbnMuZ2l0aHViLmlvL2J1aWxkdHlwZXMvd29ya2Zsb3cvdjEiLCJleHRlcm5hbFBhcmFtZXRlcnMiOnsid29ya2Zsb3ciOnsicmVmIjoicmVmcy90YWdzL3YwLjEuMiIsInJlcG9zaXRvcnkiOiJodHRwczovL2dpdGh1Yi5jb20veW1vdGUvb2N0b3NlbnNlLXJlcG8tcmFkYXIiLCJwYXRoIjoiLmdpdGh1Yi93b3JrZmxvd3MvcHVibGlzaC1hcHAueW1sIn19LCJpbnRlcm5hbFBhcmFtZXRlcnMiOnsiZ2l0aHViIjp7ImV2ZW50X25hbWUiOiJwdXNoIiwicmVwb3NpdG9yeV9pZCI6IjE0MTM2NzA1MDEiLCJyZXBvc2l0b3J5X293bmVyX2lkIjoiMTUxOTgzIiwicnVubmVyX2Vudmlyb25tZW50IjoiZ2l0aHViLWhvc3RlZCJ9fSwicmVzb2x2ZWREZXBlbmRlbmNpZXMiOlt7InVyaSI6ImdpdCtodHRwczovL2dpdGh1Yi5jb20veW1vdGUvb2N0b3NlbnNlLXJlcG8tcmFkYXJAcmVmcy90YWdzL3YwLjEuMiIsImRpZ2VzdCI6eyJnaXRDb21taXQiOiJlMThlYjZhODhiNzQzOThjNWRmMjQ3MmQ2ZmQ1YzBhM2Q2YTFkNTBiIn19XX0sInJ1bkRldGFpbHMiOnsiYnVpbGRlciI6eyJpZCI6Imh0dHBzOi8vZ2l0aHViLmNvbS95bW90ZS9vY3Rvc2Vuc2UtcmVwby1yYWRhci8uZ2l0aHViL3dvcmtmbG93cy9wdWJsaXNoLWFwcC55bWxAcmVmcy90YWdzL3YwLjEuMiJ9LCJtZXRhZGF0YSI6eyJpbnZvY2F0aW9uSWQiOiJodHRwczovL2dpdGh1Yi5jb20veW1vdGUvb2N0b3NlbnNlLXJlcG8tcmFkYXIvYWN0aW9ucy9ydW5zLzM4MDk0MzU0MDA4L2F0dGVtcHRzLzEifX19fQ==",
+                "payloadType": "application/vnd.in-toto+json",
+                "signatures": [
+                  {
+                    "sig": "MEYCIQDRKq/payUUieYA1O7dvTqGvldPTSyMiw5BJMnWQMZjAgIhAIUC9tkhEuuf5G9i50ViIuRp3YMQceBbP7aMP2WUc6Qs"
+                  }
+                ]
+              },
+              "mediaType": "application/vnd.dev.sigstore.bundle.v0.3+json",
+              "verificationMaterial": {
+                "certificate": {
+                  "rawBytes": "MIIHLTCCBrSgAwIBAgIUTRMu2Fzbjhcrx2VNHEFNCPgzDucwCgYIKoZIzj0EAwMwNzEVMBMGA1UEChMMc2lnc3RvcmUuZGV2MR4wHAYDVQQDExVzaWdzdG9yZS1pbnRlcm1lZGlhdGUwHhcNMjYxMDEwMjMxOTEzWhcNMjYxMDEwMjMyOTEzWjAAMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEyTt+eREH5GSP2Cv2hqAS17fMwVbDU9/kMzqWqvA6fzNJFXFQwLMPCPuY0rSUf8MZ2G7Q8WsAR5Bnvlo7q/VgAaOCBdMwggXPMA4GA1UdDwEB/wQEAwIHgDATBgNVHSUEDDAKBggrBgEFBQcDAzAfBgNVHSMEGDAWgBTf0+nPViQRlvmo2OkoVaLGLhhkPzBuBgNVHREBAf8EZDBihmBodHRwczovL2dpdGh1Yi5jb20veW1vdGUvb2N0b3NlbnNlLXJlcG8tcmFkYXIvLmdpdGh1Yi93b3JrZmxvd3MvcHVibGlzaC1hcHAueW1sQHJlZnMvdGFncy92MC4xLjIwOQYKKwYBBAGDvzABAQQraHR0cHM6Ly90b2tlbi5hY3Rpb25zLmdpdGh1YnVzZXJjb250ZW50LmNvbTASBgorBgEEAYO/MAECBARwdXNoMDYGCisGAQQBg78wAQMEKGUxOGViNmE4OGI3NDM5OGM1ZGYyNDcyZDZmZDVjMGEzZDZhMWQ1MGIwIwYKKwYBBAGDvzABBAQVUHVibGlzaCBPY3RvU2Vuc2UgYXBwMCgGCisGAQQBg78wAQUEGnltb3RlL29jdG9zZW5zZS1yZXBvLXJhZGFyMB4GCisGAQQBg78wAQYEEHJlZnMvdGFncy92MC4xLjIwOwYKKwYBBAGDvzABCAQtDCtodHRwczovL3Rva2VuLmFjdGlvbnMuZ2l0aHVidXNlcmNvbnRlbnQuY29tMHAGCisGAQQBg78wAQkEYgxgaHR0cHM6Ly9naXRodWIuY29tL3ltb3RlL29jdG9zZW5zZS1yZXBvLXJhZGFyLy5naXRodWIvd29ya2Zsb3dzL3B1Ymxpc2gtYXBwLnltbEByZWZzL3RhZ3MvdjAuMS4yMDgGCisGAQQBg78wAQoEKgwoZTE4ZWI2YTg4Yjc0Mzk4YzVkZjI0NzJkNmZkNWMwYTNkNmExZDUwYjAdBgorBgEEAYO/MAELBA8MDWdpdGh1Yi1ob3N0ZWQwPQYKKwYBBAGDvzABDAQvDC1odHRwczovL2dpdGh1Yi5jb20veW1vdGUvb2N0b3NlbnNlLXJlcG8tcmFkYXIwOAYKKwYBBAGDvzABDQQqDChlMThlYjZhODhiNzQzOThjNWRmMjQ3MmQ2ZmQ1YzBhM2Q2YTFkNTBiMCAGCisGAQQBg78wAQ4EEgwQcmVmcy90YWdzL3YwLjEuMjAaBgorBgEEAYO/MAEPBAwMCjE0MTM2NzA1MDEwKAYKKwYBBAGDvzABEAQaDBhodHRwczovL2dpdGh1Yi5jb20veW1vdGUwFgYKKwYBBAGDvzABEQQIDAYxNTE5ODMwcAYKKwYBBAGDvzABEgRiDGBodHRwczovL2dpdGh1Yi5jb20veW1vdGUvb2N0b3NlbnNlLXJlcG8tcmFkYXIvLmdpdGh1Yi93b3JrZmxvd3MvcHVibGlzaC1hcHAueW1sQHJlZnMvdGFncy92MC4xLjIwOAYKKwYBBAGDvzABEwQqDChlMThlYjZhODhiNzQzOThjNWRmMjQ3MmQ2ZmQ1YzBhM2Q2YTFkNTBiMBQGCisGAQQBg78wARQEBgwEcHVzaDBhBgorBgEEAYO/MAEVBFMMUWh0dHBzOi8vZ2l0aHViLmNvbS95bW90ZS9vY3Rvc2Vuc2UtcmVwby1yYWRhci9hY3Rpb25zL3J1bnMvMzgwOTQzNTQwMDgvYXR0ZW1wdHMvMTAWBgorBgEEAYO/MAEWBAgMBnB1YmxpYzBWBgorBgEEAYO/MAEYBEgMRnJlcG86eW1vdGVAMTUxOTgzL29jdG9zZW5zZS1yZXBvLXJhZGFyQDE0MTM2NzA1MDE6cmVmOnJlZnMvdGFncy92MC4xLjIwgYoGCisGAQQB1nkCBAIEfAR6AHgAdgDdPTBqxscRMmMZHhyZZzcCokpeuN48rf+HinKALynujgAAAaEoHQgVAAAEAwBHMEUCIQDHosM2Qf6X7RyA6AKZjL4rR1FBLg7QA3HqZDJndIZQPgIgGoQ0QiS6nEvDrbVBjNFbhQeaIe4G8E+Xm9AQWKdpOUQwCgYIKoZIzj0EAwMDZwAwZAIwMBmptlU3t9RBUq+RVfOAfGYJSlxZWiIyeXJV/5+EQz3ChoudhyaqnGtVHqx0D0xRAjBBTCEzvGVKIgugDlBI2w+LD7SI3LvXVLyD2uaE8kFSnYWu7AS9VN+NWhKnVJIVU8U="
+                },
+                "timestampVerificationData": {},
+                "tlogEntries": [
+                  {
+                    "canonicalizedBody": "eyJhcGlWZXJzaW9uIjoiMC4wLjEiLCJraW5kIjoiZHNzZSIsInNwZWMiOnsiZW52ZWxvcGVIYXNoIjp7ImFsZ29yaXRobSI6InNoYTI1NiIsInZhbHVlIjoiN2U0NzFkY2I4OTEyNDQyMzZlZmM0NDk2MDdjZDdjYjZhMDI3ZDUzMGMwNTFkY2Y4MjcxZjE1ZDM0YzM2OGNjZiJ9LCJwYXlsb2FkSGFzaCI6eyJhbGdvcml0aG0iOiJzaGEyNTYiLCJ2YWx1ZSI6ImZiYmU4Y2U4NDA3YTc5YWU1ZWM1YWY2ZmZjNTMwNGQwNmIxODdhNjY2MmRjZmQyMThlODRmZjc2MzM0Y2M3NjMifSwic2lnbmF0dXJlcyI6W3sic2lnbmF0dXJlIjoiTUVZQ0lRRFJLcS9wYXlVVWllWUExTzdkdlRxR3ZsZFBUU3lNaXc1QkpNbldRTVpqQWdJaEFJVUM5dGtoRXV1ZjVHOWk1MFZpSXVScDNZTVFjZUJiUDdhTVAyV1VjNlFzIiwidmVyaWZpZXIiOiJMUzB0TFMxQ1JVZEpUaUJEUlZKVVNVWkpRMEZVUlMwdExTMHRDazFKU1VoTVZFTkRRbkpUWjBGM1NVSkJaMGxWVkZKTmRUSkdlbUpxYUdOeWVESldUa2hGUms1RFVHZDZSSFZqZDBObldVbExiMXBKZW1vd1JVRjNUWGNLVG5wRlZrMUNUVWRCTVZWRlEyaE5UV015Ykc1ak0xSjJZMjFWZFZwSFZqSk5ValIzU0VGWlJGWlJVVVJGZUZaNllWZGtlbVJIT1hsYVV6RndZbTVTYkFwamJURnNXa2RzYUdSSFZYZElhR05PVFdwWmVFMUVSWGROYWsxNFQxUkZlbGRvWTA1TmFsbDRUVVJGZDAxcVRYbFBWRVY2VjJwQlFVMUdhM2RGZDFsSUNrdHZXa2w2YWpCRFFWRlpTVXR2V2tsNmFqQkVRVkZqUkZGblFVVjVWSFFyWlZKRlNEVkhVMUF5UTNZeWFIRkJVekUzWmsxM1ZtSkVWVGt2YTAxNmNWY0tjWFpCTm1aNlRrcEdXRVpSZDB4TlVFTlFkVmt3Y2xOVlpqaE5XakpITjFFNFYzTkJValZDYm5ac2J6ZHhMMVpuUVdGUFEwSmtUWGRuWjFoUVRVRTBSd3BCTVZWa1JIZEZRaTkzVVVWQmQwbElaMFJCVkVKblRsWklVMVZGUkVSQlMwSm5aM0pDWjBWR1FsRmpSRUY2UVdaQ1owNVdTRk5OUlVkRVFWZG5RbFJtQ2pBcmJsQldhVkZTYkhadGJ6SlBhMjlXWVV4SFRHaG9hMUI2UW5WQ1owNVdTRkpGUWtGbU9FVmFSRUpwYUcxQ2IyUklVbmRqZW05MlRESmtjR1JIYURFS1dXazFhbUl5TUhabFZ6RjJaRWRWZG1JeVRqQmlNMDVzWW01T2JFeFlTbXhqUnpoMFkyMUdhMWxZU1haTWJXUndaRWRvTVZscE9UTmlNMHB5V20xNGRncGtNMDEyWTBoV2FXSkhiSHBoUXpGb1kwaEJkV1ZYTVhOUlNFcHNXbTVOZG1SSFJtNWplVGt5VFVNMGVFeHFTWGRQVVZsTFMzZFpRa0pCUjBSMmVrRkNDa0ZSVVhKaFNGSXdZMGhOTmt4NU9UQmlNblJzWW1rMWFGa3pVbkJpTWpWNlRHMWtjR1JIYURGWmJsWjZXbGhLYW1JeU5UQmFWelV3VEcxT2RtSlVRVk1LUW1kdmNrSm5SVVZCV1U4dlRVRkZRMEpCVW5ka1dFNXZUVVJaUjBOcGMwZEJVVkZDWnpjNGQwRlJUVVZMUjFWNFQwZFdhVTV0UlRSUFIwa3pUa1JOTlFwUFIwMHhXa2RaZVU1RVkzbGFSRnB0V2tSV2FrMUhSWHBhUkZwb1RWZFJNVTFIU1hkSmQxbExTM2RaUWtKQlIwUjJla0ZDUWtGUlZsVklWbWxpUjJ4NkNtRkRRbEJaTTFKMlZUSldkV015VldkWldFSjNUVU5uUjBOcGMwZEJVVkZDWnpjNGQwRlJWVVZIYm14MFlqTlNiRXd5T1dwa1J6bDZXbGMxZWxwVE1Ya0tXbGhDZGt4WVNtaGFSMFo1VFVJMFIwTnBjMGRCVVZGQ1p6YzRkMEZSV1VWRlNFcHNXbTVOZG1SSFJtNWplVGt5VFVNMGVFeHFTWGRQZDFsTFMzZFpRZ3BDUVVkRWRucEJRa05CVVhSRVEzUnZaRWhTZDJONmIzWk1NMUoyWVRKV2RVeHRSbXBrUjJ4MlltNU5kVm95YkRCaFNGWnBaRmhPYkdOdFRuWmlibEpzQ21KdVVYVlpNamwwVFVoQlIwTnBjMGRCVVZGQ1p6YzRkMEZSYTBWWlozaG5ZVWhTTUdOSVRUWk1lVGx1WVZoU2IyUlhTWFZaTWpsMFRETnNkR0l6VW13S1RESTVhbVJIT1hwYVZ6VjZXbE14ZVZwWVFuWk1XRXBvV2tkR2VVeDVOVzVoV0ZKdlpGZEpkbVF5T1hsaE1scHpZak5rZWt3elFqRlpiWGh3WXpKbmRBcFpXRUozVEc1c2RHSkZRbmxhVjFwNlRETlNhRm96VFhaa2FrRjFUVk0wZVUxRVowZERhWE5IUVZGUlFtYzNPSGRCVVc5RlMyZDNiMXBVUlRSYVYwa3lDbGxVWnpSWmFtTXdUWHByTkZsNlZtdGFha2t3VG5wS2EwNXRXbXRPVjAxM1dWUk9hMDV0UlhoYVJGVjNXV3BCWkVKbmIzSkNaMFZGUVZsUEwwMUJSVXdLUWtFNFRVUlhaSEJrUjJneFdXa3hiMkl6VGpCYVYxRjNVRkZaUzB0M1dVSkNRVWRFZG5wQlFrUkJVWFpFUXpGdlpFaFNkMk42YjNaTU1tUndaRWRvTVFwWmFUVnFZakl3ZG1WWE1YWmtSMVYyWWpKT01HSXpUbXhpYms1c1RGaEtiR05IT0hSamJVWnJXVmhKZDA5QldVdExkMWxDUWtGSFJIWjZRVUpFVVZGeENrUkRhR3hOVkdoc1dXcGFhRTlFYUdsT2VsRjZUMVJvYWs1WFVtMU5hbEV6VFcxUk1scHRVVEZaZWtKb1RUSlJNbGxVUm10T1ZFSnBUVU5CUjBOcGMwY0tRVkZSUW1jM09IZEJVVFJGUldkM1VXTnRWbTFqZVRrd1dWZGtla3d6V1hkTWFrVjFUV3BCWVVKbmIzSkNaMFZGUVZsUEwwMUJSVkJDUVhkTlEycEZNQXBOVkUweVRucEJNVTFFUlhkTFFWbExTM2RaUWtKQlIwUjJla0ZDUlVGUllVUkNhRzlrU0ZKM1kzcHZka3d5WkhCa1IyZ3hXV2sxYW1JeU1IWmxWekYyQ21SSFZYZEdaMWxMUzNkWlFrSkJSMFIyZWtGQ1JWRlJTVVJCV1hoT1ZFVTFUMFJOZDJOQldVdExkMWxDUWtGSFJIWjZRVUpGWjFKcFJFZENiMlJJVW5jS1kzcHZka3d5WkhCa1IyZ3hXV2sxYW1JeU1IWmxWekYyWkVkVmRtSXlUakJpTTA1c1ltNU9iRXhZU214alJ6aDBZMjFHYTFsWVNYWk1iV1J3WkVkb01RcFphVGt6WWpOS2NscHRlSFprTTAxMlkwaFdhV0pIYkhwaFF6Rm9ZMGhCZFdWWE1YTlJTRXBzV201TmRtUkhSbTVqZVRreVRVTTBlRXhxU1hkUFFWbExDa3QzV1VKQ1FVZEVkbnBCUWtWM1VYRkVRMmhzVFZSb2JGbHFXbWhQUkdocFRucFJlazlVYUdwT1YxSnRUV3BSTTAxdFVUSmFiVkV4V1hwQ2FFMHlVVElLV1ZSR2EwNVVRbWxOUWxGSFEybHpSMEZSVVVKbk56aDNRVkpSUlVKbmQwVmpTRlo2WVVSQ2FFSm5iM0pDWjBWRlFWbFBMMDFCUlZaQ1JrMU5WVmRvTUFwa1NFSjZUMms0ZGxveWJEQmhTRlpwVEcxT2RtSlRPVFZpVnprd1dsTTVkbGt6VW5aak1sWjFZekpWZEdOdFZuZGllVEY1V1ZkU2FHTnBPV2haTTFKd0NtSXlOWHBNTTBveFltNU5kazE2WjNkUFZGRjZUbFJSZDAxRVozWlpXRkl3V2xjeGQyUklUWFpOVkVGWFFtZHZja0puUlVWQldVOHZUVUZGVjBKQlowMEtRbTVDTVZsdGVIQlpla0pYUW1kdmNrSm5SVVZCV1U4dlRVRkZXVUpGWjAxU2JrcHNZMGM0Tm1WWE1YWmtSMVpCVFZSVmVFOVVaM3BNTWpscVpFYzVlZ3BhVnpWNldsTXhlVnBZUW5aTVdFcG9Xa2RHZVZGRVJUQk5WRTB5VG5wQk1VMUVSVFpqYlZadFQyNUtiRnB1VFhaa1IwWnVZM2s1TWsxRE5IaE1ha2wzQ21kWmIwZERhWE5IUVZGUlFqRnVhME5DUVVsRlprRlNOa0ZJWjBGa1owUmtVRlJDY1hoelkxSk5iVTFhU0doNVdscDZZME52YTNCbGRVNDBPSEptSzBnS2FXNUxRVXg1Ym5WcVowRkJRV0ZGYjBoUloxWkJRVUZGUVhkQ1NFMUZWVU5KVVVSSWIzTk5NbEZtTmxnM1VubEJOa0ZMV21wTU5ISlNNVVpDVEdjM1VRcEJNMGh4V2tSS2JtUkpXbEZRWjBsblIyOVJNRkZwVXpadVJYWkVjbUpXUW1wT1JtSm9VV1ZoU1dVMFJ6aEZLMWh0T1VGUlYwdGtjRTlWVVhkRFoxbEpDa3R2V2tsNmFqQkZRWGROUkZwM1FYZGFRVWwzVFVKdGNIUnNWVE4wT1ZKQ1ZYRXJVbFptVDBGbVIxbEtVMng0V2xkcFNYbGxXRXBXTHpVclJWRjZNME1LYUc5MVpHaDVZWEZ1UjNSV1NIRjRNRVF3ZUZKQmFrSkNWRU5GZW5aSFZrdEpaM1ZuUkd4Q1NUSjNLMHhFTjFOSk0weDJXRlpNZVVReWRXRkZPR3RHVXdwdVdWZDFOMEZUT1ZaT0swNVhhRXR1VmtwSlZsVTRWVDBLTFMwdExTMUZUa1FnUTBWU1ZFbEdTVU5CVkVVdExTMHRMUW89In1dfX0=",
+                    "inclusionPromise": {
+                      "signedEntryTimestamp": "MEUCIDFCTh62kRONtD6rNyti8MyQAHJ9ledf/tdFcdwQi80GAiEA3vIrVAsTJ4usD8pdlWgZQ/JLL9fzrSr52LuHkBi9bRA="
+                    },
+                    "inclusionProof": {
+                      "checkpoint": {
+                        "envelope": "rekor.sigstore.dev - 1193050959916656506\n3073510264\ngl0lugJDcnMhI42pdwHEHQRtvrVtrmsrBB/lK3PWOYE=\n\n— rekor.sigstore.dev wNI9ajBFAiEA3k0BY2EynNoZQdF0tKwg9gc0lo7co8AMyuFJprgMgcECICDL+jN068tljPug03Stxo7aJRh/cmUBKo7u3RYnHFKx\n"
+                      },
+                      "hashes": [
+                        "lMlLoZOUpQlt7zxlmFxQEIlZ4GBtFFAkC/4anh+K6fI=",
+                        "FJrccAEbe2UGQ8tE7bI02aGzszOV/1lj0gFsQ/YFeIo=",
+                        "pT8IEayyPGTg6P60MHBCIizzAJgvRYln/NQ5sdZ5a0o=",
+                        "Auc7v5+FCwMEB/9dF0ZCbIMBjD8WJjHvEd/EoL41VUw=",
+                        "ClHWuspiWODsLDTXDMQFiyR5PToWONHma1nrGSlRcfE=",
+                        "zV/ktVLAYLoOYDy9OKPQ6r6q5px2PoyGu9c3rvSQSWc=",
+                        "yIcvJlgBC35QW5NxSU6B+2wCa9mCv8TCeA6g+KF6omc=",
+                        "HDezRd/6UnOiQYogjW8JOHYKu/vb/wPadqiKuHp0lFU=",
+                        "g3pnmR/H6sHpgTGubaaub3EPTW929qyPuJBCGhzMvsY=",
+                        "q8yIqlY1pBw+PUsp/JQEJaPzvS3qmtevjA66RsX6ui8=",
+                        "hHtw/j83lg5jv8v1rl74PowKTNRSHmi0m2kdu4Jr96c=",
+                        "LeYYntWrCYwxTde9HqT8VJL5R56DADa5GsfhgO5lscc=",
+                        "0y3aAp5+uJCbMVCGDo29c7jvSkqObzyZ5LcTpcQkQ1w=",
+                        "zTOk9U3BGOWhTbct/o1LdKrd5R3BPI2zyVYYtOOjbjo=",
+                        "tH6/k7jMZpY6OZh8hpsqeVPXDhTNxi0YO6neCO8pw3k=",
+                        "hafZfJdzUX/yyCr3Anv7Qq1DWVaWxotaclNRcl/O9SQ=",
+                        "NlOclldmKPA1tMKIskqHAwuQDYHp31YwpK+OOMrMccc=",
+                        "qxzHanAzz57SDdmJe0B7bJK72NTIBbwEMGBBKvDOROw=",
+                        "xH/DCseLHr9eKoYT8qsORZK7zVdEGYWHuVtsVrD95wY="
+                      ],
+                      "logIndex": "3073510233",
+                      "rootHash": "gl0lugJDcnMhI42pdwHEHQRtvrVtrmsrBB/lK3PWOYE=",
+                      "treeSize": "3073510264"
+                    },
+                    "integratedTime": "1791674354",
+                    "kindVersion": {
+                      "kind": "dsse",
+                      "version": "0.0.1"
+                    },
+                    "logId": {
+                      "keyId": "wNI9atQGlz+VWfO6LRygH4QUfY/8W4RFwiT5i5WRgB0="
+                    },
+                    "logIndex": "3195414495"
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "capabilities": [
+          "storage",
+          "wasm",
+          "net",
+          "glance",
+          "octos.session.open",
+          "octos.session.history",
+          "octos.turn.start"
+        ],
+        "network": {
+          "hosts": [
+            "api.github.com",
+            "github.com"
+          ]
+        },
+        "storage": {
+          "max_bytes": 8388608
+        },
+        "compute": {
+          "instruction_budget": null,
+          "memory_bytes": null
+        },
+        "agent": {
+          "profile": "read-only",
+          "tools": [],
+          "max_iterations": null,
+          "token_budget": null,
+          "model": {
+            "needs": [
+              "tool_calling"
+            ],
+            "tier": "standard",
+            "local_only": false
+          },
+          "instructions": "AGENT.md"
+        },
+        "host_api": {
+          "required": {
+            "charts.d3": 1
+          }
+        },
+        "requires": [
+          "wasm-components-v1",
+          "host-api-v1",
+          "publisher-github-v1"
+        ]
+      },
+      "listing": {
+        "schema": 1,
+        "subtitle": "A personal watchlist for open-source projects",
+        "description": "Search public GitHub repositories, pin and reorder your favorites, inspect recent pull requests and releases, and keep a local watchlist across restarts. Repo Radar uses its own Rust WebAssembly component for public networking, parsing, caching and persistence. Requires a compatible OctoSense host with native Makepad D3 charts and the component HTTPS fix. Optional chat uses your OctoSense app agent and configured model. No GitHub account is required; pinning does not star a repository on GitHub. Activity is a bounded sample, not complete history. Optional Chat is a preview: live model replies and agent tool execution have not yet been validated.",
+        "category": "productivity",
+        "keywords": [
+          "github",
+          "repositories",
+          "watchlist",
+          "rust",
+          "releases",
+          "analytics"
+        ],
+        "screenshots": [
+          "screenshots/01-main.png",
+          "screenshots/02-releases.png"
+        ],
+        "icon": "assets/icon.svg",
+        "platforms": [
+          "macos"
+        ],
+        "publisher": {
+          "name": "ymote",
+          "support": "https://github.com/ymote/octosense-repo-radar/issues",
+          "privacy_policy_url": "https://github.com/ymote/octosense-repo-radar/blob/main/PRIVACY.md"
+        },
+        "release_notes": "Compact project watchlist, visible activity charts, consistent navigation and a persistent chat composer.",
+        "age_rating": "all",
+        "license": "Apache-2.0"
+      },
+      "tools": [
+        {
+          "name": "reporadar.search",
+          "description": "Search public GitHub repositories. One explicit page of at most 10 results. Preserve incomplete and rate-limit status.",
+          "input_schema": {
+            "additionalProperties": false,
+            "properties": {
+              "page": {
+                "maximum": 100,
+                "minimum": 1,
+                "type": "integer"
+              },
+              "query": {
+                "maxLength": 128,
+                "minLength": 1,
+                "type": "string"
+              }
+            },
+            "required": [
+              "query",
+              "page"
+            ],
+            "type": "object"
+          },
+          "output_schema": {
+            "properties": {
+              "items": {
+                "items": {
+                  "type": "object"
+                },
+                "type": "array"
+              },
+              "meta": {
+                "type": "object"
+              },
+              "page": {
+                "type": "object"
+              }
+            },
+            "required": [
+              "meta",
+              "page",
+              "items"
+            ],
+            "type": "object"
+          },
+          "risk": "read",
+          "background": false,
+          "shareable": false,
+          "private_data": false,
+          "implemented_by": "host-service"
+        },
+        {
+          "name": "reporadar.overview",
+          "description": "Read current public repository totals and private local observation timestamps. Deltas are since the previous observation, never assumed daily growth.",
+          "input_schema": {
+            "additionalProperties": false,
+            "properties": {
+              "force": {
+                "description": "False uses a fresh cache. True refreshes, still respecting provider cooldown.",
+                "type": "boolean"
+              },
+              "full_name": {
+                "description": "Public GitHub owner/repository from a search result.",
+                "maxLength": 200,
+                "minLength": 3,
+                "type": "string"
+              }
+            },
+            "required": [
+              "full_name",
+              "force"
+            ],
+            "type": "object"
+          },
+          "output_schema": {
+            "properties": {
+              "meta": {
+                "type": "object"
+              }
+            },
+            "required": [
+              "meta"
+            ],
+            "type": "object"
+          },
+          "risk": "read",
+          "background": false,
+          "shareable": false,
+          "private_data": true,
+          "implemented_by": "host-service"
+        },
+        {
+          "name": "reporadar.pulls",
+          "description": "Read one bounded recently updated PR sample (at most 10), not lifetime PR totals or a complete time period.",
+          "input_schema": {
+            "additionalProperties": false,
+            "properties": {
+              "force": {
+                "description": "False uses a fresh cache. True refreshes, still respecting provider cooldown.",
+                "type": "boolean"
+              },
+              "full_name": {
+                "description": "Public GitHub owner/repository from a search result.",
+                "maxLength": 200,
+                "minLength": 3,
+                "type": "string"
+              }
+            },
+            "required": [
+              "full_name",
+              "force"
+            ],
+            "type": "object"
+          },
+          "output_schema": {
+            "properties": {
+              "items": {
+                "items": {
+                  "type": "object"
+                },
+                "type": "array"
+              },
+              "meta": {
+                "type": "object"
+              },
+              "page": {
+                "type": "object"
+              }
+            },
+            "required": [
+              "meta",
+              "page",
+              "items"
+            ],
+            "type": "object"
+          },
+          "risk": "read",
+          "background": false,
+          "shareable": false,
+          "private_data": false,
+          "implemented_by": "host-service"
+        },
+        {
+          "name": "reporadar.releases",
+          "description": "Read at most five published releases; an empty list does not imply inactivity. Preserve non-SemVer tags.",
+          "input_schema": {
+            "additionalProperties": false,
+            "properties": {
+              "force": {
+                "description": "False uses a fresh cache. True refreshes, still respecting provider cooldown.",
+                "type": "boolean"
+              },
+              "full_name": {
+                "description": "Public GitHub owner/repository from a search result.",
+                "maxLength": 200,
+                "minLength": 3,
+                "type": "string"
+              }
+            },
+            "required": [
+              "full_name",
+              "force"
+            ],
+            "type": "object"
+          },
+          "output_schema": {
+            "properties": {
+              "items": {
+                "items": {
+                  "type": "object"
+                },
+                "type": "array"
+              },
+              "meta": {
+                "type": "object"
+              },
+              "page": {
+                "type": "object"
+              }
+            },
+            "required": [
+              "meta",
+              "page",
+              "items"
+            ],
+            "type": "object"
+          },
+          "risk": "read",
+          "background": false,
+          "shareable": false,
+          "private_data": false,
+          "implemented_by": "host-service"
+        },
+        {
+          "name": "reporadar.watchlist",
+          "description": "Read the private local watchlist, saved order and selection. Never describe pins as GitHub stars.",
+          "input_schema": {
+            "additionalProperties": false,
+            "properties": {},
+            "required": [],
+            "type": "object"
+          },
+          "output_schema": {
+            "properties": {
+              "pins": {
+                "items": {
+                  "type": "object"
+                },
+                "type": "array"
+              }
+            },
+            "required": [
+              "pins"
+            ],
+            "type": "object"
+          },
+          "risk": "read",
+          "background": false,
+          "shareable": false,
+          "private_data": true,
+          "implemented_by": "host-service"
+        },
+        {
+          "name": "reporadar.pin",
+          "description": "Pin a repository previously verified by search or overview, and select it. Local state only; never stars on GitHub.",
+          "input_schema": {
+            "additionalProperties": false,
+            "properties": {
+              "full_name": {
+                "description": "Public GitHub owner/repository from a search result.",
+                "maxLength": 200,
+                "minLength": 3,
+                "type": "string"
+              }
+            },
+            "required": [
+              "full_name"
+            ],
+            "type": "object"
+          },
+          "output_schema": {
+            "properties": {
+              "pins": {
+                "items": {
+                  "type": "object"
+                },
+                "type": "array"
+              }
+            },
+            "required": [
+              "pins"
+            ],
+            "type": "object"
+          },
+          "risk": "act",
+          "background": false,
+          "shareable": false,
+          "private_data": true,
+          "implemented_by": "host-service"
+        },
+        {
+          "name": "reporadar.unpin",
+          "description": "Remove a project from the local watchlist only when the person asks. Cached public data may remain.",
+          "input_schema": {
+            "additionalProperties": false,
+            "properties": {
+              "repo_id": {
+                "description": "Stable GitHub repository ID from the saved watchlist.",
+                "minimum": 1,
+                "type": "integer"
+              }
+            },
+            "required": [
+              "repo_id"
+            ],
+            "type": "object"
+          },
+          "output_schema": {
+            "properties": {
+              "pins": {
+                "items": {
+                  "type": "object"
+                },
+                "type": "array"
+              }
+            },
+            "required": [
+              "pins"
+            ],
+            "type": "object"
+          },
+          "risk": "destructive",
+          "background": false,
+          "shareable": false,
+          "private_data": true,
+          "implemented_by": "host-service",
+          "auto_approvable": false
+        },
+        {
+          "name": "reporadar.select",
+          "description": "Select an already-pinned project in the shared saved watchlist.",
+          "input_schema": {
+            "additionalProperties": false,
+            "properties": {
+              "repo_id": {
+                "description": "Stable GitHub repository ID from the saved watchlist.",
+                "minimum": 1,
+                "type": "integer"
+              }
+            },
+            "required": [
+              "repo_id"
+            ],
+            "type": "object"
+          },
+          "output_schema": {
+            "properties": {
+              "pins": {
+                "items": {
+                  "type": "object"
+                },
+                "type": "array"
+              }
+            },
+            "required": [
+              "pins"
+            ],
+            "type": "object"
+          },
+          "risk": "act",
+          "background": false,
+          "shareable": false,
+          "private_data": true,
+          "implemented_by": "host-service"
+        },
+        {
+          "name": "reporadar.move",
+          "description": "Reorder one pinned project by one position. Direction -1 is up; 1 is down.",
+          "input_schema": {
+            "additionalProperties": false,
+            "properties": {
+              "direction": {
+                "enum": [
+                  -1,
+                  1
+                ],
+                "type": "integer"
+              },
+              "repo_id": {
+                "description": "Stable GitHub repository ID from the saved watchlist.",
+                "minimum": 1,
+                "type": "integer"
+              }
+            },
+            "required": [
+              "repo_id",
+              "direction"
+            ],
+            "type": "object"
+          },
+          "output_schema": {
+            "properties": {
+              "pins": {
+                "items": {
+                  "type": "object"
+                },
+                "type": "array"
+              }
+            },
+            "required": [
+              "pins"
+            ],
+            "type": "object"
+          },
+          "risk": "act",
+          "background": false,
+          "shareable": false,
+          "private_data": true,
+          "implemented_by": "host-service"
+        }
+      ],
+      "artifact": "artifacts/org.ymote.reporadar-0.1.2.bundle",
+      "publisher": "github:1413670501",
+      "publisher_key": "",
+      "source": {
+        "repository": "https://github.com/ymote/octosense-repo-radar",
+        "commit": "e18eb6a88b74398c5df2472d6fd5c0a3d6a1d50b"
+      },
+      "status": {
+        "state": "offered"
+      },
+      "admitted": "2026-10-10"
+    },
+    {
+      "manifest": {
+        "schema": 1,
+        "id": "io.github.ymote.skypulse",
+        "version": "0.1.0",
+        "name": "SkyPulse",
+        "integrity": {
+          "bundle_blake3": "1d4789937afbebc3583c68fd1efe6529856c77117a3634737aaf16e88c844ef9",
+          "signature": null,
+          "github": {
+            "repository": "ymote/octosense-skypulse",
+            "repository_id": "1484392364",
+            "owner_id": "151983",
+            "workflow": ".github/workflows/publish-app.yml",
+            "tag": "v0.1.0",
+            "commit": "dbe10995fece4fe56e6e50d968dc49de13193ac3",
+            "attestation": {
+              "dsseEnvelope": {
+                "payload": "eyJfdHlwZSI6Imh0dHBzOi8vaW4tdG90by5pby9TdGF0ZW1lbnQvdjEiLCJzdWJqZWN0IjpbeyJuYW1lIjoib2N0b3NlbnNlLWFwcC1tYW5pZmVzdC5qc29uIiwiZGlnZXN0Ijp7InNoYTI1NiI6ImVkYmRhMTUwODRmZjgxM2NiZmE5MTI3ZGU5M2JjZjM4NWMyMzVkMjU0MDg0MTc3OTZiZGFlNDBkZTgzYjE3MjMifX1dLCJwcmVkaWNhdGVUeXBlIjoiaHR0cHM6Ly9zbHNhLmRldi9wcm92ZW5hbmNlL3YxIiwicHJlZGljYXRlIjp7ImJ1aWxkRGVmaW5pdGlvbiI6eyJidWlsZFR5cGUiOiJodHRwczovL2FjdGlvbnMuZ2l0aHViLmlvL2J1aWxkdHlwZXMvd29ya2Zsb3cvdjEiLCJleHRlcm5hbFBhcmFtZXRlcnMiOnsid29ya2Zsb3ciOnsicmVmIjoicmVmcy90YWdzL3YwLjEuMCIsInJlcG9zaXRvcnkiOiJodHRwczovL2dpdGh1Yi5jb20veW1vdGUvb2N0b3NlbnNlLXNreXB1bHNlIiwicGF0aCI6Ii5naXRodWIvd29ya2Zsb3dzL3B1Ymxpc2gtYXBwLnltbCJ9fSwiaW50ZXJuYWxQYXJhbWV0ZXJzIjp7ImdpdGh1YiI6eyJldmVudF9uYW1lIjoicHVzaCIsInJlcG9zaXRvcnlfaWQiOiIxNDg0MzkyMzY0IiwicmVwb3NpdG9yeV9vd25lcl9pZCI6IjE1MTk4MyIsInJ1bm5lcl9lbnZpcm9ubWVudCI6ImdpdGh1Yi1ob3N0ZWQifX0sInJlc29sdmVkRGVwZW5kZW5jaWVzIjpbeyJ1cmkiOiJnaXQraHR0cHM6Ly9naXRodWIuY29tL3ltb3RlL29jdG9zZW5zZS1za3lwdWxzZUByZWZzL3RhZ3MvdjAuMS4wIiwiZGlnZXN0Ijp7ImdpdENvbW1pdCI6ImRiZTEwOTk1ZmVjZTRmZTU2ZTZlNTBkOTY4ZGM0OWRlMTMxOTNhYzMifX1dfSwicnVuRGV0YWlscyI6eyJidWlsZGVyIjp7ImlkIjoiaHR0cHM6Ly9naXRodWIuY29tL3ltb3RlL29jdG9zZW5zZS1za3lwdWxzZS8uZ2l0aHViL3dvcmtmbG93cy9wdWJsaXNoLWFwcC55bWxAcmVmcy90YWdzL3YwLjEuMCJ9LCJtZXRhZGF0YSI6eyJpbnZvY2F0aW9uSWQiOiJodHRwczovL2dpdGh1Yi5jb20veW1vdGUvb2N0b3NlbnNlLXNreXB1bHNlL2FjdGlvbnMvcnVucy80NzQ5MTAyMzIxOC9hdHRlbXB0cy8xIn19fX0=",
+                "payloadType": "application/vnd.in-toto+json",
+                "signatures": [
+                  {
+                    "sig": "MEYCIQDNmfSNWYilJwwm+zTKwspWKfJ4jDNcuoZsib1VDJEg9QIhAMwLMzQeq8lL2BLyx8rmM+AdAaX6oq6LxFjTT3fh+IJX"
+                  }
+                ]
+              },
+              "mediaType": "application/vnd.dev.sigstore.bundle.v0.3+json",
+              "verificationMaterial": {
+                "certificate": {
+                  "rawBytes": "MIIHIDCCBqagAwIBAgIUCxj0qFIhrMq+T5BNmKP4Mkyuy5gwCgYIKoZIzj0EAwMwNzEVMBMGA1UEChMMc2lnc3RvcmUuZGV2MR4wHAYDVQQDExVzaWdzdG9yZS1pbnRlcm1lZGlhdGUwHhcNMjYxMjA1MDY1MzMzWhcNMjYxMjA1MDcwMzMzWjAAMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEElZXSc3yPIxlQAxhRXlmlZk9r4uzwhzw0VpsI8jD3pmZB6cOSL23spNYmzVhV75jmmBEpd45mbqJCi/WGRKGPqOCBcUwggXBMA4GA1UdDwEB/wQEAwIHgDATBgNVHSUEDDAKBggrBgEFBQcDAzAfBgNVHSMEGDAWgBTf0+nPViQRlvmo2OkoVaLGLhhkPzBsBgNVHREBAf8EYjBghl5odHRwczovL2dpdGh1Yi5jb20veW1vdGUvb2N0b3NlbnNlLXNreXB1bHNlLy5naXRodWIvd29ya2Zsb3dzL3B1Ymxpc2gtYXBwLnltbEByZWZzL3RhZ3MvdjAuMS4wMDkGCisGAQQBg78wAQEEK2h0dHBzOi8vdG9rZW4uYWN0aW9ucy5naXRodWJ1c2VyY29udGVudC5jb20wEgYKKwYBBAGDvzABAgQEcHVzaDA2BgorBgEEAYO/MAEDBChkYmUxMDk5NWZlY2U0ZmU1NmU2ZTUwZDk2OGRjNDlkZTEzMTkzYWMzMCMGCisGAQQBg78wAQQEFVB1Ymxpc2ggT2N0b1NlbnNlIGFwcDAmBgorBgEEAYO/MAEFBBh5bW90ZS9vY3Rvc2Vuc2Utc2t5cHVsc2UwHgYKKwYBBAGDvzABBgQQcmVmcy90YWdzL3YwLjEuMDA7BgorBgEEAYO/MAEIBC0MK2h0dHBzOi8vdG9rZW4uYWN0aW9ucy5naXRodWJ1c2VyY29udGVudC5jb20wbgYKKwYBBAGDvzABCQRgDF5odHRwczovL2dpdGh1Yi5jb20veW1vdGUvb2N0b3NlbnNlLXNreXB1bHNlLy5naXRodWIvd29ya2Zsb3dzL3B1Ymxpc2gtYXBwLnltbEByZWZzL3RhZ3MvdjAuMS4wMDgGCisGAQQBg78wAQoEKgwoZGJlMTA5OTVmZWNlNGZlNTZlNmU1MGQ5NjhkYzQ5ZGUxMzE5M2FjMzAdBgorBgEEAYO/MAELBA8MDWdpdGh1Yi1ob3N0ZWQwOwYKKwYBBAGDvzABDAQtDCtodHRwczovL2dpdGh1Yi5jb20veW1vdGUvb2N0b3NlbnNlLXNreXB1bHNlMDgGCisGAQQBg78wAQ0EKgwoZGJlMTA5OTVmZWNlNGZlNTZlNmU1MGQ5NjhkYzQ5ZGUxMzE5M2FjMzAgBgorBgEEAYO/MAEOBBIMEHJlZnMvdGFncy92MC4xLjAwGgYKKwYBBAGDvzABDwQMDAoxNDg0MzkyMzY0MCgGCisGAQQBg78wARAEGgwYaHR0cHM6Ly9naXRodWIuY29tL3ltb3RlMBYGCisGAQQBg78wAREECAwGMTUxOTgzMG4GCisGAQQBg78wARIEYAxeaHR0cHM6Ly9naXRodWIuY29tL3ltb3RlL29jdG9zZW5zZS1za3lwdWxzZS8uZ2l0aHViL3dvcmtmbG93cy9wdWJsaXNoLWFwcC55bWxAcmVmcy90YWdzL3YwLjEuMDA4BgorBgEEAYO/MAETBCoMKGRiZTEwOTk1ZmVjZTRmZTU2ZTZlNTBkOTY4ZGM0OWRlMTMxOTNhYzMwFAYKKwYBBAGDvzABFAQGDARwdXNoMF8GCisGAQQBg78wARUEUQxPaHR0cHM6Ly9naXRodWIuY29tL3ltb3RlL29jdG9zZW5zZS1za3lwdWxzZS9hY3Rpb25zL3J1bnMvNDc0OTEwMjMyMTgvYXR0ZW1wdHMvMTAWBgorBgEEAYO/MAEWBAgMBnB1YmxpYzBUBgorBgEEAYO/MAEYBEYMRHJlcG86eW1vdGVAMTUxOTgzL29jdG9zZW5zZS1za3lwdWxzZUAxNDg0MzkyMzY0OnJlZjpyZWZzL3RhZ3MvdjAuMS4wMIGKBgorBgEEAdZ5AgQCBHwEegB4AHYA3T0wasbHETJjGR4cmWc3AqJKXrjePK3/h4pygC8p7o4AAAGiRPq+vQAABAMARzBFAiBuLHlOmKuLh7rhxjeth3zX/9LIpGFTpmITwKc87uJguQIhAKvh6qcGMRrDlRw+cnfOFk6i2dIDnevCpfGyygI0BOAUMAoGCCqGSM49BAMDA2gAMGUCMFe7CK05GfcIpNXkaoWoXRugu+rX0VUoFNyjGQ/z/Tcy5qixcONVz7t9z2omznPCpwIxAKp8s9RjUqN99UWvqLrqtdgqK/SF18dGH5yxiJk3orYlDokUcYY5A0l5n1Xfd3RmRg=="
+                },
+                "timestampVerificationData": {},
+                "tlogEntries": [
+                  {
+                    "canonicalizedBody": "eyJhcGlWZXJzaW9uIjoiMC4wLjEiLCJraW5kIjoiZHNzZSIsInNwZWMiOnsiZW52ZWxvcGVIYXNoIjp7ImFsZ29yaXRobSI6InNoYTI1NiIsInZhbHVlIjoiY2ExMzk1Mzg1MzA5NTEyODZjNDQzMzVmMzY0OWY1OWQ3MTNlZTYzZWRjNjFlYzBiMDUyZDJlNmYwZmEzNDhiNyJ9LCJwYXlsb2FkSGFzaCI6eyJhbGdvcml0aG0iOiJzaGEyNTYiLCJ2YWx1ZSI6IjY3MTJiM2IwYzc4ZWE0NDM3Y2I1MWE1NTMyMDY0YWFjMmU4MDdmNTgxZjBmNjBkNzFhYjkwMTYwMzU1MmM5Y2IifSwic2lnbmF0dXJlcyI6W3sic2lnbmF0dXJlIjoiTUVZQ0lRRE5tZlNOV1lpbEp3d20relRLd3NwV0tmSjRqRE5jdW9ac2liMVZESkVnOVFJaEFNd0xNelFlcThsTDJCTHl4OHJtTStBZEFhWDZvcTZMeEZqVFQzZmgrSUpYIiwidmVyaWZpZXIiOiJMUzB0TFMxQ1JVZEpUaUJEUlZKVVNVWkpRMEZVUlMwdExTMHRDazFKU1VoSlJFTkRRbkZoWjBGM1NVSkJaMGxWUTNocU1IRkdTV2h5VFhFclZEVkNUbTFMVURSTmEzbDFlVFZuZDBObldVbExiMXBKZW1vd1JVRjNUWGNLVG5wRlZrMUNUVWRCTVZWRlEyaE5UV015Ykc1ak0xSjJZMjFWZFZwSFZqSk5ValIzU0VGWlJGWlJVVVJGZUZaNllWZGtlbVJIT1hsYVV6RndZbTVTYkFwamJURnNXa2RzYUdSSFZYZElhR05PVFdwWmVFMXFRVEZOUkZreFRYcE5lbGRvWTA1TmFsbDRUV3BCTVUxRVkzZE5lazE2VjJwQlFVMUdhM2RGZDFsSUNrdHZXa2w2YWpCRFFWRlpTVXR2V2tsNmFqQkVRVkZqUkZGblFVVkZiRnBZVTJNemVWQkplR3hSUVhob1VsaHNiV3hhYXpseU5IVjZkMmg2ZHpCV2NITUtTVGhxUkROd2JWcENObU5QVTB3eU0zTndUbGx0ZWxab1ZqYzFhbTF0UWtWd1pEUTFiV0p4U2tOcEwxZEhVa3RIVUhGUFEwSmpWWGRuWjFoQ1RVRTBSd3BCTVZWa1JIZEZRaTkzVVVWQmQwbElaMFJCVkVKblRsWklVMVZGUkVSQlMwSm5aM0pDWjBWR1FsRmpSRUY2UVdaQ1owNVdTRk5OUlVkRVFWZG5RbFJtQ2pBcmJsQldhVkZTYkhadGJ6SlBhMjlXWVV4SFRHaG9hMUI2UW5OQ1owNVdTRkpGUWtGbU9FVlpha0puYUd3MWIyUklVbmRqZW05MlRESmtjR1JIYURFS1dXazFhbUl5TUhabFZ6RjJaRWRWZG1JeVRqQmlNMDVzWW01T2JFeFlUbkpsV0VJeFlraE9iRXg1Tlc1aFdGSnZaRmRKZG1ReU9YbGhNbHB6WWpOa2VncE1NMEl4V1cxNGNHTXlaM1JaV0VKM1RHNXNkR0pGUW5sYVYxcDZURE5TYUZvelRYWmtha0YxVFZNMGQwMUVhMGREYVhOSFFWRlJRbWMzT0hkQlVVVkZDa3N5YURCa1NFSjZUMms0ZG1SSE9YSmFWelIxV1ZkT01HRlhPWFZqZVRWdVlWaFNiMlJYU2pGak1sWjVXVEk1ZFdSSFZuVmtRelZxWWpJd2QwVm5XVXNLUzNkWlFrSkJSMFIyZWtGQ1FXZFJSV05JVm5waFJFRXlRbWR2Y2tKblJVVkJXVTh2VFVGRlJFSkRhR3RaYlZWNFRVUnJOVTVYV214Wk1sVXdXbTFWTVFwT2JWVXlXbFJWZDFwRWF6SlBSMUpxVGtSc2ExcFVSWHBOVkd0NldWZE5lazFEVFVkRGFYTkhRVkZSUW1jM09IZEJVVkZGUmxaQ01WbHRlSEJqTW1kbkNsUXlUakJpTVU1c1ltNU9iRWxIUm5kalJFRnRRbWR2Y2tKblJVVkJXVTh2VFVGRlJrSkNhRFZpVnprd1dsTTVkbGt6VW5aak1sWjFZekpWZEdNeWREVUtZMGhXYzJNeVZYZElaMWxMUzNkWlFrSkJSMFIyZWtGQ1FtZFJVV050Vm0xamVUa3dXVmRrZWt3eldYZE1ha1YxVFVSQk4wSm5iM0pDWjBWRlFWbFBMd3BOUVVWSlFrTXdUVXN5YURCa1NFSjZUMms0ZG1SSE9YSmFWelIxV1ZkT01HRlhPWFZqZVRWdVlWaFNiMlJYU2pGak1sWjVXVEk1ZFdSSFZuVmtRelZxQ21JeU1IZGlaMWxMUzNkWlFrSkJSMFIyZWtGQ1ExRlNaMFJHTlc5a1NGSjNZM3B2ZGt3eVpIQmtSMmd4V1drMWFtSXlNSFpsVnpGMlpFZFZkbUl5VGpBS1lqTk9iR0p1VG14TVdFNXlaVmhDTVdKSVRteE1lVFZ1WVZoU2IyUlhTWFprTWpsNVlUSmFjMkl6WkhwTU0wSXhXVzE0Y0dNeVozUlpXRUozVEc1c2RBcGlSVUo1V2xkYWVrd3pVbWhhTTAxMlpHcEJkVTFUTkhkTlJHZEhRMmx6UjBGUlVVSm5OemgzUVZGdlJVdG5kMjlhUjBwc1RWUkJOVTlVVm0xYVYwNXNDazVIV214T1ZGcHNUbTFWTVUxSFVUVk9hbWhyV1hwUk5WcEhWWGhOZWtVMVRUSkdhazE2UVdSQ1oyOXlRbWRGUlVGWlR5OU5RVVZNUWtFNFRVUlhaSEFLWkVkb01WbHBNVzlpTTA0d1dsZFJkMDkzV1V0TGQxbENRa0ZIUkhaNlFVSkVRVkYwUkVOMGIyUklVbmRqZW05MlRESmtjR1JIYURGWmFUVnFZakl3ZGdwbFZ6RjJaRWRWZG1JeVRqQmlNMDVzWW01T2JFeFlUbkpsV0VJeFlraE9iRTFFWjBkRGFYTkhRVkZSUW1jM09IZEJVVEJGUzJkM2IxcEhTbXhOVkVFMUNrOVVWbTFhVjA1c1RrZGFiRTVVV214T2JWVXhUVWRSTlU1cWFHdFplbEUxV2tkVmVFMTZSVFZOTWtacVRYcEJaMEpuYjNKQ1owVkZRVmxQTDAxQlJVOEtRa0pKVFVWSVNteGFiazEyWkVkR2JtTjVPVEpOUXpSNFRHcEJkMGRuV1V0TGQxbENRa0ZIUkhaNlFVSkVkMUZOUkVGdmVFNUVaekJOZW10NVRYcFpNQXBOUTJkSFEybHpSMEZSVVVKbk56aDNRVkpCUlVkbmQxbGhTRkl3WTBoTk5reDVPVzVoV0ZKdlpGZEpkVmt5T1hSTU0yeDBZak5TYkUxQ1dVZERhWE5IQ2tGUlVVSm5OemgzUVZKRlJVTkJkMGROVkZWNFQxUm5lazFITkVkRGFYTkhRVkZSUW1jM09IZEJVa2xGV1VGNFpXRklVakJqU0UwMlRIazVibUZZVW04S1pGZEpkVmt5T1hSTU0yeDBZak5TYkV3eU9XcGtSemw2V2xjMWVscFRNWHBoTTJ4M1pGZDRlbHBUT0hWYU1td3dZVWhXYVV3elpIWmpiWFJ0WWtjNU13cGplVGwzWkZkS2MyRllUbTlNVjBaM1kwTTFOV0pYZUVGamJWWnRZM2s1TUZsWFpIcE1NMWwzVEdwRmRVMUVRVFJDWjI5eVFtZEZSVUZaVHk5TlFVVlVDa0pEYjAxTFIxSnBXbFJGZDA5VWF6RmFiVlpxV2xSU2JWcFVWVEphVkZwc1RsUkNhMDlVV1RSYVIwMHdUMWRTYkUxVVRYaFBWRTVvV1hwTmQwWkJXVXNLUzNkWlFrSkJSMFIyZWtGQ1JrRlJSMFJCVW5ka1dFNXZUVVk0UjBOcGMwZEJVVkZDWnpjNGQwRlNWVVZWVVhoUVlVaFNNR05JVFRaTWVUbHVZVmhTYndwa1YwbDFXVEk1ZEV3emJIUmlNMUpzVERJNWFtUkhPWHBhVnpWNldsTXhlbUV6Ykhka1YzaDZXbE01YUZrelVuQmlNalY2VEROS01XSnVUWFpPUkdNd0NrOVVSWGROYWsxNVRWUm5kbGxZVWpCYVZ6RjNaRWhOZGsxVVFWZENaMjl5UW1kRlJVRlpUeTlOUVVWWFFrRm5UVUp1UWpGWmJYaHdXWHBDVlVKbmIzSUtRbWRGUlVGWlR5OU5RVVZaUWtWWlRWSklTbXhqUnpnMlpWY3hkbVJIVmtGTlZGVjRUMVJuZWt3eU9XcGtSemw2V2xjMWVscFRNWHBoTTJ4M1pGZDRlZ3BhVlVGNFRrUm5NRTE2YTNsTmVsa3dUMjVLYkZwcWNIbGFWMXA2VEROU2FGb3pUWFprYWtGMVRWTTBkMDFKUjB0Q1oyOXlRbWRGUlVGa1dqVkJaMUZEQ2tKSWQwVmxaMEkwUVVoWlFUTlVNSGRoYzJKSVJWUktha2RTTkdOdFYyTXpRWEZLUzFoeWFtVlFTek12YURSd2VXZERPSEEzYnpSQlFVRkhhVkpRY1NzS2RsRkJRVUpCVFVGU2VrSkdRV2xDZFV4SWJFOXRTM1ZNYURkeWFIaHFaWFJvTTNwWUx6bE1TWEJIUmxSd2JVbFVkMHRqT0RkMVNtZDFVVWxvUVV0MmFBbzJjV05IVFZKeVJHeFNkeXRqYm1aUFJtczJhVEprU1VSdVpYWkRjR1pIZVhsblNUQkNUMEZWVFVGdlIwTkRjVWRUVFRRNVFrRk5SRUV5WjBGTlIxVkRDazFHWlRkRFN6QTFSMlpqU1hCT1dHdGhiMWR2V0ZKMVozVXJjbGd3VmxWdlJrNTVha2RSTDNvdlZHTjVOWEZwZUdOUFRsWjZOM1E1ZWpKdmJYcHVVRU1LY0hkSmVFRkxjRGh6T1ZKcVZYRk9PVGxWVjNaeFRISnhkR1JuY1VzdlUwWXhPR1JIU0RWNWVHbEthek52Y2xsc1JHOXJWV05aV1RWQk1HdzFiakZZWmdwa00xSnRVbWM5UFFvdExTMHRMVVZPUkNCRFJWSlVTVVpKUTBGVVJTMHRMUzB0Q2c9PSJ9XX19",
+                    "inclusionPromise": {
+                      "signedEntryTimestamp": "MEYCIQCGzOhcW2YQImY/rkGULNymsKor/rfAhuVaSKOO6envawIhANTSc1RUHO4IQhGCZDmoH6tdUoVSQmIVfqw18X956w37"
+                    },
+                    "inclusionProof": {
+                      "checkpoint": {
+                        "envelope": "rekor.sigstore.dev - 1193050959916656506\n4145282395\neGeXni0NMj0a2AYgd/CtMoAJSODtJOXWrnsAIETTHY0=\n\n— rekor.sigstore.dev wNI9ajBFAiADFBOMoAjkPwRHJMF71i2jgOfmliqDbKr7IiSouBVPDwIhAPTcQ2Yxiqs03DLn6BwOsdXP9oOjwBHDTlPKSgjl58g9\n"
+                      },
+                      "hashes": [
+                        "77vIw7GcCDV6nZJ6VJ0jafzlxShZUcx9skG9xrgLItI=",
+                        "nrrJhdSiUtwggOlsvFeBVDlhbSNfu6yU8a9uICOHdWA=",
+                        "4zgyAZj47ynPmesI6gZfVNrhv6z+JgLX+Goq4KXp6OM=",
+                        "xDoNo+6hn0GOpwL1wHZOvfpYRPq/E00NexIGjhmfY9g=",
+                        "JTdf4QaBp3O91YI0uosT3UX7gr3G+vf2uAq1jhWPAW8=",
+                        "w5eTObYCmsZ3ZN8Jc59rI+bzVqlG+XV1BCFumxefLj8=",
+                        "e7471slkgEN7sQSx9UBu99iHFmRO2UeRQeuPtw2cwJA=",
+                        "LAfYfkB4FcsWw7Xc/E9cIIJCL+T8LwBmjG9tSxFVxKY=",
+                        "Rt5MesTUB5RzazNJtbcqcH9/20vmMOnuv5jicdTz5GE=",
+                        "PKgMwzdsQhWOzjj/+QwHhDpQ9oGEfCPOm2xJzp/qXzc=",
+                        "IXFvPyKqqo6OkQFjtgnuAxpOSNnoVtDWvYZmjWvVFHg=",
+                        "6v9lCS23G21XaTRx7qGxboQ1nJvqCzolX9n+0pB/rLA=",
+                        "fMd1JVnQ4cg5lWl+cmd+8ei3oD4O8S6ohN6knc61bNg=",
+                        "mTSLnVsoSMNTPDk+zKaoEVkSTKoeloAQyxnwOFULJPU=",
+                        "wRE0eogeWNKesnuYzjeMjN/4wxF80Xiqxf92jsuwVTY=",
+                        "6HyMAs2JY+VeNTCHO8TYb3JzYWlOF2JHWECsWo557AM=",
+                        "tcTf9WkybYtRKnVTOFA4o8iCJfahZEg93ZmVdQHQEvY=",
+                        "xduSHs5PUbAm61GC7xkxZwi+qAxfnkCz3AczA1NsxT4=",
+                        "dPVUgsZ63CnVNIKEYIvFaPnDRf7T99m/S8kwoh8cX0c=",
+                        "yznKUifjcNgdsio4X7Umz1O2L3z0M+cVcIDsnwwhJ/c=",
+                        "k0+Z1T6dI0Tgluh54oO/hnxtuoW22MqFIjVTPYeUJGU=",
+                        "1DaDKzrCNNBhmSdY5vFjz+NpAmxmYfYEgBCdPLrMP1A=",
+                        "xH/DCseLHr9eKoYT8qsORZK7zVdEGYWHuVtsVrD95wY="
+                      ],
+                      "logIndex": "4145282380",
+                      "rootHash": "eGeXni0NMj0a2AYgd/CtMoAJSODtJOXWrnsAIETTHY0=",
+                      "treeSize": "4145282395"
+                    },
+                    "integratedTime": "1796453613",
+                    "kindVersion": {
+                      "kind": "dsse",
+                      "version": "0.0.1"
+                    },
+                    "logId": {
+                      "keyId": "wNI9atQGlz+VWfO6LRygH4QUfY/8W4RFwiT5i5WRgB0="
+                    },
+                    "logIndex": "4267186642"
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "capabilities": [
+          "storage",
+          "net"
+        ],
+        "network": {
+          "hosts": [
+            "api.open-meteo.com",
+            "geocoding-api.open-meteo.com"
+          ]
+        },
+        "storage": {
+          "max_bytes": 4194304
+        },
+        "compute": {
+          "instruction_budget": null,
+          "memory_bytes": null
+        },
+        "agent": null,
+        "requires": [
+          "publisher-github-v1"
+        ]
+      },
+      "listing": {
+        "schema": 1,
+        "subtitle": "Live atmospheric weather, hourly curve, 7-day forecast, and city search",
+        "description": "Experience calm, scannable live weather powered by Open-Meteo. SkyPulse pairs a living sky-atmosphere GPU header with real-time temperature, feels-like, hourly conditions, a 7-day temperature range forecast, and UV, wind, humidity, and pressure tiles. Switch effortlessly between world cities or search and save new locations via geocoding-api.open-meteo.com with automatic offline fallback caching.",
+        "category": "weather",
+        "keywords": [
+          "weather",
+          "forecast",
+          "open-meteo",
+          "climate",
+          "hourly",
+          "uv-index"
+        ],
+        "screenshots": [
+          "screenshots/01-forecast.png",
+          "screenshots/02-cities.png"
+        ],
+        "icon": "assets/icon.svg",
+        "platforms": [
+          "macos"
+        ],
+        "publisher": {
+          "name": "ymote",
+          "support": "https://github.com/ymote/octosense-skypulse/issues",
+          "privacy_policy_url": "https://github.com/ymote/octosense-skypulse/blob/main/PRIVACY.md"
+        },
+        "release_notes": "0.1.0: Initial release featuring live Open-Meteo current conditions, hourly and 7-day forecasts, UV/wind/humidity/pressure cards, and saved city search.",
+        "age_rating": "all",
+        "license": "Apache-2.0"
+      },
+      "artifact": "artifacts/io.github.ymote.skypulse-0.1.0.bundle",
+      "publisher": "github:1484392364",
+      "publisher_key": "",
+      "source": {
+        "repository": "https://github.com/ymote/octosense-skypulse",
+        "commit": "dbe10995fece4fe56e6e50d968dc49de13193ac3"
+      },
+      "status": {
+        "state": "offered"
+      },
+      "admitted": "2026-12-05"
+    },
+    {
+      "manifest": {
+        "schema": 1,
+        "id": "io.github.ymote.wanderatlas",
+        "version": "0.1.0",
+        "name": "WanderAtlas",
+        "integrity": {
+          "bundle_blake3": "e1496d332aea74b906f053ed60f3cad6f5452af15f3225a1b19a0d979e3d2878",
+          "signature": null,
+          "github": {
+            "repository": "ymote/octosense-wanderatlas",
+            "repository_id": "1484392127",
+            "owner_id": "151983",
+            "workflow": ".github/workflows/publish-app.yml",
+            "tag": "v0.1.0",
+            "commit": "2974acab65c9e9534395cfd990e911a3b0de4843",
+            "attestation": {
+              "dsseEnvelope": {
+                "payload": "eyJfdHlwZSI6Imh0dHBzOi8vaW4tdG90by5pby9TdGF0ZW1lbnQvdjEiLCJzdWJqZWN0IjpbeyJuYW1lIjoib2N0b3NlbnNlLWFwcC1tYW5pZmVzdC5qc29uIiwiZGlnZXN0Ijp7InNoYTI1NiI6IjUyMDA3YzIyZTBkNDEwMjQ0YTg4YTQyMGI0ODljMTFmNDYxMmYwZjIxZjg4YzJlNjI5YWQ4ZDNlOTA0NzVjZWYifX1dLCJwcmVkaWNhdGVUeXBlIjoiaHR0cHM6Ly9zbHNhLmRldi9wcm92ZW5hbmNlL3YxIiwicHJlZGljYXRlIjp7ImJ1aWxkRGVmaW5pdGlvbiI6eyJidWlsZFR5cGUiOiJodHRwczovL2FjdGlvbnMuZ2l0aHViLmlvL2J1aWxkdHlwZXMvd29ya2Zsb3cvdjEiLCJleHRlcm5hbFBhcmFtZXRlcnMiOnsid29ya2Zsb3ciOnsicmVmIjoicmVmcy90YWdzL3YwLjEuMCIsInJlcG9zaXRvcnkiOiJodHRwczovL2dpdGh1Yi5jb20veW1vdGUvb2N0b3NlbnNlLXdhbmRlcmF0bGFzIiwicGF0aCI6Ii5naXRodWIvd29ya2Zsb3dzL3B1Ymxpc2gtYXBwLnltbCJ9fSwiaW50ZXJuYWxQYXJhbWV0ZXJzIjp7ImdpdGh1YiI6eyJldmVudF9uYW1lIjoicHVzaCIsInJlcG9zaXRvcnlfaWQiOiIxNDg0MzkyMTI3IiwicmVwb3NpdG9yeV9vd25lcl9pZCI6IjE1MTk4MyIsInJ1bm5lcl9lbnZpcm9ubWVudCI6ImdpdGh1Yi1ob3N0ZWQifX0sInJlc29sdmVkRGVwZW5kZW5jaWVzIjpbeyJ1cmkiOiJnaXQraHR0cHM6Ly9naXRodWIuY29tL3ltb3RlL29jdG9zZW5zZS13YW5kZXJhdGxhc0ByZWZzL3RhZ3MvdjAuMS4wIiwiZGlnZXN0Ijp7ImdpdENvbW1pdCI6IjI5NzRhY2FiNjVjOWU5NTM0Mzk1Y2ZkOTkwZTkxMWEzYjBkZTQ4NDMifX1dfSwicnVuRGV0YWlscyI6eyJidWlsZGVyIjp7ImlkIjoiaHR0cHM6Ly9naXRodWIuY29tL3ltb3RlL29jdG9zZW5zZS13YW5kZXJhdGxhcy8uZ2l0aHViL3dvcmtmbG93cy9wdWJsaXNoLWFwcC55bWxAcmVmcy90YWdzL3YwLjEuMCJ9LCJtZXRhZGF0YSI6eyJpbnZvY2F0aW9uSWQiOiJodHRwczovL2dpdGh1Yi5jb20veW1vdGUvb2N0b3NlbnNlLXdhbmRlcmF0bGFzL2FjdGlvbnMvcnVucy80NzQ5MDk5ODEyMy9hdHRlbXB0cy8xIn19fX0=",
+                "payloadType": "application/vnd.in-toto+json",
+                "signatures": [
+                  {
+                    "sig": "MEUCIHzis47QZYQNtatHa3uyge0puq/hWgDhmEb/LHMPZUNWAiEAn3r/NuCmJLvpZl7DdGXzW6bwoC/uDFAr4SNKc6pxho8="
+                  }
+                ]
+              },
+              "mediaType": "application/vnd.dev.sigstore.bundle.v0.3+json",
+              "verificationMaterial": {
+                "certificate": {
+                  "rawBytes": "MIIHNTCCBrugAwIBAgIUBh5ScjU9GTWwR05/GfekiMZJKFkwCgYIKoZIzj0EAwMwNzEVMBMGA1UEChMMc2lnc3RvcmUuZGV2MR4wHAYDVQQDExVzaWdzdG9yZS1pbnRlcm1lZGlhdGUwHhcNMjYxMjA1MDY1MzA4WhcNMjYxMjA1MDcwMzA4WjAAMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEKY3JV/pTsMJIhk7gvHVQ9F4Si8MXBel7RGVLP5YXY4H0W4t/kmGDYobaRPJH6ghGdejmr9vE5mNfoWfSjGa6FaOCBdowggXWMA4GA1UdDwEB/wQEAwIHgDATBgNVHSUEDDAKBggrBgEFBQcDAzAfBgNVHSMEGDAWgBTf0+nPViQRlvmo2OkoVaLGLhhkPzBvBgNVHREBAf8EZTBjhmFodHRwczovL2dpdGh1Yi5jb20veW1vdGUvb2N0b3NlbnNlLXdhbmRlcmF0bGFzLy5naXRodWIvd29ya2Zsb3dzL3B1Ymxpc2gtYXBwLnltbEByZWZzL3RhZ3MvdjAuMS4wMDkGCisGAQQBg78wAQEEK2h0dHBzOi8vdG9rZW4uYWN0aW9ucy5naXRodWJ1c2VyY29udGVudC5jb20wEgYKKwYBBAGDvzABAgQEcHVzaDA2BgorBgEEAYO/MAEDBCgyOTc0YWNhYjY1YzllOTUzNDM5NWNmZDk5MGU5MTFhM2IwZGU0ODQzMCMGCisGAQQBg78wAQQEFVB1Ymxpc2ggT2N0b1NlbnNlIGFwcDApBgorBgEEAYO/MAEFBBt5bW90ZS9vY3Rvc2Vuc2Utd2FuZGVyYXRsYXMwHgYKKwYBBAGDvzABBgQQcmVmcy90YWdzL3YwLjEuMDA7BgorBgEEAYO/MAEIBC0MK2h0dHBzOi8vdG9rZW4uYWN0aW9ucy5naXRodWJ1c2VyY29udGVudC5jb20wcQYKKwYBBAGDvzABCQRjDGFodHRwczovL2dpdGh1Yi5jb20veW1vdGUvb2N0b3NlbnNlLXdhbmRlcmF0bGFzLy5naXRodWIvd29ya2Zsb3dzL3B1Ymxpc2gtYXBwLnltbEByZWZzL3RhZ3MvdjAuMS4wMDgGCisGAQQBg78wAQoEKgwoMjk3NGFjYWI2NWM5ZTk1MzQzOTVjZmQ5OTBlOTExYTNiMGRlNDg0MzAdBgorBgEEAYO/MAELBA8MDWdpdGh1Yi1ob3N0ZWQwPgYKKwYBBAGDvzABDAQwDC5odHRwczovL2dpdGh1Yi5jb20veW1vdGUvb2N0b3NlbnNlLXdhbmRlcmF0bGFzMDgGCisGAQQBg78wAQ0EKgwoMjk3NGFjYWI2NWM5ZTk1MzQzOTVjZmQ5OTBlOTExYTNiMGRlNDg0MzAgBgorBgEEAYO/MAEOBBIMEHJlZnMvdGFncy92MC4xLjAwGgYKKwYBBAGDvzABDwQMDAoxNDg0MzkyMTI3MCgGCisGAQQBg78wARAEGgwYaHR0cHM6Ly9naXRodWIuY29tL3ltb3RlMBYGCisGAQQBg78wAREECAwGMTUxOTgzMHEGCisGAQQBg78wARIEYwxhaHR0cHM6Ly9naXRodWIuY29tL3ltb3RlL29jdG9zZW5zZS13YW5kZXJhdGxhcy8uZ2l0aHViL3dvcmtmbG93cy9wdWJsaXNoLWFwcC55bWxAcmVmcy90YWdzL3YwLjEuMDA4BgorBgEEAYO/MAETBCoMKDI5NzRhY2FiNjVjOWU5NTM0Mzk1Y2ZkOTkwZTkxMWEzYjBkZTQ4NDMwFAYKKwYBBAGDvzABFAQGDARwdXNoMGIGCisGAQQBg78wARUEVAxSaHR0cHM6Ly9naXRodWIuY29tL3ltb3RlL29jdG9zZW5zZS13YW5kZXJhdGxhcy9hY3Rpb25zL3J1bnMvNDc0OTA5OTgxMjMvYXR0ZW1wdHMvMTAWBgorBgEEAYO/MAEWBAgMBnB1YmxpYzBXBgorBgEEAYO/MAEYBEkMR3JlcG86eW1vdGVAMTUxOTgzL29jdG9zZW5zZS13YW5kZXJhdGxhc0AxNDg0MzkyMTI3OnJlZjpyZWZzL3RhZ3MvdjAuMS4wMIGKBgorBgEEAdZ5AgQCBHwEegB4AHYA3T0wasbHETJjGR4cmWc3AqJKXrjePK3/h4pygC8p7o4AAAGiRPpdyQAABAMARzBFAiEA8vdtDXHtZN6TNh53lRtReJYxTT24mjE2B1H0wrhJBlQCIC9hG2lNxiB+FnBmDokniHvsQucY9aZU+72lrVMdefOnMAoGCCqGSM49BAMDA2gAMGUCMQCnTA9qadLZwHBSgSrNByzdnL9cFBbnW7+CJl58NdtQkhm/Vv1eKOmWnFS2iqPsZpMCMDaen739L0+EXwwgnNA07F5+2IY12HIvo4HOGTuEMTG9kYRCp/6qOwUupDXnFFoG0g=="
+                },
+                "timestampVerificationData": {},
+                "tlogEntries": [
+                  {
+                    "canonicalizedBody": "eyJhcGlWZXJzaW9uIjoiMC4wLjEiLCJraW5kIjoiZHNzZSIsInNwZWMiOnsiZW52ZWxvcGVIYXNoIjp7ImFsZ29yaXRobSI6InNoYTI1NiIsInZhbHVlIjoiMWMzZTkzYzA3YThmZDUwODRkMWY4NjhiMzEzODJkNzY2YWMyZWRiNzlkNmJmOGMyZTE1MDMwM2M0MjAyMDFjYiJ9LCJwYXlsb2FkSGFzaCI6eyJhbGdvcml0aG0iOiJzaGEyNTYiLCJ2YWx1ZSI6IjVkYzliNjhmN2FkOGZjZGYwOGI2NzNmMzM5OTMxN2JmNWZhZTBhZTYyMzkzYWM4NzIwNGUwOGQ1NzFkOTUxNDAifSwic2lnbmF0dXJlcyI6W3sic2lnbmF0dXJlIjoiTUVVQ0lIemlzNDdRWllRTnRhdEhhM3V5Z2UwcHVxL2hXZ0RobUViL0xITVBaVU5XQWlFQW4zci9OdUNtSkx2cFpsN0RkR1h6VzZid29DL3VERkFyNFNOS2M2cHhobzg9IiwidmVyaWZpZXIiOiJMUzB0TFMxQ1JVZEpUaUJEUlZKVVNVWkpRMEZVUlMwdExTMHRDazFKU1VoT1ZFTkRRbkoxWjBGM1NVSkJaMGxWUW1nMVUyTnFWVGxIVkZkM1VqQTFMMGRtWld0cFRWcEtTMFpyZDBObldVbExiMXBKZW1vd1JVRjNUWGNLVG5wRlZrMUNUVWRCTVZWRlEyaE5UV015Ykc1ak0xSjJZMjFWZFZwSFZqSk5ValIzU0VGWlJGWlJVVVJGZUZaNllWZGtlbVJIT1hsYVV6RndZbTVTYkFwamJURnNXa2RzYUdSSFZYZElhR05PVFdwWmVFMXFRVEZOUkZreFRYcEJORmRvWTA1TmFsbDRUV3BCTVUxRVkzZE5la0UwVjJwQlFVMUdhM2RGZDFsSUNrdHZXa2w2YWpCRFFWRlpTVXR2V2tsNmFqQkVRVkZqUkZGblFVVkxXVE5LVmk5d1ZITk5Ta2xvYXpkbmRraFdVVGxHTkZOcE9FMVlRbVZzTjFKSFZrd0tVRFZaV0ZrMFNEQlhOSFF2YTIxSFJGbHZZbUZTVUVwSU5tZG9SMlJsYW0xeU9YWkZOVzFPWm05WFpsTnFSMkUyUm1GUFEwSmtiM2RuWjFoWFRVRTBSd3BCTVZWa1JIZEZRaTkzVVVWQmQwbElaMFJCVkVKblRsWklVMVZGUkVSQlMwSm5aM0pDWjBWR1FsRmpSRUY2UVdaQ1owNVdTRk5OUlVkRVFWZG5RbFJtQ2pBcmJsQldhVkZTYkhadGJ6SlBhMjlXWVV4SFRHaG9hMUI2UW5aQ1owNVdTRkpGUWtGbU9FVmFWRUpxYUcxR2IyUklVbmRqZW05MlRESmtjR1JIYURFS1dXazFhbUl5TUhabFZ6RjJaRWRWZG1JeVRqQmlNMDVzWW01T2JFeFlaR2hpYlZKc1kyMUdNR0pIUm5wTWVUVnVZVmhTYjJSWFNYWmtNamw1WVRKYWN3cGlNMlI2VEROQ01WbHRlSEJqTW1kMFdWaENkMHh1YkhSaVJVSjVXbGRhZWt3elVtaGFNMDEyWkdwQmRVMVROSGROUkd0SFEybHpSMEZSVVVKbk56aDNDa0ZSUlVWTE1tZ3daRWhDZWs5cE9IWmtSemx5V2xjMGRWbFhUakJoVnpsMVkzazFibUZZVW05a1Ywb3hZekpXZVZreU9YVmtSMVoxWkVNMWFtSXlNSGNLUldkWlMwdDNXVUpDUVVkRWRucEJRa0ZuVVVWalNGWjZZVVJCTWtKbmIzSkNaMFZGUVZsUEwwMUJSVVJDUTJkNVQxUmpNRmxYVG1oWmFsa3hXWHBzYkFwUFZGVjZUa1JOTlU1WFRtMWFSR3MxVFVkVk5VMVVSbWhOTWtsM1drZFZNRTlFVVhwTlEwMUhRMmx6UjBGUlVVSm5OemgzUVZGUlJVWldRakZaYlhod0NtTXlaMmRVTWs0d1lqRk9iR0p1VG14SlIwWjNZMFJCY0VKbmIzSkNaMFZGUVZsUEwwMUJSVVpDUW5RMVlsYzVNRnBUT1haWk0xSjJZekpXZFdNeVZYUUtaREpHZFZwSFZubFpXRkp6V1ZoTmQwaG5XVXRMZDFsQ1FrRkhSSFo2UVVKQ1oxRlJZMjFXYldONU9UQlpWMlI2VEROWmQweHFSWFZOUkVFM1FtZHZjZ3BDWjBWRlFWbFBMMDFCUlVsQ1F6Qk5TekpvTUdSSVFucFBhVGgyWkVjNWNscFhOSFZaVjA0d1lWYzVkV041Tlc1aFdGSnZaRmRLTVdNeVZubFpNamwxQ21SSFZuVmtRelZxWWpJd2QyTlJXVXRMZDFsQ1FrRkhSSFo2UVVKRFVWSnFSRWRHYjJSSVVuZGplbTkyVERKa2NHUkhhREZaYVRWcVlqSXdkbVZYTVhZS1pFZFZkbUl5VGpCaU0wNXNZbTVPYkV4WVpHaGliVkpzWTIxR01HSkhSbnBNZVRWdVlWaFNiMlJYU1haa01qbDVZVEphYzJJelpIcE1NMEl4V1cxNGNBcGpNbWQwV1ZoQ2QweHViSFJpUlVKNVdsZGFla3d6VW1oYU0wMTJaR3BCZFUxVE5IZE5SR2RIUTJselIwRlJVVUpuTnpoM1FWRnZSVXRuZDI5TmFtc3pDazVIUm1wWlYwa3lUbGROTlZwVWF6Rk5lbEY2VDFSV2FscHRVVFZQVkVKc1QxUkZlRmxVVG1sTlIxSnNUa1JuTUUxNlFXUkNaMjl5UW1kRlJVRlpUeThLVFVGRlRFSkJPRTFFVjJSd1pFZG9NVmxwTVc5aU0wNHdXbGRSZDFCbldVdExkMWxDUWtGSFJIWjZRVUpFUVZGM1JFTTFiMlJJVW5kamVtOTJUREprY0Fwa1IyZ3hXV2sxYW1JeU1IWmxWekYyWkVkVmRtSXlUakJpTTA1c1ltNU9iRXhZWkdoaWJWSnNZMjFHTUdKSFJucE5SR2RIUTJselIwRlJVVUpuTnpoM0NrRlJNRVZMWjNkdlRXcHJNMDVIUm1wWlYwa3lUbGROTlZwVWF6Rk5lbEY2VDFSV2FscHRVVFZQVkVKc1QxUkZlRmxVVG1sTlIxSnNUa1JuTUUxNlFXY0tRbWR2Y2tKblJVVkJXVTh2VFVGRlQwSkNTVTFGU0Vwc1dtNU5kbVJIUm01amVUa3lUVU0wZUV4cVFYZEhaMWxMUzNkWlFrSkJSMFIyZWtGQ1JIZFJUUXBFUVc5NFRrUm5NRTE2YTNsTlZFa3pUVU5uUjBOcGMwZEJVVkZDWnpjNGQwRlNRVVZIWjNkWllVaFNNR05JVFRaTWVUbHVZVmhTYjJSWFNYVlpNamwwQ2t3emJIUmlNMUpzVFVKWlIwTnBjMGRCVVZGQ1p6YzRkMEZTUlVWRFFYZEhUVlJWZUU5VVozcE5TRVZIUTJselIwRlJVVUpuTnpoM1FWSkpSVmwzZUdnS1lVaFNNR05JVFRaTWVUbHVZVmhTYjJSWFNYVlpNamwwVEROc2RHSXpVbXhNTWpscVpFYzVlbHBYTlhwYVV6RXpXVmMxYTFwWVNtaGtSM2hvWTNrNGRRcGFNbXd3WVVoV2FVd3paSFpqYlhSdFlrYzVNMk41T1hka1YwcHpZVmhPYjB4WFJuZGpRelUxWWxkNFFXTnRWbTFqZVRrd1dWZGtla3d6V1hkTWFrVjFDazFFUVRSQ1oyOXlRbWRGUlVGWlR5OU5RVVZVUWtOdlRVdEVTVFZPZWxKb1dUSkdhVTVxVm1wUFYxVTFUbFJOTUUxNmF6RlpNbHByVDFScmQxcFVhM2dLVFZkRmVsbHFRbXRhVkZFMFRrUk5kMFpCV1V0TGQxbENRa0ZIUkhaNlFVSkdRVkZIUkVGU2QyUllUbTlOUjBsSFEybHpSMEZSVVVKbk56aDNRVkpWUlFwV1FYaFRZVWhTTUdOSVRUWk1lVGx1WVZoU2IyUlhTWFZaTWpsMFRETnNkR0l6VW14TU1qbHFaRWM1ZWxwWE5YcGFVekV6V1ZjMWExcFlTbWhrUjNob0NtTjVPV2haTTFKd1lqSTFla3d6U2pGaWJrMTJUa1JqTUU5VVFUVlBWR2Q0VFdwTmRsbFlVakJhVnpGM1pFaE5kazFVUVZkQ1oyOXlRbWRGUlVGWlR5OEtUVUZGVjBKQlowMUNia0l4V1cxNGNGbDZRbGhDWjI5eVFtZEZSVUZaVHk5TlFVVlpRa1ZyVFZJelNteGpSemcyWlZjeGRtUkhWa0ZOVkZWNFQxUm5lZ3BNTWpscVpFYzVlbHBYTlhwYVV6RXpXVmMxYTFwWVNtaGtSM2hvWXpCQmVFNUVaekJOZW10NVRWUkpNMDl1U214YWFuQjVXbGRhZWt3elVtaGFNMDEyQ21ScVFYVk5VelIzVFVsSFMwSm5iM0pDWjBWRlFXUmFOVUZuVVVOQ1NIZEZaV2RDTkVGSVdVRXpWREIzWVhOaVNFVlVTbXBIVWpSamJWZGpNMEZ4U2tzS1dISnFaVkJMTXk5b05IQjVaME00Y0Rkdk5FRkJRVWRwVWxCd1pIbFJRVUZDUVUxQlVucENSa0ZwUlVFNGRtUjBSRmhJZEZwT05sUk9hRFV6YkZKMFVncGxTbGw0VkZReU5HMXFSVEpDTVVnd2QzSm9Ta0pzVVVOSlF6bG9SekpzVG5ocFFpdEdia0p0Ukc5cmJtbElkbk5SZFdOWk9XRmFWU3MzTW14eVZrMWtDbVZtVDI1TlFXOUhRME54UjFOTk5EbENRVTFFUVRKblFVMUhWVU5OVVVOdVZFRTVjV0ZrVEZwM1NFSlRaMU55VGtKNWVtUnVURGxqUmtKaWJsYzNLME1LU213MU9FNWtkRkZyYUcwdlZuWXhaVXRQYlZkdVJsTXlhWEZRYzFwd1RVTk5SR0ZsYmpjek9Vd3dLMFZZZDNkbmJrNUJNRGRHTlNzeVNWa3hNa2hKZGdwdk5FaFBSMVIxUlUxVVJ6bHJXVkpEY0M4MmNVOTNWWFZ3UkZodVJrWnZSekJuUFQwS0xTMHRMUzFGVGtRZ1EwVlNWRWxHU1VOQlZFVXRMUzB0TFFvPSJ9XX19",
+                    "inclusionPromise": {
+                      "signedEntryTimestamp": "MEUCIQCslX8tT8JbXC53Rr2Jq5bJG9AMNrA9vFHESxgG+LDkegIgfYQ+70mcV123yc4aoKsGckTLAwGFGcfx6WAcB8fFK+0="
+                    },
+                    "inclusionProof": {
+                      "checkpoint": {
+                        "envelope": "rekor.sigstore.dev - 1193050959916656506\n4145277569\ncHHADvHAkFDEB7aYejdi7VqhGNcq7aPMIsh0gWMwhdk=\n\n— rekor.sigstore.dev wNI9ajBGAiEA2DhfcLZb1tmyC2QJLcNuUajsboVDy+seRkBScioersYCIQDL/6ZGgPxjNYTXerEfShu2zncsYBZqD8qbKSbCzADMFA==\n"
+                      },
+                      "hashes": [
+                        "bWaSxw9v7ckPmveJvmvIr/DBsQgekCrF213xXJlbxnw=",
+                        "g6wPcKt9gG2DeTFaa84yqA393WQWrck1N6r5Jr/Joxc=",
+                        "7WBWBgcZVCJM1LFLaTKCO7AvCIGgaKx0vtAuHdR2Hbk=",
+                        "l292cweAvBAZjy3d534xjzYn+qMmNnq/6Bgt2l9TkgA=",
+                        "9a0wr9ucmagkIY3Z7iNbAhufqKOeDgwOgLMxxFzDAzE=",
+                        "eG+1OylZV/Qe9Jhdzjrd4Cx9V328sb9HusUT62pvsVg=",
+                        "1FM/fwEGFdAOaI+SQy5tK5ztew5OrN9VFKv4hygxzLE=",
+                        "MtYkY4HSn8e8QOb/vkB2jCkv4/7nS96jRLUlus1wSxA=",
+                        "I1NIHrOjlwXqLaqB/j2T/UeJEMgUlV7r9zHk5Blomeo=",
+                        "YE7QvnFE9H+oVFOIbAiELWuyMcHo7akXtEX/IeBK3WI=",
+                        "IXFvPyKqqo6OkQFjtgnuAxpOSNnoVtDWvYZmjWvVFHg=",
+                        "6v9lCS23G21XaTRx7qGxboQ1nJvqCzolX9n+0pB/rLA=",
+                        "fMd1JVnQ4cg5lWl+cmd+8ei3oD4O8S6ohN6knc61bNg=",
+                        "mTSLnVsoSMNTPDk+zKaoEVkSTKoeloAQyxnwOFULJPU=",
+                        "wRE0eogeWNKesnuYzjeMjN/4wxF80Xiqxf92jsuwVTY=",
+                        "6HyMAs2JY+VeNTCHO8TYb3JzYWlOF2JHWECsWo557AM=",
+                        "tcTf9WkybYtRKnVTOFA4o8iCJfahZEg93ZmVdQHQEvY=",
+                        "xduSHs5PUbAm61GC7xkxZwi+qAxfnkCz3AczA1NsxT4=",
+                        "dPVUgsZ63CnVNIKEYIvFaPnDRf7T99m/S8kwoh8cX0c=",
+                        "yznKUifjcNgdsio4X7Umz1O2L3z0M+cVcIDsnwwhJ/c=",
+                        "k0+Z1T6dI0Tgluh54oO/hnxtuoW22MqFIjVTPYeUJGU=",
+                        "1DaDKzrCNNBhmSdY5vFjz+NpAmxmYfYEgBCdPLrMP1A=",
+                        "xH/DCseLHr9eKoYT8qsORZK7zVdEGYWHuVtsVrD95wY="
+                      ],
+                      "logIndex": "4145277567",
+                      "rootHash": "cHHADvHAkFDEB7aYejdi7VqhGNcq7aPMIsh0gWMwhdk=",
+                      "treeSize": "4145277569"
+                    },
+                    "integratedTime": "1796453588",
+                    "kindVersion": {
+                      "kind": "dsse",
+                      "version": "0.0.1"
+                    },
+                    "logId": {
+                      "keyId": "wNI9atQGlz+VWfO6LRygH4QUfY/8W4RFwiT5i5WRgB0="
+                    },
+                    "logIndex": "4267181829"
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "capabilities": [
+          "storage",
+          "net"
+        ],
+        "network": {
+          "hosts": [
+            "api.frankfurter.dev"
+          ]
+        },
+        "storage": {
+          "max_bytes": 4194304
+        },
+        "compute": {
+          "instruction_budget": null,
+          "memory_bytes": null
+        },
+        "agent": null,
+        "requires": [
+          "publisher-github-v1"
+        ]
+      },
+      "listing": {
+        "schema": 1,
+        "subtitle": "Calm trip itineraries, packing progress, and live currency",
+        "description": "Plan multi-day trips with clarity. WanderAtlas organizes your daily itinerary, tracks packing progress with a live completion ring, and converts travel currencies using live European Central Bank exchange rates from api.frankfurter.dev with offline fallback. Switch between curated trips or customize stops and packing items; everything stays stored locally on your device with no account required.",
+        "category": "travel",
+        "keywords": [
+          "travel",
+          "itinerary",
+          "packing",
+          "currency",
+          "trip-planner",
+          "vacation"
+        ],
+        "screenshots": [
+          "screenshots/01-overview.png",
+          "screenshots/02-packing.png"
+        ],
+        "icon": "assets/icon.svg",
+        "platforms": [
+          "macos"
+        ],
+        "publisher": {
+          "name": "ymote",
+          "support": "https://github.com/ymote/octosense-wanderatlas/issues",
+          "privacy_policy_url": "https://github.com/ymote/octosense-wanderatlas/blob/main/PRIVACY.md"
+        },
+        "release_notes": "0.1.0: Initial release featuring multi-trip planner, interactive daily itinerary, packing progress ring, local persistence, and live Frankfurter FX conversion.",
+        "age_rating": "all",
+        "license": "Apache-2.0"
+      },
+      "artifact": "artifacts/io.github.ymote.wanderatlas-0.1.0.bundle",
+      "publisher": "github:1484392127",
+      "publisher_key": "",
+      "source": {
+        "repository": "https://github.com/ymote/octosense-wanderatlas",
+        "commit": "2974acab65c9e9534395cfd990e911a3b0de4843"
+      },
+      "status": {
+        "state": "offered"
+      },
+      "admitted": "2026-12-05"
+    },
+    {
+      "manifest": {
+        "schema": 1,
+        "id": "io.github.ymote.auraflow",
+        "version": "0.1.0",
+        "name": "AuraFlow",
+        "integrity": {
+          "bundle_blake3": "3568ba727f5b85e67c7148720d37b87859e2aea7f618da21cfb94fde9dd86a1e",
+          "signature": null,
+          "github": {
+            "repository": "ymote/octosense-auraflow",
+            "repository_id": "1484392219",
+            "owner_id": "151983",
+            "workflow": ".github/workflows/publish-app.yml",
+            "tag": "v0.1.0",
+            "commit": "75c163658999eac5783b10c52e828945ae5bfd01",
+            "attestation": {
+              "dsseEnvelope": {
+                "payload": "eyJfdHlwZSI6Imh0dHBzOi8vaW4tdG90by5pby9TdGF0ZW1lbnQvdjEiLCJzdWJqZWN0IjpbeyJuYW1lIjoib2N0b3NlbnNlLWFwcC1tYW5pZmVzdC5qc29uIiwiZGlnZXN0Ijp7InNoYTI1NiI6ImU5ZTU4NDMxNjVhYmFiMjRjZGIwMDQ4Zjc4NmM1MDhkMTdhOTQ0Y2JmNmY0OThlNzg3NTU0ODVlZmU2MDdiNTMifX1dLCJwcmVkaWNhdGVUeXBlIjoiaHR0cHM6Ly9zbHNhLmRldi9wcm92ZW5hbmNlL3YxIiwicHJlZGljYXRlIjp7ImJ1aWxkRGVmaW5pdGlvbiI6eyJidWlsZFR5cGUiOiJodHRwczovL2FjdGlvbnMuZ2l0aHViLmlvL2J1aWxkdHlwZXMvd29ya2Zsb3cvdjEiLCJleHRlcm5hbFBhcmFtZXRlcnMiOnsid29ya2Zsb3ciOnsicmVmIjoicmVmcy90YWdzL3YwLjEuMCIsInJlcG9zaXRvcnkiOiJodHRwczovL2dpdGh1Yi5jb20veW1vdGUvb2N0b3NlbnNlLWF1cmFmbG93IiwicGF0aCI6Ii5naXRodWIvd29ya2Zsb3dzL3B1Ymxpc2gtYXBwLnltbCJ9fSwiaW50ZXJuYWxQYXJhbWV0ZXJzIjp7ImdpdGh1YiI6eyJldmVudF9uYW1lIjoicHVzaCIsInJlcG9zaXRvcnlfaWQiOiIxNDg0MzkyMjE5IiwicmVwb3NpdG9yeV9vd25lcl9pZCI6IjE1MTk4MyIsInJ1bm5lcl9lbnZpcm9ubWVudCI6ImdpdGh1Yi1ob3N0ZWQifX0sInJlc29sdmVkRGVwZW5kZW5jaWVzIjpbeyJ1cmkiOiJnaXQraHR0cHM6Ly9naXRodWIuY29tL3ltb3RlL29jdG9zZW5zZS1hdXJhZmxvd0ByZWZzL3RhZ3MvdjAuMS4wIiwiZGlnZXN0Ijp7ImdpdENvbW1pdCI6Ijc1YzE2MzY1ODk5OWVhYzU3ODNiMTBjNTJlODI4OTQ1YWU1YmZkMDEifX1dfSwicnVuRGV0YWlscyI6eyJidWlsZGVyIjp7ImlkIjoiaHR0cHM6Ly9naXRodWIuY29tL3ltb3RlL29jdG9zZW5zZS1hdXJhZmxvdy8uZ2l0aHViL3dvcmtmbG93cy9wdWJsaXNoLWFwcC55bWxAcmVmcy90YWdzL3YwLjEuMCJ9LCJtZXRhZGF0YSI6eyJpbnZvY2F0aW9uSWQiOiJodHRwczovL2dpdGh1Yi5jb20veW1vdGUvb2N0b3NlbnNlLWF1cmFmbG93L2FjdGlvbnMvcnVucy80NzQ5MTAxMDM2NC9hdHRlbXB0cy8xIn19fX0=",
+                "payloadType": "application/vnd.in-toto+json",
+                "signatures": [
+                  {
+                    "sig": "MEUCIQCZEfwse/8B5AcKBBY02roz2xGyy3wMHZJjV+RNIE0rFwIgYC0zgD8jfprg69a7yYNiUdoOimD2Getyr6qkdBSVwL4="
+                  }
+                ]
+              },
+              "mediaType": "application/vnd.dev.sigstore.bundle.v0.3+json",
+              "verificationMaterial": {
+                "certificate": {
+                  "rawBytes": "MIIHIDCCBqagAwIBAgIUUs7/shLvP8z8rGk/rbX8VU1emHcwCgYIKoZIzj0EAwMwNzEVMBMGA1UEChMMc2lnc3RvcmUuZGV2MR4wHAYDVQQDExVzaWdzdG9yZS1pbnRlcm1lZGlhdGUwHhcNMjYxMjA1MDY1MzQ0WhcNMjYxMjA1MDcwMzQ0WjAAMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEBdmx9HhjHT/3mibX5tOR5BEqcjAt6V/scr8kAPHeGMs9Za9k2Gt3EE3lYHpUQ+tJToE12/XYUr2JZxDhv1rWlaOCBcUwggXBMA4GA1UdDwEB/wQEAwIHgDATBgNVHSUEDDAKBggrBgEFBQcDAzAfBgNVHSMEGDAWgBTf0+nPViQRlvmo2OkoVaLGLhhkPzBsBgNVHREBAf8EYjBghl5odHRwczovL2dpdGh1Yi5jb20veW1vdGUvb2N0b3NlbnNlLWF1cmFmbG93Ly5naXRodWIvd29ya2Zsb3dzL3B1Ymxpc2gtYXBwLnltbEByZWZzL3RhZ3MvdjAuMS4wMDkGCisGAQQBg78wAQEEK2h0dHBzOi8vdG9rZW4uYWN0aW9ucy5naXRodWJ1c2VyY29udGVudC5jb20wEgYKKwYBBAGDvzABAgQEcHVzaDA2BgorBgEEAYO/MAEDBCg3NWMxNjM2NTg5OTllYWM1NzgzYjEwYzUyZTgyODk0NWFlNWJmZDAxMCMGCisGAQQBg78wAQQEFVB1Ymxpc2ggT2N0b1NlbnNlIGFwcDAmBgorBgEEAYO/MAEFBBh5bW90ZS9vY3Rvc2Vuc2UtYXVyYWZsb3cwHgYKKwYBBAGDvzABBgQQcmVmcy90YWdzL3YwLjEuMDA7BgorBgEEAYO/MAEIBC0MK2h0dHBzOi8vdG9rZW4uYWN0aW9ucy5naXRodWJ1c2VyY29udGVudC5jb20wbgYKKwYBBAGDvzABCQRgDF5odHRwczovL2dpdGh1Yi5jb20veW1vdGUvb2N0b3NlbnNlLWF1cmFmbG93Ly5naXRodWIvd29ya2Zsb3dzL3B1Ymxpc2gtYXBwLnltbEByZWZzL3RhZ3MvdjAuMS4wMDgGCisGAQQBg78wAQoEKgwoNzVjMTYzNjU4OTk5ZWFjNTc4M2IxMGM1MmU4Mjg5NDVhZTViZmQwMTAdBgorBgEEAYO/MAELBA8MDWdpdGh1Yi1ob3N0ZWQwOwYKKwYBBAGDvzABDAQtDCtodHRwczovL2dpdGh1Yi5jb20veW1vdGUvb2N0b3NlbnNlLWF1cmFmbG93MDgGCisGAQQBg78wAQ0EKgwoNzVjMTYzNjU4OTk5ZWFjNTc4M2IxMGM1MmU4Mjg5NDVhZTViZmQwMTAgBgorBgEEAYO/MAEOBBIMEHJlZnMvdGFncy92MC4xLjAwGgYKKwYBBAGDvzABDwQMDAoxNDg0MzkyMjE5MCgGCisGAQQBg78wARAEGgwYaHR0cHM6Ly9naXRodWIuY29tL3ltb3RlMBYGCisGAQQBg78wAREECAwGMTUxOTgzMG4GCisGAQQBg78wARIEYAxeaHR0cHM6Ly9naXRodWIuY29tL3ltb3RlL29jdG9zZW5zZS1hdXJhZmxvdy8uZ2l0aHViL3dvcmtmbG93cy9wdWJsaXNoLWFwcC55bWxAcmVmcy90YWdzL3YwLjEuMDA4BgorBgEEAYO/MAETBCoMKDc1YzE2MzY1ODk5OWVhYzU3ODNiMTBjNTJlODI4OTQ1YWU1YmZkMDEwFAYKKwYBBAGDvzABFAQGDARwdXNoMF8GCisGAQQBg78wARUEUQxPaHR0cHM6Ly9naXRodWIuY29tL3ltb3RlL29jdG9zZW5zZS1hdXJhZmxvdy9hY3Rpb25zL3J1bnMvNDc0OTEwMTAzNjQvYXR0ZW1wdHMvMTAWBgorBgEEAYO/MAEWBAgMBnB1YmxpYzBUBgorBgEEAYO/MAEYBEYMRHJlcG86eW1vdGVAMTUxOTgzL29jdG9zZW5zZS1hdXJhZmxvd0AxNDg0MzkyMjE5OnJlZjpyZWZzL3RhZ3MvdjAuMS4wMIGKBgorBgEEAdZ5AgQCBHwEegB4AHYA3T0wasbHETJjGR4cmWc3AqJKXrjePK3/h4pygC8p7o4AAAGiRPrryQAABAMARzBFAiBXsrxV2kd6lphJPOh+gxBbNO0ipv/m5GsVxEHo/YaZPgIhAJ/+M1EniGkaW2qnrxRWa5ON5kXtULVZNzpSCdp05nviMAoGCCqGSM49BAMDA2gAMGUCMQDOeBVY4VZ9RCWY69nqKDrBH26/GdT2T1utVM3Z9Q4/D0UE9QBS/CVRngXbjzj87ngCMDhSmksEZd8HzVt27sn3M86Zs/eUapeDRe7IZze6yeNG79iW6DG7S5FkwhcrM0U3XA=="
+                },
+                "timestampVerificationData": {},
+                "tlogEntries": [
+                  {
+                    "canonicalizedBody": "eyJhcGlWZXJzaW9uIjoiMC4wLjEiLCJraW5kIjoiZHNzZSIsInNwZWMiOnsiZW52ZWxvcGVIYXNoIjp7ImFsZ29yaXRobSI6InNoYTI1NiIsInZhbHVlIjoiNDViOTJhNGJhY2E4MjM3ZGUyZDRlNDNlODYwMmI3Y2ZmNDNlOTRmMmJmOWFkY2Q0YTQyNDFiMTQ5MTc4N2M0NyJ9LCJwYXlsb2FkSGFzaCI6eyJhbGdvcml0aG0iOiJzaGEyNTYiLCJ2YWx1ZSI6ImNmZTcyNGM1NDllOTY3Nzc5MDc1YzkxNTMzZDI3YmE3YTZmNTQ1YTYwNzc0ZGNjZTFhOGY5MmM5ZTIyZTQxYWUifSwic2lnbmF0dXJlcyI6W3sic2lnbmF0dXJlIjoiTUVVQ0lRQ1pFZndzZS84QjVBY0tCQlkwMnJvejJ4R3l5M3dNSFpKalYrUk5JRTByRndJZ1lDMHpnRDhqZnByZzY5YTd5WU5pVWRvT2ltRDJHZXR5cjZxa2RCU1Z3TDQ9IiwidmVyaWZpZXIiOiJMUzB0TFMxQ1JVZEpUaUJEUlZKVVNVWkpRMEZVUlMwdExTMHRDazFKU1VoSlJFTkRRbkZoWjBGM1NVSkJaMGxWVlhNM0wzTm9USFpRT0hvNGNrZHJMM0ppV0RoV1ZURmxiVWhqZDBObldVbExiMXBKZW1vd1JVRjNUWGNLVG5wRlZrMUNUVWRCTVZWRlEyaE5UV015Ykc1ak0xSjJZMjFWZFZwSFZqSk5ValIzU0VGWlJGWlJVVVJGZUZaNllWZGtlbVJIT1hsYVV6RndZbTVTYkFwamJURnNXa2RzYUdSSFZYZElhR05PVFdwWmVFMXFRVEZOUkZreFRYcFJNRmRvWTA1TmFsbDRUV3BCTVUxRVkzZE5lbEV3VjJwQlFVMUdhM2RGZDFsSUNrdHZXa2w2YWpCRFFWRlpTVXR2V2tsNmFqQkVRVkZqUkZGblFVVkNaRzE0T1Vob2FraFVMek50YVdKWU5YUlBValZDUlhGamFrRjBObFl2YzJOeU9Hc0tRVkJJWlVkTmN6bGFZVGxyTWtkME0wVkZNMnhaU0hCVlVTdDBTbFJ2UlRFeUwxaFpWWEl5U2xwNFJHaDJNWEpYYkdGUFEwSmpWWGRuWjFoQ1RVRTBSd3BCTVZWa1JIZEZRaTkzVVVWQmQwbElaMFJCVkVKblRsWklVMVZGUkVSQlMwSm5aM0pDWjBWR1FsRmpSRUY2UVdaQ1owNVdTRk5OUlVkRVFWZG5RbFJtQ2pBcmJsQldhVkZTYkhadGJ6SlBhMjlXWVV4SFRHaG9hMUI2UW5OQ1owNVdTRkpGUWtGbU9FVlpha0puYUd3MWIyUklVbmRqZW05MlRESmtjR1JIYURFS1dXazFhbUl5TUhabFZ6RjJaRWRWZG1JeVRqQmlNMDVzWW01T2JFeFhSakZqYlVadFlrYzVNMHg1Tlc1aFdGSnZaRmRKZG1ReU9YbGhNbHB6WWpOa2VncE1NMEl4V1cxNGNHTXlaM1JaV0VKM1RHNXNkR0pGUW5sYVYxcDZURE5TYUZvelRYWmtha0YxVFZNMGQwMUVhMGREYVhOSFFWRlJRbWMzT0hkQlVVVkZDa3N5YURCa1NFSjZUMms0ZG1SSE9YSmFWelIxV1ZkT01HRlhPWFZqZVRWdVlWaFNiMlJYU2pGak1sWjVXVEk1ZFdSSFZuVmtRelZxWWpJd2QwVm5XVXNLUzNkWlFrSkJSMFIyZWtGQ1FXZFJSV05JVm5waFJFRXlRbWR2Y2tKblJVVkJXVTh2VFVGRlJFSkRaek5PVjAxNFRtcE5NazVVWnpWUFZHeHNXVmROTVFwT2VtZDZXV3BGZDFsNlZYbGFWR2Q1VDBSck1FNVhSbXhPVjBwdFdrUkJlRTFEVFVkRGFYTkhRVkZSUW1jM09IZEJVVkZGUmxaQ01WbHRlSEJqTW1kbkNsUXlUakJpTVU1c1ltNU9iRWxIUm5kalJFRnRRbWR2Y2tKblJVVkJXVTh2VFVGRlJrSkNhRFZpVnprd1dsTTVkbGt6VW5aak1sWjFZekpWZEZsWVZua0tXVmRhYzJJelkzZElaMWxMUzNkWlFrSkJSMFIyZWtGQ1FtZFJVV050Vm0xamVUa3dXVmRrZWt3eldYZE1ha1YxVFVSQk4wSm5iM0pDWjBWRlFWbFBMd3BOUVVWSlFrTXdUVXN5YURCa1NFSjZUMms0ZG1SSE9YSmFWelIxV1ZkT01HRlhPWFZqZVRWdVlWaFNiMlJYU2pGak1sWjVXVEk1ZFdSSFZuVmtRelZxQ21JeU1IZGlaMWxMUzNkWlFrSkJSMFIyZWtGQ1ExRlNaMFJHTlc5a1NGSjNZM3B2ZGt3eVpIQmtSMmd4V1drMWFtSXlNSFpsVnpGMlpFZFZkbUl5VGpBS1lqTk9iR0p1VG14TVYwWXhZMjFHYldKSE9UTk1lVFZ1WVZoU2IyUlhTWFprTWpsNVlUSmFjMkl6WkhwTU0wSXhXVzE0Y0dNeVozUlpXRUozVEc1c2RBcGlSVUo1V2xkYWVrd3pVbWhhTTAxMlpHcEJkVTFUTkhkTlJHZEhRMmx6UjBGUlVVSm5OemgzUVZGdlJVdG5kMjlPZWxacVRWUlplazVxVlRSUFZHczFDbHBYUm1wT1ZHTTBUVEpKZUUxSFRURk5iVlUwVFdwbk5VNUVWbWhhVkZacFdtMVJkMDFVUVdSQ1oyOXlRbWRGUlVGWlR5OU5RVVZNUWtFNFRVUlhaSEFLWkVkb01WbHBNVzlpTTA0d1dsZFJkMDkzV1V0TGQxbENRa0ZIUkhaNlFVSkVRVkYwUkVOMGIyUklVbmRqZW05MlRESmtjR1JIYURGWmFUVnFZakl3ZGdwbFZ6RjJaRWRWZG1JeVRqQmlNMDVzWW01T2JFeFhSakZqYlVadFlrYzVNMDFFWjBkRGFYTkhRVkZSUW1jM09IZEJVVEJGUzJkM2IwNTZWbXBOVkZsNkNrNXFWVFJQVkdzMVdsZEdhazVVWXpSTk1rbDRUVWROTVUxdFZUUk5hbWMxVGtSV2FGcFVWbWxhYlZGM1RWUkJaMEpuYjNKQ1owVkZRVmxQTDAxQlJVOEtRa0pKVFVWSVNteGFiazEyWkVkR2JtTjVPVEpOUXpSNFRHcEJkMGRuV1V0TGQxbENRa0ZIUkhaNlFVSkVkMUZOUkVGdmVFNUVaekJOZW10NVRXcEZOUXBOUTJkSFEybHpSMEZSVVVKbk56aDNRVkpCUlVkbmQxbGhTRkl3WTBoTk5reDVPVzVoV0ZKdlpGZEpkVmt5T1hSTU0yeDBZak5TYkUxQ1dVZERhWE5IQ2tGUlVVSm5OemgzUVZKRlJVTkJkMGROVkZWNFQxUm5lazFITkVkRGFYTkhRVkZSUW1jM09IZEJVa2xGV1VGNFpXRklVakJqU0UwMlRIazVibUZZVW04S1pGZEpkVmt5T1hSTU0yeDBZak5TYkV3eU9XcGtSemw2V2xjMWVscFRNV2hrV0Vwb1dtMTRkbVI1T0hWYU1td3dZVWhXYVV3elpIWmpiWFJ0WWtjNU13cGplVGwzWkZkS2MyRllUbTlNVjBaM1kwTTFOV0pYZUVGamJWWnRZM2s1TUZsWFpIcE1NMWwzVEdwRmRVMUVRVFJDWjI5eVFtZEZSVUZaVHk5TlFVVlVDa0pEYjAxTFJHTXhXWHBGTWsxNldURlBSR3MxVDFkV2FGbDZWVE5QUkU1cFRWUkNhazVVU214UFJFazBUMVJSTVZsWFZURlpiVnByVFVSRmQwWkJXVXNLUzNkWlFrSkJSMFIyZWtGQ1JrRlJSMFJCVW5ka1dFNXZUVVk0UjBOcGMwZEJVVkZDWnpjNGQwRlNWVVZWVVhoUVlVaFNNR05JVFRaTWVUbHVZVmhTYndwa1YwbDFXVEk1ZEV3emJIUmlNMUpzVERJNWFtUkhPWHBhVnpWNldsTXhhR1JZU21oYWJYaDJaSGs1YUZrelVuQmlNalY2VEROS01XSnVUWFpPUkdNd0NrOVVSWGROVkVGNlRtcFJkbGxZVWpCYVZ6RjNaRWhOZGsxVVFWZENaMjl5UW1kRlJVRlpUeTlOUVVWWFFrRm5UVUp1UWpGWmJYaHdXWHBDVlVKbmIzSUtRbWRGUlVGWlR5OU5RVVZaUWtWWlRWSklTbXhqUnpnMlpWY3hkbVJIVmtGTlZGVjRUMVJuZWt3eU9XcGtSemw2V2xjMWVscFRNV2hrV0Vwb1dtMTRkZ3BrTUVGNFRrUm5NRTE2YTNsTmFrVTFUMjVLYkZwcWNIbGFWMXA2VEROU2FGb3pUWFprYWtGMVRWTTBkMDFKUjB0Q1oyOXlRbWRGUlVGa1dqVkJaMUZEQ2tKSWQwVmxaMEkwUVVoWlFUTlVNSGRoYzJKSVJWUktha2RTTkdOdFYyTXpRWEZLUzFoeWFtVlFTek12YURSd2VXZERPSEEzYnpSQlFVRkhhVkpRY25JS2VWRkJRVUpCVFVGU2VrSkdRV2xDV0hOeWVGWXlhMlEyYkhCb1NsQlBhQ3RuZUVKaVRrOHdhWEIyTDIwMVIzTldlRVZJYnk5WllWcFFaMGxvUVVvdkt3cE5NVVZ1YVVkcllWY3ljVzV5ZUZKWFlUVlBUalZyV0hSVlRGWmFUbnB3VTBOa2NEQTFiblpwVFVGdlIwTkRjVWRUVFRRNVFrRk5SRUV5WjBGTlIxVkRDazFSUkU5bFFsWlpORlphT1ZKRFYxazJPVzV4UzBSeVFrZ3lOaTlIWkZReVZERjFkRlpOTTFvNVVUUXZSREJWUlRsUlFsTXZRMVpTYm1kWVltcDZhamdLTjI1blEwMUVhRk50YTNORldtUTRTSHBXZERJM2MyNHpUVGcyV25NdlpWVmhjR1ZFVW1VM1NWcDZaVFo1WlU1SE56bHBWelpFUnpkVE5VWnJkMmhqY2dwTk1GVXpXRUU5UFFvdExTMHRMVVZPUkNCRFJWSlVTVVpKUTBGVVJTMHRMUzB0Q2c9PSJ9XX19",
+                    "inclusionPromise": {
+                      "signedEntryTimestamp": "MEUCIFPXZLDFYBIOWqDapGxL9hQ8xExSYcpf1Yyv+LVLXejyAiEA4oBHyEnr5X6tQjNh4T+2Cb8absu0e+MgrHINHLhd6wI="
+                    },
+                    "inclusionProof": {
+                      "checkpoint": {
+                        "envelope": "rekor.sigstore.dev - 1193050959916656506\n4145285390\ntRTkGKsUBa/q0hyKM7WWr6WCXEAoCeLqISqN2FFdb08=\n\n— rekor.sigstore.dev wNI9ajBEAiA742z/8A6fnGQVWd9yVimSsDZBtHjdwGXqjfecoVjHewIgbQWRmzD4f4wikuRiMaE2IETtkkTvdM5/UZlJu3PSluA=\n"
+                      },
+                      "hashes": [
+                        "Epn19uw7X8sOc425i1plzHUHn51nGjPkm0m8Xd8JkNQ=",
+                        "AgIhS+PSolFG9zBTQHNCYYX0H4hgDjt3iUQf77IT/tE=",
+                        "XPGUrZOCoHil1x/kQe1G39K8uwQEBEP0D+qVen1yLFI=",
+                        "IHpbrWAGO6uOmYHK3s6KhtTo+ef+CIu9aAOkxV0Fr30=",
+                        "sxNQGfD2bSngVmwV+69TNEMW/INu8keHVhaChQkWYdE=",
+                        "PPUL5NDWz/lAi0x7tTswX0jvM5lxGWkcQuVdweF5DfM=",
+                        "ZiTzzs+G8wqlUUK6S0HGpFTiUhxvZ5tin2VhVJlHtHA=",
+                        "DckUHQcFqc7cLRMd1tU6XQtvBj7dScCPjwhdk1wcg5o=",
+                        "7H0o4YaPz5CUsuBiyriQIi549GjOSUy4u0B9ohjw++s=",
+                        "038wt0KR3ZPrLzWUqcVWQqX7asH+5HzSEwW74QnpBzc=",
+                        "gtESIM+E+yub85x9Zdzwi/sDawQl6lleUBPdPFgdF3c=",
+                        "6HyMAs2JY+VeNTCHO8TYb3JzYWlOF2JHWECsWo557AM=",
+                        "tcTf9WkybYtRKnVTOFA4o8iCJfahZEg93ZmVdQHQEvY=",
+                        "xduSHs5PUbAm61GC7xkxZwi+qAxfnkCz3AczA1NsxT4=",
+                        "dPVUgsZ63CnVNIKEYIvFaPnDRf7T99m/S8kwoh8cX0c=",
+                        "yznKUifjcNgdsio4X7Umz1O2L3z0M+cVcIDsnwwhJ/c=",
+                        "k0+Z1T6dI0Tgluh54oO/hnxtuoW22MqFIjVTPYeUJGU=",
+                        "1DaDKzrCNNBhmSdY5vFjz+NpAmxmYfYEgBCdPLrMP1A=",
+                        "xH/DCseLHr9eKoYT8qsORZK7zVdEGYWHuVtsVrD95wY="
+                      ],
+                      "logIndex": "4145285329",
+                      "rootHash": "tRTkGKsUBa/q0hyKM7WWr6WCXEAoCeLqISqN2FFdb08=",
+                      "treeSize": "4145285390"
+                    },
+                    "integratedTime": "1796453625",
+                    "kindVersion": {
+                      "kind": "dsse",
+                      "version": "0.0.1"
+                    },
+                    "logId": {
+                      "keyId": "wNI9atQGlz+VWfO6LRygH4QUfY/8W4RFwiT5i5WRgB0="
+                    },
+                    "logIndex": "4267189591"
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "capabilities": [
+          "storage"
+        ],
+        "network": {
+          "hosts": []
+        },
+        "storage": {
+          "max_bytes": 4194304
+        },
+        "compute": {
+          "instruction_budget": null,
+          "memory_bytes": null
+        },
+        "agent": null,
+        "requires": [
+          "publisher-github-v1"
+        ]
+      },
+      "listing": {
+        "schema": 1,
+        "subtitle": "Hydration orb, guided 4-7-8 breathing, habits, and calm journal",
+        "description": "A serene, privacy-first daily wellness sanctuary for OctoSense. Track daily hydration with an interactive liquid-glass water orb and one-tap drink cards, practice guided 4-7-8 or box breathing with a live phase pacer, maintain daily wellness habits, and record quick mood reflections. AuraFlow runs 100% offline with zero network calls and keeps all wellness data strictly in local device storage.",
+        "category": "health",
+        "keywords": [
+          "wellness",
+          "hydration",
+          "breathing",
+          "mindfulness",
+          "habits",
+          "health"
+        ],
+        "screenshots": [
+          "screenshots/01-today.png",
+          "screenshots/02-breathe.png"
+        ],
+        "icon": "assets/icon.svg",
+        "platforms": [
+          "macos"
+        ],
+        "publisher": {
+          "name": "ymote",
+          "support": "https://github.com/ymote/octosense-auraflow/issues",
+          "privacy_policy_url": "https://github.com/ymote/octosense-auraflow/blob/main/PRIVACY.md"
+        },
+        "release_notes": "0.1.0: Initial release with interactive GPU hydration orb, guided 4-7-8 and box breathing pacer, daily habits, and private local journal.",
+        "age_rating": "all",
+        "license": "Apache-2.0"
+      },
+      "artifact": "artifacts/io.github.ymote.auraflow-0.1.0.bundle",
+      "publisher": "github:1484392219",
+      "publisher_key": "",
+      "source": {
+        "repository": "https://github.com/ymote/octosense-auraflow",
+        "commit": "75c163658999eac5783b10c52e828945ae5bfd01"
+      },
+      "status": {
+        "state": "offered"
+      },
+      "admitted": "2026-12-05"
+    },
+    {
+      "manifest": {
+        "schema": 1,
+        "id": "io.github.ymote.parislumiere",
+        "version": "0.1.0",
+        "name": "Paris Lumiere",
+        "integrity": {
+          "bundle_blake3": "08bf71d5121a1a2766e9c908999d155c1ff01f312a654c2574cc47de16c01d85",
+          "signature": null,
+          "github": {
+            "repository": "ymote/octosense-parislumiere",
+            "repository_id": "1484392480",
+            "owner_id": "151983",
+            "workflow": ".github/workflows/publish-app.yml",
+            "tag": "v0.1.0",
+            "commit": "39fecb507d632e27a17f70d5d488f504b677be85",
+            "attestation": {
+              "dsseEnvelope": {
+                "payload": "eyJfdHlwZSI6Imh0dHBzOi8vaW4tdG90by5pby9TdGF0ZW1lbnQvdjEiLCJzdWJqZWN0IjpbeyJuYW1lIjoib2N0b3NlbnNlLWFwcC1tYW5pZmVzdC5qc29uIiwiZGlnZXN0Ijp7InNoYTI1NiI6IjM0NmI1NmQ3Y2MwNzNjZmY0NzYzOTZlMWIyNGYwODc4MjU3ZDZkYTdjY2Q0Njk2YjA4YjVlOGIxMjA0M2JlYWYifX1dLCJwcmVkaWNhdGVUeXBlIjoiaHR0cHM6Ly9zbHNhLmRldi9wcm92ZW5hbmNlL3YxIiwicHJlZGljYXRlIjp7ImJ1aWxkRGVmaW5pdGlvbiI6eyJidWlsZFR5cGUiOiJodHRwczovL2FjdGlvbnMuZ2l0aHViLmlvL2J1aWxkdHlwZXMvd29ya2Zsb3cvdjEiLCJleHRlcm5hbFBhcmFtZXRlcnMiOnsid29ya2Zsb3ciOnsicmVmIjoicmVmcy90YWdzL3YwLjEuMCIsInJlcG9zaXRvcnkiOiJodHRwczovL2dpdGh1Yi5jb20veW1vdGUvb2N0b3NlbnNlLXBhcmlzbHVtaWVyZSIsInBhdGgiOiIuZ2l0aHViL3dvcmtmbG93cy9wdWJsaXNoLWFwcC55bWwifX0sImludGVybmFsUGFyYW1ldGVycyI6eyJnaXRodWIiOnsiZXZlbnRfbmFtZSI6InB1c2giLCJyZXBvc2l0b3J5X2lkIjoiMTQ4NDM5MjQ4MCIsInJlcG9zaXRvcnlfb3duZXJfaWQiOiIxNTE5ODMiLCJydW5uZXJfZW52aXJvbm1lbnQiOiJnaXRodWItaG9zdGVkIn19LCJyZXNvbHZlZERlcGVuZGVuY2llcyI6W3sidXJpIjoiZ2l0K2h0dHBzOi8vZ2l0aHViLmNvbS95bW90ZS9vY3Rvc2Vuc2UtcGFyaXNsdW1pZXJlQHJlZnMvdGFncy92MC4xLjAiLCJkaWdlc3QiOnsiZ2l0Q29tbWl0IjoiMzlmZWNiNTA3ZDYzMmUyN2ExN2Y3MGQ1ZDQ4OGY1MDRiNjc3YmU4NSJ9fV19LCJydW5EZXRhaWxzIjp7ImJ1aWxkZXIiOnsiaWQiOiJodHRwczovL2dpdGh1Yi5jb20veW1vdGUvb2N0b3NlbnNlLXBhcmlzbHVtaWVyZS8uZ2l0aHViL3dvcmtmbG93cy9wdWJsaXNoLWFwcC55bWxAcmVmcy90YWdzL3YwLjEuMCJ9LCJtZXRhZGF0YSI6eyJpbnZvY2F0aW9uSWQiOiJodHRwczovL2dpdGh1Yi5jb20veW1vdGUvb2N0b3NlbnNlLXBhcmlzbHVtaWVyZS9hY3Rpb25zL3J1bnMvNDc0OTEwMzU5NjIvYXR0ZW1wdHMvMSJ9fX19",
+                "payloadType": "application/vnd.in-toto+json",
+                "signatures": [
+                  {
+                    "sig": "MEQCIGWcHK5okmKhN5+1yJJGQTaZAcW2a+1RJxJ94YGggj84AiB06fJQKKrWWIQHbJg4pDqXWnAZdVK6zpa7ioSIVQswWA=="
+                  }
+                ]
+              },
+              "mediaType": "application/vnd.dev.sigstore.bundle.v0.3+json",
+              "verificationMaterial": {
+                "certificate": {
+                  "rawBytes": "MIIHOzCCBsGgAwIBAgIUPv9o+JOKJJOkBzG3LIliWVse7jowCgYIKoZIzj0EAwMwNzEVMBMGA1UEChMMc2lnc3RvcmUuZGV2MR4wHAYDVQQDExVzaWdzdG9yZS1pbnRlcm1lZGlhdGUwHhcNMjYxMjA1MDY1MzIxWhcNMjYxMjA1MDcwMzIxWjAAMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEYn0+naczjL0zuR69fl3+p5H7Gaco/NpGlN5cKksgaAoXP4McUuXmZRi0WOLUPKGebZmUYE7BV0+u3kzmS4Kf26OCBeAwggXcMA4GA1UdDwEB/wQEAwIHgDATBgNVHSUEDDAKBggrBgEFBQcDAzAfBgNVHSMEGDAWgBTf0+nPViQRlvmo2OkoVaLGLhhkPzBwBgNVHREBAf8EZjBkhmJodHRwczovL2dpdGh1Yi5jb20veW1vdGUvb2N0b3NlbnNlLXBhcmlzbHVtaWVyZS8uZ2l0aHViL3dvcmtmbG93cy9wdWJsaXNoLWFwcC55bWxAcmVmcy90YWdzL3YwLjEuMDA5BgorBgEEAYO/MAEBBCtodHRwczovL3Rva2VuLmFjdGlvbnMuZ2l0aHVidXNlcmNvbnRlbnQuY29tMBIGCisGAQQBg78wAQIEBHB1c2gwNgYKKwYBBAGDvzABAwQoMzlmZWNiNTA3ZDYzMmUyN2ExN2Y3MGQ1ZDQ4OGY1MDRiNjc3YmU4NTAjBgorBgEEAYO/MAEEBBVQdWJsaXNoIE9jdG9TZW5zZSBhcHAwKgYKKwYBBAGDvzABBQQceW1vdGUvb2N0b3NlbnNlLXBhcmlzbHVtaWVyZTAeBgorBgEEAYO/MAEGBBByZWZzL3RhZ3MvdjAuMS4wMDsGCisGAQQBg78wAQgELQwraHR0cHM6Ly90b2tlbi5hY3Rpb25zLmdpdGh1YnVzZXJjb250ZW50LmNvbTByBgorBgEEAYO/MAEJBGQMYmh0dHBzOi8vZ2l0aHViLmNvbS95bW90ZS9vY3Rvc2Vuc2UtcGFyaXNsdW1pZXJlLy5naXRodWIvd29ya2Zsb3dzL3B1Ymxpc2gtYXBwLnltbEByZWZzL3RhZ3MvdjAuMS4wMDgGCisGAQQBg78wAQoEKgwoMzlmZWNiNTA3ZDYzMmUyN2ExN2Y3MGQ1ZDQ4OGY1MDRiNjc3YmU4NTAdBgorBgEEAYO/MAELBA8MDWdpdGh1Yi1ob3N0ZWQwPwYKKwYBBAGDvzABDAQxDC9odHRwczovL2dpdGh1Yi5jb20veW1vdGUvb2N0b3NlbnNlLXBhcmlzbHVtaWVyZTA4BgorBgEEAYO/MAENBCoMKDM5ZmVjYjUwN2Q2MzJlMjdhMTdmNzBkNWQ0ODhmNTA0YjY3N2JlODUwIAYKKwYBBAGDvzABDgQSDBByZWZzL3RhZ3MvdjAuMS4wMBoGCisGAQQBg78wAQ8EDAwKMTQ4NDM5MjQ4MDAoBgorBgEEAYO/MAEQBBoMGGh0dHBzOi8vZ2l0aHViLmNvbS95bW90ZTAWBgorBgEEAYO/MAERBAgMBjE1MTk4MzByBgorBgEEAYO/MAESBGQMYmh0dHBzOi8vZ2l0aHViLmNvbS95bW90ZS9vY3Rvc2Vuc2UtcGFyaXNsdW1pZXJlLy5naXRodWIvd29ya2Zsb3dzL3B1Ymxpc2gtYXBwLnltbEByZWZzL3RhZ3MvdjAuMS4wMDgGCisGAQQBg78wARMEKgwoMzlmZWNiNTA3ZDYzMmUyN2ExN2Y3MGQ1ZDQ4OGY1MDRiNjc3YmU4NTAUBgorBgEEAYO/MAEUBAYMBHB1c2gwYwYKKwYBBAGDvzABFQRVDFNodHRwczovL2dpdGh1Yi5jb20veW1vdGUvb2N0b3NlbnNlLXBhcmlzbHVtaWVyZS9hY3Rpb25zL3J1bnMvNDc0OTEwMzU5NjIvYXR0ZW1wdHMvMTAWBgorBgEEAYO/MAEWBAgMBnB1YmxpYzBYBgorBgEEAYO/MAEYBEoMSHJlcG86eW1vdGVAMTUxOTgzL29jdG9zZW5zZS1wYXJpc2x1bWllcmVAMTQ4NDM5MjQ4MDpyZWY6cmVmcy90YWdzL3YwLjEuMDCBiQYKKwYBBAHWeQIEAgR7BHkAdwB1AN09MGrGxxEyYxkeHJlnNwKiSl643jyt/4eKcoAvKe6OAAABokT6kksAAAQDAEYwRAIgVl0gIED7K4bW50koqZhCSyeY6YCakQj9xtZxLbVUAkECIH7mdmnsnQNU/LxKy43aUA7eGtxuDjIGAE8F9+6+pN8iMAoGCCqGSM49BAMDA2gAMGUCMBa9byTpgG4Jj4FXoxdUW6FdmJzdGEFd9gGY9Nf6FbkHBGYFsP1RU7JcBPGbgZejzQIxANQXw6ADeLJ/OOMKnuOWw2O2k2ID7gTm4OJ5NUR7RM+4UjnNmpFKShhCg573qecQSw=="
+                },
+                "timestampVerificationData": {},
+                "tlogEntries": [
+                  {
+                    "canonicalizedBody": "eyJhcGlWZXJzaW9uIjoiMC4wLjEiLCJraW5kIjoiZHNzZSIsInNwZWMiOnsiZW52ZWxvcGVIYXNoIjp7ImFsZ29yaXRobSI6InNoYTI1NiIsInZhbHVlIjoiZmU3YjI5Y2EyM2UzMzc4YzRiNTA0ZGQ3NjdhODVlYmU5NzE4ZWY1ZjU1YTdhYWJjMGIwNGZjMDUyZThkODFkOCJ9LCJwYXlsb2FkSGFzaCI6eyJhbGdvcml0aG0iOiJzaGEyNTYiLCJ2YWx1ZSI6ImE0MTFkOTAxMmQ3ODU0ZjRhNWIwNjYzM2M2NmEyOTE0YjFkZjI3ODdhMmJhNTNhNGEzNDI2NTQxZDY0YzdiNWUifSwic2lnbmF0dXJlcyI6W3sic2lnbmF0dXJlIjoiTUVRQ0lHV2NISzVva21LaE41KzF5SkpHUVRhWkFjVzJhKzFSSnhKOTRZR2dnajg0QWlCMDZmSlFLS3JXV0lRSGJKZzRwRHFYV25BWmRWSzZ6cGE3aW9TSVZRc3dXQT09IiwidmVyaWZpZXIiOiJMUzB0TFMxQ1JVZEpUaUJEUlZKVVNVWkpRMEZVUlMwdExTMHRDazFKU1VoUGVrTkRRbk5IWjBGM1NVSkJaMGxWVUhZNWJ5dEtUMHRLU2s5clFucEhNMHhKYkdsWFZuTmxOMnB2ZDBObldVbExiMXBKZW1vd1JVRjNUWGNLVG5wRlZrMUNUVWRCTVZWRlEyaE5UV015Ykc1ak0xSjJZMjFWZFZwSFZqSk5ValIzU0VGWlJGWlJVVVJGZUZaNllWZGtlbVJIT1hsYVV6RndZbTVTYkFwamJURnNXa2RzYUdSSFZYZElhR05PVFdwWmVFMXFRVEZOUkZreFRYcEplRmRvWTA1TmFsbDRUV3BCTVUxRVkzZE5la2w0VjJwQlFVMUdhM2RGZDFsSUNrdHZXa2w2YWpCRFFWRlpTVXR2V2tsNmFqQkVRVkZqUkZGblFVVlpiakFyYm1GamVtcE1NSHAxVWpZNVptd3pLM0ExU0RkSFlXTnZMMDV3UjJ4T05XTUtTMnR6WjJGQmIxaFFORTFqVlhWWWJWcFNhVEJYVDB4VlVFdEhaV0phYlZWWlJUZENWakFyZFROcmVtMVRORXRtTWpaUFEwSmxRWGRuWjFoalRVRTBSd3BCTVZWa1JIZEZRaTkzVVVWQmQwbElaMFJCVkVKblRsWklVMVZGUkVSQlMwSm5aM0pDWjBWR1FsRmpSRUY2UVdaQ1owNVdTRk5OUlVkRVFWZG5RbFJtQ2pBcmJsQldhVkZTYkhadGJ6SlBhMjlXWVV4SFRHaG9hMUI2UW5kQ1owNVdTRkpGUWtGbU9FVmFha0pyYUcxS2IyUklVbmRqZW05MlRESmtjR1JIYURFS1dXazFhbUl5TUhabFZ6RjJaRWRWZG1JeVRqQmlNMDVzWW01T2JFeFlRbWhqYld4NllraFdkR0ZYVm5sYVV6aDFXakpzTUdGSVZtbE1NMlIyWTIxMGJRcGlSemt6WTNrNWQyUlhTbk5oV0U1dlRGZEdkMk5ETlRWaVYzaEJZMjFXYldONU9UQlpWMlI2VEROWmQweHFSWFZOUkVFMVFtZHZja0puUlVWQldVOHZDazFCUlVKQ1EzUnZaRWhTZDJONmIzWk1NMUoyWVRKV2RVeHRSbXBrUjJ4MlltNU5kVm95YkRCaFNGWnBaRmhPYkdOdFRuWmlibEpzWW01UmRWa3lPWFFLVFVKSlIwTnBjMGRCVVZGQ1p6YzRkMEZSU1VWQ1NFSXhZekpuZDA1bldVdExkMWxDUWtGSFJIWjZRVUpCZDFGdlRYcHNiVnBYVG1sT1ZFRXpXa1JaZWdwTmJWVjVUakpGZUU0eVdUTk5SMUV4V2tSUk5FOUhXVEZOUkZKcFRtcGpNMWx0VlRST1ZFRnFRbWR2Y2tKblJVVkJXVTh2VFVGRlJVSkNWbEZrVjBwekNtRllUbTlKUlRscVpFYzVWRnBYTlhwYVUwSm9ZMGhCZDB0bldVdExkMWxDUWtGSFJIWjZRVUpDVVZGalpWY3hkbVJIVlhaaU1rNHdZak5PYkdKdVRtd0tURmhDYUdOdGJIcGlTRlowWVZkV2VWcFVRV1ZDWjI5eVFtZEZSVUZaVHk5TlFVVkhRa0pDZVZwWFducE1NMUpvV2pOTmRtUnFRWFZOVXpSM1RVUnpSd3BEYVhOSFFWRlJRbWMzT0hkQlVXZEZURkYzY21GSVVqQmpTRTAyVEhrNU1HSXlkR3hpYVRWb1dUTlNjR0l5TlhwTWJXUndaRWRvTVZsdVZucGFXRXBxQ21JeU5UQmFWelV3VEcxT2RtSlVRbmxDWjI5eVFtZEZSVUZaVHk5TlFVVktRa2RSVFZsdGFEQmtTRUo2VDJrNGRsb3liREJoU0ZacFRHMU9kbUpUT1RVS1lsYzVNRnBUT1haWk0xSjJZekpXZFdNeVZYUmpSMFo1WVZoT2MyUlhNWEJhV0Vwc1RIazFibUZZVW05a1YwbDJaREk1ZVdFeVduTmlNMlI2VEROQ01RcFpiWGh3WXpKbmRGbFlRbmRNYm14MFlrVkNlVnBYV25wTU0xSm9Xak5OZG1ScVFYVk5VelIzVFVSblIwTnBjMGRCVVZGQ1p6YzRkMEZSYjBWTFozZHZDazE2YkcxYVYwNXBUbFJCTTFwRVdYcE5iVlY1VGpKRmVFNHlXVE5OUjFFeFdrUlJORTlIV1RGTlJGSnBUbXBqTTFsdFZUUk9WRUZrUW1kdmNrSm5SVVVLUVZsUEwwMUJSVXhDUVRoTlJGZGtjR1JIYURGWmFURnZZak5PTUZwWFVYZFFkMWxMUzNkWlFrSkJSMFIyZWtGQ1JFRlJlRVJET1c5a1NGSjNZM3B2ZGdwTU1tUndaRWRvTVZscE5XcGlNakIyWlZjeGRtUkhWWFppTWs0d1lqTk9iR0p1VG14TVdFSm9ZMjFzZW1KSVZuUmhWMVo1V2xSQk5FSm5iM0pDWjBWRkNrRlpUeTlOUVVWT1FrTnZUVXRFVFRWYWJWWnFXV3BWZDA0eVVUSk5la3BzVFdwa2FFMVVaRzFPZWtKclRsZFJNRTlFYUcxT1ZFRXdXV3BaTTA0eVNtd0tUMFJWZDBsQldVdExkMWxDUWtGSFJIWjZRVUpFWjFGVFJFSkNlVnBYV25wTU0xSm9Xak5OZG1ScVFYVk5VelIzVFVKdlIwTnBjMGRCVVZGQ1p6YzRkd3BCVVRoRlJFRjNTMDFVVVRST1JFMDFUV3BSTkUxRVFXOUNaMjl5UW1kRlJVRlpUeTlOUVVWUlFrSnZUVWRIYURCa1NFSjZUMms0ZGxveWJEQmhTRlpwQ2t4dFRuWmlVemsxWWxjNU1GcFVRVmRDWjI5eVFtZEZSVUZaVHk5TlFVVlNRa0ZuVFVKcVJURk5WR3MwVFhwQ2VVSm5iM0pDWjBWRlFWbFBMMDFCUlZNS1FrZFJUVmx0YURCa1NFSjZUMms0ZGxveWJEQmhTRlpwVEcxT2RtSlRPVFZpVnprd1dsTTVkbGt6VW5aak1sWjFZekpWZEdOSFJubGhXRTV6WkZjeGNBcGFXRXBzVEhrMWJtRllVbTlrVjBsMlpESTVlV0V5V25OaU0yUjZURE5DTVZsdGVIQmpNbWQwV1ZoQ2QweHViSFJpUlVKNVdsZGFla3d6VW1oYU0wMTJDbVJxUVhWTlV6UjNUVVJuUjBOcGMwZEJVVkZDWnpjNGQwRlNUVVZMWjNkdlRYcHNiVnBYVG1sT1ZFRXpXa1JaZWsxdFZYbE9Na1Y0VGpKWk0wMUhVVEVLV2tSUk5FOUhXVEZOUkZKcFRtcGpNMWx0VlRST1ZFRlZRbWR2Y2tKblJVVkJXVTh2VFVGRlZVSkJXVTFDU0VJeFl6Sm5kMWwzV1V0TGQxbENRa0ZIUkFwMmVrRkNSbEZTVmtSR1RtOWtTRkozWTNwdmRrd3laSEJrUjJneFdXazFhbUl5TUhabFZ6RjJaRWRWZG1JeVRqQmlNMDVzWW01T2JFeFlRbWhqYld4NkNtSklWblJoVjFaNVdsTTVhRmt6VW5CaU1qVjZURE5LTVdKdVRYWk9SR013VDFSRmQwMTZWVFZPYWtsMldWaFNNRnBYTVhka1NFMTJUVlJCVjBKbmIzSUtRbWRGUlVGWlR5OU5RVVZYUWtGblRVSnVRakZaYlhod1dYcENXVUpuYjNKQ1owVkZRVmxQTDAxQlJWbENSVzlOVTBoS2JHTkhPRFpsVnpGMlpFZFdRUXBOVkZWNFQxUm5la3d5T1dwa1J6bDZXbGMxZWxwVE1YZFpXRXB3WXpKNE1XSlhiR3hqYlZaQlRWUlJORTVFVFRWTmFsRTBUVVJ3ZVZwWFdUWmpiVlp0Q21ONU9UQlpWMlI2VEROWmQweHFSWFZOUkVOQ2FWRlpTMHQzV1VKQ1FVaFhaVkZKUlVGblVqZENTR3RCWkhkQ01VRk9NRGxOUjNKSGVIaEZlVmw0YTJVS1NFcHNiazUzUzJsVGJEWTBNMnA1ZEM4MFpVdGpiMEYyUzJVMlQwRkJRVUp2YTFRMmEydHpRVUZCVVVSQlJWbDNVa0ZKWjFac01HZEpSVVEzU3pSaVZ3bzFNR3R2Y1Zwb1ExTjVaVmsyV1VOaGExRnFPWGgwV25oTVlsWlZRV3RGUTBsSU4yMWtiVzV6YmxGT1ZTOU1lRXQ1TkROaFZVRTNaVWQwZUhWRWFrbEhDa0ZGT0VZNUt6WXJjRTQ0YVUxQmIwZERRM0ZIVTAwME9VSkJUVVJCTW1kQlRVZFZRMDFDWVRsaWVWUndaMGMwU21vMFJsaHZlR1JWVnpaR1pHMUtlbVFLUjBWR1pEbG5SMWs1VG1ZMlJtSnJTRUpIV1VaelVERlNWVGRLWTBKUVIySm5XbVZxZWxGSmVFRk9VVmgzTmtGRVpVeEtMMDlQVFV0dWRVOVhkekpQTWdwck1rbEVOMmRVYlRSUFNqVk9WVkkzVWswck5GVnFiazV0Y0VaTFUyaG9RMmMxTnpOeFpXTlJVM2M5UFFvdExTMHRMVVZPUkNCRFJWSlVTVVpKUTBGVVJTMHRMUzB0Q2c9PSJ9XX19",
+                    "inclusionPromise": {
+                      "signedEntryTimestamp": "MEYCIQCp5ZPkyxiadY1AL1xdWpLIeSaYGsEDiK/aRO7fBUxPpwIhANo7THehpIoBHnsy+m2UBca6+kUL+zFHQaY9E+AmCn6v"
+                    },
+                    "inclusionProof": {
+                      "checkpoint": {
+                        "envelope": "rekor.sigstore.dev - 1193050959916656506\n4145280154\nNQwJ1wzFEK0DjzQF68renDP7p0/LDPt65EPzTPg7xhc=\n\n— rekor.sigstore.dev wNI9ajBEAiBCfcwmnkafMoUe3DSy/XaN97nHbjUZHGQ9CH37fmRcwAIgV27xR9e5dkOsIVSs3fwaAKNyhXPh33GjjBvddl39cuY=\n"
+                      },
+                      "hashes": [
+                        "cNeXb73wRkZockzU7TuPa5pUlicd+AzAkzizQL3xDlM=",
+                        "HgG9kS/ZB29DvCzMkUz//O/houJ8tDRF258ZM+6nP0w=",
+                        "kW3P2stpGjgqJBjAaLHYIZ0CTk0RD3Ot6CMP65sQkTA=",
+                        "t8UGowlitu7sJJ8cjtOvYzkcNUH+0KtYYKZYVMOYKDk=",
+                        "i1aeoq7wNNdoVSI30RcckrHMt8+cI3UReBmsvEs7xoU=",
+                        "1Q/2rNBbtjvcPvygR9FNjdFLBJOtxQ+FawXkOHGh2RQ=",
+                        "7/0/CD+ao5bfL1UJoJp2w/GY6GSrZ2mkAI4B1BDfu/s=",
+                        "PKgMwzdsQhWOzjj/+QwHhDpQ9oGEfCPOm2xJzp/qXzc=",
+                        "IXFvPyKqqo6OkQFjtgnuAxpOSNnoVtDWvYZmjWvVFHg=",
+                        "6v9lCS23G21XaTRx7qGxboQ1nJvqCzolX9n+0pB/rLA=",
+                        "fMd1JVnQ4cg5lWl+cmd+8ei3oD4O8S6ohN6knc61bNg=",
+                        "mTSLnVsoSMNTPDk+zKaoEVkSTKoeloAQyxnwOFULJPU=",
+                        "wRE0eogeWNKesnuYzjeMjN/4wxF80Xiqxf92jsuwVTY=",
+                        "6HyMAs2JY+VeNTCHO8TYb3JzYWlOF2JHWECsWo557AM=",
+                        "tcTf9WkybYtRKnVTOFA4o8iCJfahZEg93ZmVdQHQEvY=",
+                        "xduSHs5PUbAm61GC7xkxZwi+qAxfnkCz3AczA1NsxT4=",
+                        "dPVUgsZ63CnVNIKEYIvFaPnDRf7T99m/S8kwoh8cX0c=",
+                        "yznKUifjcNgdsio4X7Umz1O2L3z0M+cVcIDsnwwhJ/c=",
+                        "k0+Z1T6dI0Tgluh54oO/hnxtuoW22MqFIjVTPYeUJGU=",
+                        "1DaDKzrCNNBhmSdY5vFjz+NpAmxmYfYEgBCdPLrMP1A=",
+                        "xH/DCseLHr9eKoYT8qsORZK7zVdEGYWHuVtsVrD95wY="
+                      ],
+                      "logIndex": "4145280146",
+                      "rootHash": "NQwJ1wzFEK0DjzQF68renDP7p0/LDPt65EPzTPg7xhc=",
+                      "treeSize": "4145280154"
+                    },
+                    "integratedTime": "1796453602",
+                    "kindVersion": {
+                      "kind": "dsse",
+                      "version": "0.0.1"
+                    },
+                    "logId": {
+                      "keyId": "wNI9atQGlz+VWfO6LRygH4QUfY/8W4RFwiT5i5WRgB0="
+                    },
+                    "logIndex": "4267184408"
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "capabilities": [
+          "storage",
+          "net"
+        ],
+        "network": {
+          "hosts": [
+            "api.open-meteo.com"
+          ]
+        },
+        "storage": {
+          "max_bytes": 4194304
+        },
+        "compute": {
+          "instruction_budget": null,
+          "memory_bytes": null
+        },
+        "agent": null,
+        "requires": [
+          "publisher-github-v1"
+        ]
+      },
+      "listing": {
+        "schema": 1,
+        "subtitle": "Curated Paris neighborhoods, golden-hour walks, dining, and phrases",
+        "description": "Explore Paris like a local with an editorial guide built for calm discovery. Paris Lumiere features curated gems across Le Marais, Saint-Germain, Montmartre, Canal Saint-Martin, and the Latin Quarter, live Paris weather from api.open-meteo.com, checkable golden-hour walking itineraries, essential French café phrases with phonetic guides, and persistent local bookmarks.",
+        "category": "travel",
+        "keywords": [
+          "paris",
+          "travel-guide",
+          "france",
+          "walking-tour",
+          "cafes",
+          "museums"
+        ],
+        "screenshots": [
+          "screenshots/01-explore.png",
+          "screenshots/02-walks.png"
+        ],
+        "icon": "assets/icon.svg",
+        "platforms": [
+          "macos"
+        ],
+        "publisher": {
+          "name": "ymote",
+          "support": "https://github.com/ymote/octosense-parislumiere/issues",
+          "privacy_policy_url": "https://github.com/ymote/octosense-parislumiere/blob/main/PRIVACY.md"
+        },
+        "release_notes": "0.1.0: Initial release featuring curated Paris districts, live Paris weather badge, checkable walking tours, French café phrasebook, and local saved spots.",
+        "age_rating": "all",
+        "license": "Apache-2.0"
+      },
+      "artifact": "artifacts/io.github.ymote.parislumiere-0.1.0.bundle",
+      "publisher": "github:1484392480",
+      "publisher_key": "",
+      "source": {
+        "repository": "https://github.com/ymote/octosense-parislumiere",
+        "commit": "39fecb507d632e27a17f70d5d488f504b677be85"
+      },
+      "status": {
+        "state": "offered"
+      },
+      "admitted": "2026-12-05"
+    }
+  ],
+  "signature": null,
+  "key": null
+}

@@ -16,6 +16,10 @@ CHINESE = {
     'io.github.ymote.googlecalendar': '起草日程，在同步前检查活动详情。',
     'io.github.ymote.inboxassistant': '整理 Gmail 邮件，预览回复和重要提醒。',
     'org.ymote.reporadar': '关注开源项目，追踪最新版本。',
+    'io.github.ymote.skypulse': '搜索城市，查看逐小时天气和未来七天预报。',
+    'io.github.ymote.wanderatlas': '规划每日行程，核对行李清单并换算外币。',
+    'io.github.ymote.auraflow': '离线记录饮水和心情，跟随节奏练习呼吸。',
+    'io.github.ymote.parislumiere': '探索巴黎街区和步行路线，查阅实用法语短句。',
 }
 
 

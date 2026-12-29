@@ -1,0 +1,43 @@
+{
+  "upstream": "https://github.com/OctoSense-org/OctoSense-App-Hub.git",
+  "commit": "c4799b89c223292408d5a47121facf7299730276",
+  "sequence": 17,
+  "published": "2026-12-05",
+  "selected": [
+    "io.github.ymote.skypulse-0.1.0",
+    "io.github.ymote.wanderatlas-0.1.0",
+    "io.github.ymote.auraflow-0.1.0",
+    "io.github.ymote.parislumiere-0.1.0"
+  ],
+  "receipt": {
+    "added_artifacts": [
+      {
+        "bundle": "artifacts/io.github.ymote.skypulse-0.1.0.bundle",
+        "index": "index/io.github.ymote.skypulse-0.1.0.json",
+        "pack": "artifacts/io.github.ymote.skypulse-0.1.0.bundle.pack.json"
+      },
+      {
+        "bundle": "artifacts/io.github.ymote.wanderatlas-0.1.0.bundle",
+        "index": "index/io.github.ymote.wanderatlas-0.1.0.json",
+        "pack": "artifacts/io.github.ymote.wanderatlas-0.1.0.bundle.pack.json"
+      },
+      {
+        "bundle": "artifacts/io.github.ymote.auraflow-0.1.0.bundle",
+        "index": "index/io.github.ymote.auraflow-0.1.0.json",
+        "pack": "artifacts/io.github.ymote.auraflow-0.1.0.bundle.pack.json"
+      },
+      {
+        "bundle": "artifacts/io.github.ymote.parislumiere-0.1.0.bundle",
+        "index": "index/io.github.ymote.parislumiere-0.1.0.json",
+        "pack": "artifacts/io.github.ymote.parislumiere-0.1.0.bundle.pack.json"
+      }
+    ],
+    "base_sequence": 1,
+    "base_sha256": "abcb3bf7ba9c220b5970769c69346d3506af4448156c16b1743fe7570eeeed98",
+    "candidate_sha256": "5bb598d07a1fbdd7fcd6c524fccfd45ad6cf1331684fb1f9587488d941e2f772",
+    "payload_sha256": "c46ce6ccdd5c1e33e02284b348f1b68b7386b1f879aafc180e80720e2e4148ec",
+    "schema": 1,
+    "sequence": 2,
+    "subject": "catalog-v2.payload.json"
+  }
+}

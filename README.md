@@ -4,7 +4,7 @@ English · [简体中文](README.zh-CN.md)
 
 [App Hub](https://apphub.hagency.org/) · [Signed catalog](https://apphub.hagency.org/catalog-v2.json) · [GitHub Pages mirror](https://hagency-org.github.io/hagency-app-hub/)
 
-Hagency independently curates productivity and collaboration apps. We share
+Hagency independently curates apps for work and everyday life. We share
 the `octosense-app-contract` format, release bundles and GitHub publisher
 proofs with [OctoSense App Hub](https://github.com/OctoSense-org/OctoSense-App-Hub).
 Each ecosystem approves and signs its own catalog. Moving a bundle preserves
@@ -12,9 +12,16 @@ its publisher identity and does not grant it access to accounts or host APIs.
 
 ## Apps
 
-The launch selection includes GitHub Notes 0.2.2, Google Calendar 0.2.1,
-Inbox Assistant 0.2.1 and Repo Radar 0.1.2. The live signed catalog determines
-availability. Host services, versions and user consent determine which features work.
+These four apps are listed for macOS and require no Hub agent profile.
+
+- **SkyPulse 0.1.0** — Search for cities and check hourly weather and seven-day forecasts.
+- **WanderAtlas 0.1.0** — Plan daily itineraries, check off packing lists and convert currencies.
+- **AuraFlow 0.1.0** — Track hydration and mood offline and follow guided breathing exercises.
+- **Paris Lumiere 0.1.0** — Explore Paris neighborhoods, walking routes and useful French phrases.
+
+GitHub Notes 0.2.2, Google Calendar 0.2.1, Inbox Assistant 0.2.1 and Repo Radar
+0.1.2 remain in the catalog. They require a host that supports Hub agent profiles.
+Availability depends on the signed catalog and host compatibility.
 
 ## Download a compatible host
 
