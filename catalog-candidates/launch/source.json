@@ -1,0 +1,43 @@
+{
+  "upstream": "https://github.com/OctoSense-org/OctoSense-App-Hub.git",
+  "commit": "c4799b89c223292408d5a47121facf7299730276",
+  "sequence": 17,
+  "published": "2026-12-05",
+  "selected": [
+    "io.github.ymote.githubnotes-0.2.2",
+    "io.github.ymote.googlecalendar-0.2.1",
+    "io.github.ymote.inboxassistant-0.2.1",
+    "org.ymote.reporadar-0.1.2"
+  ],
+  "receipt": {
+    "added_artifacts": [
+      {
+        "bundle": "artifacts/io.github.ymote.githubnotes-0.2.2.bundle",
+        "index": "index/io.github.ymote.githubnotes-0.2.2.json",
+        "pack": "artifacts/io.github.ymote.githubnotes-0.2.2.bundle.pack.json"
+      },
+      {
+        "bundle": "artifacts/io.github.ymote.googlecalendar-0.2.1.bundle",
+        "index": "index/io.github.ymote.googlecalendar-0.2.1.json",
+        "pack": "artifacts/io.github.ymote.googlecalendar-0.2.1.bundle.pack.json"
+      },
+      {
+        "bundle": "artifacts/io.github.ymote.inboxassistant-0.2.1.bundle",
+        "index": "index/io.github.ymote.inboxassistant-0.2.1.json",
+        "pack": "artifacts/io.github.ymote.inboxassistant-0.2.1.bundle.pack.json"
+      },
+      {
+        "bundle": "artifacts/org.ymote.reporadar-0.1.2.bundle",
+        "index": "index/org.ymote.reporadar-0.1.2.json",
+        "pack": "artifacts/org.ymote.reporadar-0.1.2.bundle.pack.json"
+      }
+    ],
+    "base_sequence": 0,
+    "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "candidate_sha256": "ed3dcddf5b76b59bf124b3d710a4112936578aaeefa606996a32c0fc442c3352",
+    "payload_sha256": "ec16c631f90bbb78d5d71fa69026d089b96afe623af5354ff81d6a60fb1563d1",
+    "schema": 1,
+    "sequence": 1,
+    "subject": "catalog-v2.payload.json"
+  }
+}
